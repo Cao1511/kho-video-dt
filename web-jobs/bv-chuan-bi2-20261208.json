@@ -1,3 +1,0 @@
-{"steps":[
- {"id":"z","method":"GET","path":"/wc/v3/products/324?_fields=name,short_description,description","pick":["name","short_description","description"]},
- {"id":"d","method":"GET","path":"/wc/v3/products/420?_fields=name,short_description,description","pick":["name","short_description","description"]}]}
