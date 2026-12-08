@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 462,
+    "link": "https://mayducthanh.vn/?p=462",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 462,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-tui-zip/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 462,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-tui-zip/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói túi zip, túi đứng có đáy: khi nào xưởng bạn nên đầu tư?\n\nCân tay và hàn từng túi vẫn ổn khi đơn còn ít. Khi sản lượng tăng và ổn định, đây là những điểm nên xem lại.\n\n🔹 Dấu hiệu: đóng gói không kịp đơn, khối lượng túi không đều, mối hàn lúc kín lúc hở\n🔹 Sản lượng nhỏ, nhiều mẫu: cân tay kết hợp máy hàn miệng túi liên tục\n🔹 Sản lượng vừa: thêm cân định lượng để giảm sai lệch\n🔹 Sản lượng lớn, ổn định: máy tự gắp túi, mở zip, rót và hàn\n🔹 Bột thường dùng trục vít, hạt dùng cân điện tử, chất lỏng và sốt dùng bơm chiết\n🔹 Trước khi đặt máy: chuẩn bị mẫu túi, mẫu sản phẩm, khối lượng mỗi túi, nguồn điện và khí nén\n\nXưởng bạn đang đóng sản phẩm gì vào túi zip, bao nhiêu gram một túi?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoituizip #maydonggoi #tuizip #donggoithucpham #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-08 09:13:31 (ID 1369168222940597_122142501621472642)",
+     "dtfb_fb_id": "1369168222940597_122142501621472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 70,
+    "vua_nap": 21,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "16",
+      "ok": true,
+      "row": 18,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-08 02:14:43"
+}
