@@ -1,0 +1,91 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": [],
+   "step": "trung"
+  },
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 464,
+    "link": "https://mayducthanh.vn/?p=464",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 464,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-ca-phe/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 4
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 464,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-ca-phe/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói cà phê bột, cà phê hạt: cần để ý gì trước khi đầu tư?\n\nCân tay dễ lệch, bột bám miệng túi, túi phồng sau vài ngày là những chuyện nhiều xưởng rang xay hay gặp. Dưới đây là các điểm nên kiểm tra.\n\n🔹 Cà phê hạt chảy rời, thường dùng cân điện tử hoặc cốc đong\n🔹 Cà phê bột dễ bám, bắc cầu trong phễu, thường dùng trục vít\n🔹 Cốc đong đo theo thể tích, đổi mức rang cần cân kiểm tra lại\n🔹 Cà phê mới rang còn nhả khí, túi kín nên tính đến van một chiều\n🔹 Màng ghép có lớp nhôm cản khí tốt hơn màng đơn\n🔹 Vùng hàn phải sạch bột và dầu thì mối hàn mới chắc\n🔹 Sản lượng còn ít có thể cân thủ công rồi hàn bằng máy hàn miệng túi liên tục\n\nXưởng bạn đang đóng cà phê hạt hay cà phê bột, mỗi gói bao nhiêu gram?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoicaphe #maydonggoi #caphe #capherangxay #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-09 09:18:19 (ID 1369168222940597_122142761853472642)",
+     "dtfb_fb_id": "1369168222940597_122142761853472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 71,
+    "vua_nap": 69,
+    "san_co": 2
+   },
+   "step": 6
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "17",
+      "ok": true,
+      "row": 19,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 7
+  }
+ ],
+ "time": "2026-12-09 02:19:30"
+}
