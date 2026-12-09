@@ -1,0 +1,5 @@
+{"steps":[
+ {"id":"sp","method":"GET","path":"/wc/v3/products?search=%C4%91%C3%B3ng%20g%C3%B3i&status=publish&per_page=40&_fields=id,name,permalink,images","pick":["id","name","permalink","images"]},
+ {"id":"cf","method":"GET","path":"/wc/v3/products?search=c%C3%A0%20ph%C3%AA&status=publish&per_page=10&_fields=id,name,permalink,images","pick":["id","name","permalink","images"]},
+ {"id":"dm","method":"GET","path":"/wc/v3/products/categories?per_page=50&_fields=id,name,slug,count","pick":["id","name","slug","count"]},
+ {"id":"bv","method":"GET","path":"/wp/v2/posts?per_page=30&_fields=id,title,link,slug,date","pick":["id","title","link","slug","date"]}]}
