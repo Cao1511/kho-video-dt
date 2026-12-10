@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 466,
+    "link": "https://mayducthanh.vn/?p=466",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 466,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-gia-vi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 466,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-gia-vi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói gia vị: gia vị bụi mịn, dễ hút ẩm, mùi mạnh nên chọn máy cần chú ý vài điểm.\n\nỚt bột, bột nêm, tiêu, nghệ mỗi loại một đặc tính, nên cách đóng gói cũng khác nhau. Dưới đây là những ý chính khi chọn máy:\n\n🔹 Bột mịn (ớt bột, nghệ, bột nêm): thường dùng định lượng trục vít, phễu kín để hạn chế bụi\n🔹 Gia vị dạng hạt (tiêu, hồi, quế vụn): dùng cốc đong hoặc cân điện tử\n🔹 Bụi bám mép túi dễ làm hàn không kín: nên lau thanh hàn mỗi ca\n🔹 Gia vị hút ẩm: giữ nguyên liệu trong thùng kín, chọn màng có lớp chắn ẩm\n🔹 Chi tiết tiếp xúc nên là inox, tháo lau kỹ khi đổi loại gia vị để khỏi lẫn mùi\n🔹 Túi đứng, túi zip hợp bán lẻ; túi hàn gối hợp gói nhỏ số lượng lớn\n\nXưởng bạn đang đóng loại gia vị nào, mỗi gói bao nhiêu gram?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoigiavi #maydonggoi #dongoigiavi #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-10 09:09:26 (ID 1369168222940597_122143005045472642)",
+     "dtfb_fb_id": "1369168222940597_122143005045472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 72,
+    "vua_nap": 71,
+    "san_co": 1
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "18",
+      "ok": true,
+      "row": 20,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-10 02:11:01"
+}
