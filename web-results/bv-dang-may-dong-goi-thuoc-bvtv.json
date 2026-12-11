@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 468,
+    "link": "https://mayducthanh.vn/?p=468",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 468,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-thuoc-bao-ve-thuc-vat/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 468,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-thuoc-bao-ve-thuc-vat/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói thuốc bảo vệ thực vật: chọn theo dạng thuốc và yêu cầu an toàn\n\nĐóng gói thuốc BVTV cần định lượng đúng và hạn chế người vận hành tiếp xúc hoạt chất. Mấy ý chính khi chọn máy:\n\n🔹 Thuốc bột: dùng trục vít định lượng, che kín và nối hút bụi\n🔹 Thuốc hạt: cốc đong hoặc cân định lượng tùy độ chính xác cần có\n🔹 Thuốc lỏng: máy chiết rót, chọn vật liệu và gioăng chịu dung môi\n🔹 Dễ tháo vệ sinh để tránh lẫn hoạt chất giữa các mẻ\n🔹 Chạy thử trên mẫu gần giống sản phẩm thật, cân kiểm nhiều túi liên tiếp\n🔹 Máy giảm tiếp xúc nhưng vẫn cần khẩu trang, găng tay, kính\n\nCơ sở của bạn đang đóng thuốc dạng bột hay dạng lỏng, mỗi gói bao nhiêu?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoi #thuocbaovethucvat #maydonggoitudong #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-11 09:10:26 (ID 1369168222940597_122143249983472642)",
+     "dtfb_fb_id": "1369168222940597_122143249983472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 73,
+    "vua_nap": 24,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "19",
+      "ok": true,
+      "row": 21,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-11 02:11:55"
+}
