@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 470,
+    "link": "https://mayducthanh.vn/?p=470",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 470,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-thuoc-thu-y/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 470,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-thuoc-thu-y/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy chiết rót thuốc thú y: chọn sao cho chính xác và sạch sẽ?\n\nThuốc thú y ghi rõ dung tích trên nhãn, nên máy chiết cần đều lượng và dễ vệ sinh. Dưới đây là những điểm xưởng nên cân nhắc trước khi chọn máy:\n\n🔹 Xác định dạng thuốc: loãng, sệt hay gel – mỗi dạng cần kiểu bơm khác nhau\n🔹 Cơ cấu định lượng ổn định, chỉnh được dung tích khi đổi quy cách chai\n🔹 Vòi chiết chống nhỏ giọt để miệng chai và nhãn không bị dính thuốc\n🔹 Phần tiếp xúc thuốc nên bằng inox, dễ tháo rửa, ít góc chết\n🔹 Rửa bơm, vòi sau mỗi lô, nhất là khi đổi sang loại thuốc khác\n🔹 Chiết thử bằng chính thuốc của xưởng rồi cân thử trước khi mua\n\nXưởng bạn đang chiết thuốc dạng nước hay dạng sệt, chai dung tích bao nhiêu?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maychietrot #thuocthuy #maychietrotthuocthuy #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-12 09:12:45 (ID 1369168222940597_122143488537472642)",
+     "dtfb_fb_id": "1369168222940597_122143488537472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 74,
+    "vua_nap": 71,
+    "san_co": 3
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "20",
+      "ok": true,
+      "row": 22,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-12 02:14:27"
+}
