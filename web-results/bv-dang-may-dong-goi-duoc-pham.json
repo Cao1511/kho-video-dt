@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 472,
+    "link": "https://mayducthanh.vn/?p=472",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 472,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-duoc-pham/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 472,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-duoc-pham/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói dược phẩm: chọn đúng loại ngay từ đầu để đỡ tốn chi phí sửa sau này.\n\nMỗi dạng thuốc cần một kiểu máy khác nhau. Chọn sai, định lượng lệch, vệ sinh khó, về sau muốn làm hồ sơ GMP cũng vất vả. Đức Thành tóm tắt những điều nên cân nhắc:\n\n🔹 Xác định dạng thuốc trước: bột, cốm, viên, dung dịch hay gel\n🔹 Định lượng chính xác là tiêu chí ưu tiên, nên chạy thử bằng chính nguyên liệu của bạn\n🔹 Bộ phận tiếp xúc thuốc nên là inox, dễ tháo lắp và lau chùi\n🔹 Có màn hình cảm ứng, lưu thông số theo từng sản phẩm\n🔹 Chuẩn bị hồ sơ kỹ thuật, quy trình vệ sinh, bảo dưỡng bằng văn bản\n🔹 Tính công suất theo sản lượng thực, chừa dư địa ghép thêm công đoạn\n\nCơ sở bạn đang đóng gói thuốc dạng nào, bột, viên hay dung dịch, và sản lượng mỗi ngày khoảng bao nhiêu?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoiduocpham #maydonggoi #maydongnang #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-13 09:12:30 (ID 1369168222940597_122143772841472642)",
+     "dtfb_fb_id": "1369168222940597_122143772841472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 75,
+    "vua_nap": 26,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "21",
+      "ok": true,
+      "row": 23,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-13 02:13:48"
+}
