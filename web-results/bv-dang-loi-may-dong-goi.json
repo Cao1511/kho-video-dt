@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 474,
+    "link": "https://mayducthanh.vn/?p=474",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 474,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/loi-may-dong-goi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 474,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/loi-may-dong-goi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Lỗi máy đóng gói: 8 sự cố xưởng nào cũng có thể gặp và cách xử lý ban đầu.\n\nHàn không kín, túi lệch, định lượng lúc đầy lúc vơi... đều làm xưởng mất thời gian và tốn nguyên liệu. Dưới đây là phần tóm tắt để bạn tự kiểm tra trước khi gọi kỹ thuật:\n\n🔹 Hàn không kín/nhăn: lau thanh hàn, chỉnh nhiệt từng bước nhỏ, xem nguyên liệu có rơi vào mép không\n🔹 Màng chạy lệch: lắp lại cuộn màng thẳng tâm, lau con lăn, cân lực căng\n🔹 Cắt lệch hình in: lau mắt đọc, chỉnh lại độ nhạy với dấu căn\n🔹 Định lượng không đều: kiểm tra chi tiết mòn, sàng nguyên liệu vón cục, làm sạch phễu\n🔹 Máy dừng/báo lỗi: đọc mã lỗi, kiểm tra cảm biến và đầu nối dây trước\n🔹 Túi phồng khí hoặc máy ồn, rung: xem lại tốc độ, bôi trơn, vòng bi và ốc vít\n\nXưởng bạn hay gặp lỗi nào nhất khi đóng gói, và bạn xử lý thế nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#loimaydonggoi #maydonggoi #baoduongmay #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-14 09:10:21 (ID 1369168222940597_122144045001472642)",
+     "dtfb_fb_id": "1369168222940597_122144045001472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 76,
+    "vua_nap": 76,
+    "san_co": 0
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "22",
+      "ok": true,
+      "row": 24,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-14 02:11:57"
+}
