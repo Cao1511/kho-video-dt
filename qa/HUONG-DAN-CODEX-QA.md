@@ -13,6 +13,7 @@ git checkout video
 Nếu `git push` đòi đăng nhập: Windows sẽ mở cửa sổ đăng nhập GitHub (tài khoản Cao1511) – ghi vào TRANG_THAI.md để anh đăng nhập 1 lần.
 
 ## Mỗi video
+0. Đọc và làm đúng `qa/QUY_CHUAN_VIDEO_QA.md` (bản chuẩn cao nhất, 1080×1920, mô phỏng isometric như QA-Lime; mã dựng D:\QUANG_AUTOMATION\07_MAU_CHUNG\QA-Lime-FHD). Video phẳng 2D/sơ sài thì KHÔNG đưa vào hàng chờ.
 1. Đặt tên `<yyyymmdd>-<ten-khong-dau>` (vd `20261218-thang-may-3-tang`). Video theo quy chuẩn AGENTS.md mục 4: 1080×1920, 20 fps, 24 giây, không nhạc nền, không giọng đọc, chỉ tiếng thiết bị; ≤ 50 MB.
 2. Chép video vào `kho-github\qa\video\<ten>.mp4` (giữ bản gốc ở 04_SAN_SANG_DANG).
 3. Viết `kho-github\qa\caption\<ten>.json`:

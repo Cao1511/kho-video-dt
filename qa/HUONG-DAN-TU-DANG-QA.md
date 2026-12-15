@@ -35,5 +35,6 @@ cho(){ sleep 12; for i in $(seq 1 30); do git pull -q --rebase origin video 2>/d
 "Quang Automation hôm nay: hẹn TikTok+FB STT a (11:47), b (19:37), c (21:09); YouTube STT d (20:13). Hôm qua đã lên: <link ngắn gọn hoặc số bài>. Còn <n> video chờ đăng."
 
 ## Quy tắc
+- Chỉ lấy dòng Trạng thái đúng "Chờ đăng". "Chờ duyệt", "Tạm dừng", "Huỷ" thì bỏ qua. File video không còn trong qa/video → bỏ qua và ghi chú.
 - Không seeding, không tự bình luận. Không đăng lại bài đã đăng, không xoá bài. Không sửa tab Sheet khác, không đụng thư mục video/ của Máy Đức Thành.
 - Không xoá file mp4 trong qa/video (kho chỉ ~2 MB/video).
