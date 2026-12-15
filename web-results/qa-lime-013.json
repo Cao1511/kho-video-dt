@@ -1,0 +1,440 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "13",
+      "ok": true,
+      "row": 15,
+      "ghi": [
+       "Trạng thái",
+       "Link video"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "head": [
+    "STT",
+    "Tên máy",
+    "Link video",
+    "Trạng thái",
+    "Thời gian đăng",
+    "YouTube",
+    "Facebook",
+    "TikTok",
+    "Bài web",
+    "Ghi chú"
+   ],
+   "data": [
+    {
+     "STT": "1",
+     "Tên máy": "Bãi đỗ xe tự động",
+     "Link video": "qa/video/001-bai-do-xe-tu-dong.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 18:57",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 15/12 18:57"
+    },
+    {
+     "STT": "2",
+     "Tên máy": "Hai bơm luân phiên",
+     "Link video": "qa/video/002-hai-bom-luan-phien.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 19:37",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 16/12 20:13"
+    },
+    {
+     "STT": "3",
+     "Tên máy": "Cửa trượt tự động",
+     "Link video": "qa/video/003-cua-truot-tu-dong.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 21:09",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 17/12 20:13"
+    },
+    {
+     "STT": "4",
+     "Tên máy": "Đếm đủ 5 hộp thì dừng",
+     "Link video": "qa/video/004-dem-du-5-hop-thi-dung.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Video đã thay bản 1080×1920 (15/12 19:55)"
+    },
+    {
+     "STT": "5",
+     "Tên máy": "Lọc nhiễu khi đếm hộp",
+     "Link video": "qa/video/005-loc-nhieu-khi-dem-hop.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Video đã thay bản 1080×1920 (15/12 19:55)"
+    },
+    {
+     "STT": "6",
+     "Tên máy": "Đảo chiều động cơ",
+     "Link video": "qa/video/20261215-dao-chieu.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "7",
+     "Tên máy": "Đèn giao thông",
+     "Link video": "qa/video/20261215-den-giao-thong.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "8",
+     "Tên máy": "Khởi động sao – tam giác",
+     "Link video": "qa/video/20261215-sao-tam-giac.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "9",
+     "Tên máy": "Máy ép an toàn hai tay",
+     "Link video": "qa/video/20261215-may-ep-hai-tay.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Công nhân dán băng dính giữ 1 nút để rảnh tay – máy ép có chạy không? | Thiết bị: máy ép thủy lực, 2 nút nhấn X0/X1, van xuống Y0, đèn lỗi Y1 | Logic: phải nhấn cả 2 nút lệch nhau ≤0,5 s mới ép; nhả 1 tay là piston dừng ngay; 1 nút bị giữ sẵn → khóa + báo lỗi, nhả cả 2 mới reset | Cảnh: thử 3 lần: nhấn đúng / nhấn lệch 1 s / dán băng dính"
+    },
+    {
+     "STT": "10",
+     "Tên máy": "Bồn nước 3 phao chống bơm chạy khô",
+     "Link video": "qa/video/20261215-bon-nuoc-ba-phao.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Phao báo đầy nhưng bồn trống trơn – PLC xử lý sao? | Thiết bị: bồn + bơm Y0, phao thấp X0, phao cao X1, phao bể ngầm X2, còi Y1 | Logic: dưới phao thấp → bơm chạy, chạm phao cao → dừng (trễ mức); bể ngầm cạn → cấm bơm chống chạy khô; phao cao ON mà phao thấp OFF = phao kẹt → dừng bơm + còi | Cảnh: chu kỳ bình thường rồi phao cao bị kẹt"
+    },
+    {
+     "STT": "11",
+     "Tên máy": "Băng tải loại hộp hàng lỗi",
+     "Link video": "qa/video/20261215-loai-hop-loi.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Hộp lỗi phát hiện ở đầu băng, xi lanh ở cuối băng – làm sao đẩy đúng hộp? | Thiết bị: băng tải, cảm biến kiểm tra X0, cảm biến đếm bước/encoder X1, xi lanh đẩy Y0 cách 4 vị trí | Logic: thanh ghi dịch (SFT/BSHF) nhớ hộp lỗi, mỗi bước dịch 1 ô, ô cuối = 1 thì đẩy | Cảnh: 6 hộp chạy qua, hộp 2 và 5 lỗi bị đẩy ra đúng chỗ, hiện các ô nhớ chạy theo"
+    },
+    {
+     "STT": "12",
+     "Tên máy": "Máy nén khí giữ áp 6–8 bar",
+     "Link video": "qa/video/20261215-may-nen-khi.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Tại sao máy nén không chạy lại ngay khi áp vừa xuống dưới 8 bar? | Thiết bị: máy nén Y0, cảm biến áp (analog D0), đồng hồ áp, đèn chờ Y1 | Logic: dưới 6 bar thì chạy, đạt 8 bar thì dừng (vùng trễ chống bật tắt liên tục); vừa dừng phải chờ ≥60 s mới được chạy lại bảo vệ động cơ | Cảnh: xả khí dùng, áp tụt, máy chờ hết thời gian rồi mới chạy"
+    },
+    {
+     "STT": "13",
+     "Tên máy": "Cửa cuốn gặp vật cản tự dừng",
+     "Link video": "qa/video/20261215-cua-cuon-vat-can.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Cửa cuốn đang đóng thì ô tô lùi vào – PLC phải làm gì trong 0,1 giây? | Thiết bị: cửa cuốn, motor lên Y0/xuống Y1 (khóa chéo), công tắc hành trình trên X2/dưới X3, mắt quang vật cản X4, nút mở X0/đóng X1 | Logic: đang xuống mà X4 bị che → dừng ngay rồi đảo lên đến hết; hai chiều không bao giờ cùng ON | Cảnh: đóng bình thường, sau đó xe lùi vào giữa chừng"
+    },
+    {
+     "STT": "14",
+     "Tên máy": "Đèn cầu thang hẹn giờ",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Đang đi giữa cầu thang thì đèn tắt – lỗi do ai? | Thiết bị: cầu thang 3 tầng, nút nhấn mỗi tầng X0–X2, đèn Y0 | Logic: nhấn bất kỳ nút → sáng 60 s (mô phỏng rút gọn 6 s); nhấn lại khi đang sáng → đếm lại từ đầu; 5 s cuối đèn nháy báo sắp tắt | Cảnh: người đi lên, nhấn giữa chừng để gia hạn"
+    },
+    {
+     "STT": "15",
+     "Tên máy": "Chuông giờ nghỉ nhà xưởng",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Vì sao chuông xưởng kêu đúng 11:30 mà không cần ai bấm? | Thiết bị: đồng hồ thời gian thực RTC trong PLC, chuông Y0, công tắc ngày nghỉ X0 | Logic: so sánh giờ RTC với các mốc 7:30/11:30/13:00/17:00, kêu 5 s; công tắc ngày nghỉ bật → không kêu | Cảnh: đồng hồ tua nhanh, chuông kêu đúng mốc"
+    },
+    {
+     "STT": "16",
+     "Tên máy": "Máy rửa xe tự động",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Xe vào khoang rửa, PLC chạy mấy bước mới xong? | Thiết bị: cảm biến xe X0, nút bắt đầu X1, vòi nước Y0, xà phòng Y1, chổi Y2, máy sấy Y3 | Logic: chuỗi bước nối tiếp: nước 4 s → xà phòng 4 s → chổi 5 s → nước 4 s → sấy 5 s; xe rời vị trí giữa chừng → dừng tất cả | Cảnh: thanh tiến trình từng bước"
+    },
+    {
+     "STT": "17",
+     "Tên máy": "Đèn đường tự bật theo trời tối",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Chạng vạng mây kéo qua, đèn đường có bật tắt liên tục không? | Thiết bị: cảm biến ánh sáng X0, đèn đường Y0 | Logic: trời tối liên tục 10 s mới bật, sáng liên tục 10 s mới tắt (lọc nhiễu bằng timer) | Cảnh: đám mây che nắng 3 s → đèn không bật; tối thật → bật"
+    },
+    {
+     "STT": "18",
+     "Tên máy": "Thang máy 2 tầng",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Cửa thang máy đang mở, bấm gọi tầng có chạy không? | Thiết bị: cabin, nút gọi tầng 1 X0/tầng 2 X1, công tắc tầng X2/X3, cửa đóng X4, motor lên Y0/xuống Y1 | Logic: chỉ chạy khi cửa đã đóng; đến tầng thì dừng; lên/xuống khóa chéo | Cảnh: gọi khi cửa mở → chờ đóng cửa rồi mới chạy"
+    },
+    {
+     "STT": "19",
+     "Tên máy": "Quạt hút khí hầm gửi xe",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Hầm xe đông giờ tan tầm – quạt hút tự tăng tốc thế nào? | Thiết bị: cảm biến CO (analog), quạt tốc độ thấp Y0, cao Y1, đèn cảnh báo Y2 | Logic: CO > 50 ppm → chạy thấp; > 100 ppm → chạy cao; > 200 ppm → đèn cảnh báo; tắt có trễ 30 s | Cảnh: xe vào đông, chỉ số CO tăng dần"
+    },
+    {
+     "STT": "20",
+     "Tên máy": "Barie bãi xe",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Xe đang nằm dưới barie thì barie có hạ xuống không? | Thiết bị: đầu đọc thẻ X0, vòng từ dưới barie X1, barie lên Y0/xuống Y1, công tắc hành trình X2/X3 | Logic: quẹt thẻ → nâng; xe qua hết vòng từ mới hạ; đang hạ mà có xe → nâng lại | Cảnh: 2 xe nối đuôi, xe thứ 2 chen vào"
+    },
+    {
+     "STT": "21",
+     "Tên máy": "Máy chiết rót theo thời gian",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Chai đang chạy trên băng, làm sao rót đúng miệng chai? | Thiết bị: băng tải Y0, cảm biến chai X0, van rót Y1 | Logic: chai đến → dừng băng, mở van 3 s, chờ 0,5 s cho ráo rồi chạy băng tiếp; không có chai thì không mở van | Cảnh: dòng chai, có một chỗ trống không chai"
+    },
+    {
+     "STT": "22",
+     "Tên máy": "Máy dán nhãn chai",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Cảm biến thấy chai rồi sao không dán ngay? | Thiết bị: băng tải, cảm biến chai X0, động cơ cấp nhãn Y0, cảm biến khe nhãn X1 | Logic: thấy chai → trễ 0,4 s cho chai tới đầu dán → cấp nhãn tới khi gặp khe nhãn thì dừng | Cảnh: so sánh dán không trễ (lệch) và có trễ (đúng)"
+    },
+    {
+     "STT": "23",
+     "Tên máy": "Tháp đèn báo 3 màu",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Xanh, vàng, đỏ trên máy công nghiệp nghĩa là gì? | Thiết bị: tháp đèn xanh Y0, vàng Y1, đỏ Y2, còi Y3, nút chạy X0, dừng X1, lỗi X2, nút xác nhận X3 | Logic: chạy = xanh; dừng chờ = vàng; lỗi = đỏ nháy + còi; bấm xác nhận → còi tắt, đỏ sáng liên tục đến khi hết lỗi | Cảnh: máy chạy rồi gặp lỗi"
+    },
+    {
+     "STT": "24",
+     "Tên máy": "Lò sấy giữ nhiệt",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Lò cài 80 °C, sao nhiệt độ không đứng yên ở 80? | Thiết bị: cảm biến nhiệt (analog), điện trở nhiệt Y0, quạt Y1, còi quá nhiệt Y2 | Logic: dưới 78 °C bật nhiệt, trên 82 °C tắt; vượt 95 °C → cắt khẩn + còi, phải reset | Cảnh: đồ thị nhiệt độ dao động quanh 80"
+    },
+    {
+     "STT": "25",
+     "Tên máy": "Nút dừng khẩn cấp",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Nhấn nút đỏ dừng khẩn rồi nhả ra – máy có chạy lại không? | Thiết bị: E-stop X0 (tiếp điểm thường đóng), nút reset X1, nút chạy X2, động cơ Y0 | Logic: E-stop cắt ngay; nhả E-stop vẫn không chạy; phải reset rồi bấm chạy lại | Cảnh: so sánh mạch sai (tự chạy lại) và mạch đúng"
+    },
+    {
+     "STT": "26",
+     "Tên máy": "Ba băng tải nối tiếp",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Ba băng tải nối nhau, bật cái nào trước để hàng không bị dồn? | Thiết bị: băng 1 Y0, băng 2 Y1, băng 3 Y2, nút chạy X0, dừng X1 | Logic: khởi động ngược dòng 3 → 2 → 1 cách 2 s; dừng xuôi dòng 1 → 2 → 3 cách 3 s cho băng xả hết hàng | Cảnh: hiện hàng dồn khi làm sai thứ tự"
+    },
+    {
+     "STT": "27",
+     "Tên máy": "Bồn trộn 2 nguyên liệu",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Trộn sơn tự động – PLC biết khi nào đủ để trộn? | Thiết bị: van A Y0, van B Y1, motor trộn Y2, van xả Y3, phao mức 1 X0, mức 2 X1, đáy X2 | Logic: nạp A đến mức 1 → nạp B đến mức 2 → trộn 6 s → xả đến khi cạn → lặp | Cảnh: màu nước trong bồn đổi dần"
+    },
+    {
+     "STT": "28",
+     "Tên máy": "Động cơ quá tải nhảy rơ le nhiệt",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Băng tải chở quá nặng – ai cứu động cơ khỏi cháy? | Thiết bị: rơ le nhiệt X0, động cơ Y0, đèn lỗi Y1, nút reset X1 | Logic: rơ le nhiệt tác động → dừng + báo lỗi; đếm số lần quá tải, 3 lần trong ca → khóa, gọi bảo trì | Cảnh: chất hàng nặng, dòng điện tăng"
+    },
+    {
+     "STT": "29",
+     "Tên máy": "Phòng không người tự tắt đèn",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Người cuối cùng ra khỏi phòng, đèn tự tắt bằng cách nào? | Thiết bị: 2 cảm biến cửa X0 (ngoài) X1 (trong), đèn Y0, bộ đếm C0 | Logic: phân biệt vào/ra theo thứ tự cảm biến; vào +1, ra −1; còn 0 người → tắt đèn sau 5 s | Cảnh: 3 người vào, lần lượt ra"
+    },
+    {
+     "STT": "30",
+     "Tên máy": "Tưới cây tự động",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Đất khô lúc 12 giờ trưa – có nên tưới không? | Thiết bị: cảm biến độ ẩm X0, RTC, bơm tưới Y0, cảm biến mưa X1 | Logic: đất khô và trong khung 6–9 h hoặc 17–19 h mới tưới; tưới tối đa 10 phút; đang mưa thì không tưới | Cảnh: khô buổi trưa → chờ đến chiều mới tưới"
+    },
+    {
+     "STT": "31",
+     "Tên máy": "Máy khoan tự động",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Phôi chưa kẹp chặt thì mũi khoan có xuống không? | Thiết bị: xi lanh kẹp Y0, cảm biến kẹp xong X0, mũi khoan quay Y1, xi lanh xuống Y2, công tắc trên X1/dưới X2 | Logic: kẹp → khoan quay → xuống đến X2 → lên đến X1 → dừng quay → nhả kẹp | Cảnh: chu trình 1 phôi, có hiện bước"
+    },
+    {
+     "STT": "32",
+     "Tên máy": "Có điện lại máy không tự chạy",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Mất điện rồi có điện lại – máy có tự chạy không? | Thiết bị: nút chạy X0, dừng X1, động cơ Y0 | Logic: dùng mạch tự giữ bằng rơ le thường (không dùng ô nhớ giữ khi mất điện) để máy KHÔNG tự chạy; so sánh với ô nhớ giữ (M chốt) tự chạy lại nguy hiểm | Cảnh: tay công nhân đang ở gần máy khi có điện lại"
+    },
+    {
+     "STT": "33",
+     "Tên máy": "Phát hiện kẹt hàng băng tải",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Hộp bị kẹt giữa băng – PLC phát hiện ra sao? | Thiết bị: băng tải Y0, cảm biến cuối băng X0, còi Y1 | Logic: cảm biến bị che liên tục quá 3 s = kẹt; hoặc 8 s không thấy hộp nào đi qua = mất hàng; báo còi và dừng băng | Cảnh: 2 loại lỗi lần lượt"
+    }
+   ],
+   "step": 1
+  }
+ ],
+ "time": "2026-12-15 13:31:56"
+}
