@@ -1,0 +1,9 @@
+{
+ "stt": 11,
+ "ten": "Bơm cấp nước",
+ "file": "qa/video/011-bom-cap-nuoc.mp4",
+ "tiktok_title": "Bơm cấp nước | PLC",
+ "vi": "Qua phao thấp sao bơm vẫn chạy?\n\nCấp nước vào bồn đệm của dây chuyền rửa. Dùng tự giữ giữa hai ngưỡng. Mất nước nguồn sẽ xóa lệnh bơm.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+ "yt_title": "Why Is the Pump Still Running? #PLC",
+ "yt_text": "The level passed the low float, so why is the pump still running?\n\nA latch between two levels keeps the pump on until the high level. Losing the water supply clears the pump command.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

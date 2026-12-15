@@ -1,0 +1,9 @@
+{
+ "stt": 3,
+ "ten": "Cửa trượt tự động",
+ "file": "qa/video/003-cua-truot-tu-dong.mp4",
+ "tiktok_title": "Cửa trượt tự động | PLC",
+ "vi": "3 giây được tính từ lúc cửa mở hết, hay từ lúc người rời đi?\n\nCửa trượt tự động dùng cảm biến PIR và mắt quang. Timer TOF chỉ bắt đầu đếm khi cả hai tín hiệu cùng tắt, nên cửa giữ mở thêm 3 giây sau khi lối đi đã trống. Có người mới đi vào thì bộ đếm bị hủy.\n\nBạn trả lời đúng chưa? Bình luận đáp án trước khi xem hết video nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+ "yt_title": "When Does the Door Timer Start? #PLC",
+ "yt_text": "Does the 3-second delay start when the door is fully open, or when the person walks away?\n\nThis automatic sliding door uses a PIR sensor and a light curtain. The TOF timer only starts when both signals are off, so the door stays open 3 more seconds after the doorway is clear. A new person entering cancels the countdown.\n\nDid you guess right? Drop your answer before the video ends. Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

@@ -1,0 +1,9 @@
+{
+ "stt": 1,
+ "ten": "Bãi đỗ xe tự động",
+ "file": "qa/video/001-bai-do-xe-tu-dong.mp4",
+ "tiktok_title": "Bãi đỗ xe tự động | PLC",
+ "vi": "Bãi đã đầy, vì sao xe bên trong vẫn ra được?\n\nBãi 5 chỗ dùng bộ đếm lên/xuống CTUD: xe vào cộng 1, xe ra trừ 1. Đủ 5 xe thì đèn FULL sáng và khóa lối vào, còn lối ra vẫn được đếm bình thường.\n\nNếu là bạn, bạn sẽ dùng cảm biến gì để nhận xe ở cổng? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctud #quangautomation",
+ "yt_title": "Full Parking Lot, Cars Still Leave? #PLC",
+ "yt_text": "The lot is full, so why can cars inside still leave?\n\nA 5-space car park runs on a PLC up/down counter (CTUD): entry adds 1, exit subtracts 1. At 5 cars the FULL lamp turns on and blocks the entrance, but exits are still counted.\n\nWhich sensor would you use to detect cars at the gate? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

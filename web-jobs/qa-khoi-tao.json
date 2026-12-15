@@ -1,0 +1,334 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Bãi đỗ xe tự động",
+      "Link video": "qa/video/001-bai-do-xe-tu-dong.mp4",
+      "Bài YouTube": "Tiêu đề: Full Parking Lot, Cars Still Leave? #PLC\n\nThe lot is full, so why can cars inside still leave?\n\nA 5-space car park runs on a PLC up/down counter (CTUD): entry adds 1, exit subtracts 1. At 5 cars the FULL lamp turns on and blocks the entrance, but exits are still counted.\n\nWhich sensor would you use to detect cars at the gate? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Bãi đã đầy, vì sao xe bên trong vẫn ra được?\n\nBãi 5 chỗ dùng bộ đếm lên/xuống CTUD: xe vào cộng 1, xe ra trừ 1. Đủ 5 xe thì đèn FULL sáng và khóa lối vào, còn lối ra vẫn được đếm bình thường.\n\nNếu là bạn, bạn sẽ dùng cảm biến gì để nhận xe ở cổng? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctud #quangautomation",
+      "Bài TikTok": "Tiêu đề: Bãi đỗ xe tự động | PLC\n\nBãi đã đầy, vì sao xe bên trong vẫn ra được?\n\nBãi 5 chỗ dùng bộ đếm lên/xuống CTUD: xe vào cộng 1, xe ra trừ 1. Đủ 5 xe thì đèn FULL sáng và khóa lối vào, còn lối ra vẫn được đếm bình thường.\n\nNếu là bạn, bạn sẽ dùng cảm biến gì để nhận xe ở cổng? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctud #quangautomation",
+      "Trạng thái": "Đã hẹn",
+      "Thời gian đăng": "15/12/2026 18:57",
+      "Ghi chú": "YouTube: hẹn 15/12 18:57"
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Hai bơm luân phiên",
+      "Link video": "qa/video/002-hai-bom-luan-phien.mp4",
+      "Bài YouTube": "Tiêu đề: P1 Has Priority, So Why Is P2 Running? #PLC\n\nThe screen says P1 has priority, so why is P2 running?\n\nTwo water pumps alternate duty: after each fill cycle an F_TRIG pulse flips the priority bit. When P1 faults, P2 takes over even though it is still P1's turn. The two pump outputs are never on at the same time.\n\nIs alternating turns enough to wear both pumps evenly? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Màn hình ghi ưu tiên P1, sao P2 lại chạy?\n\nHai bơm cấp nước chạy luân phiên: mỗi lần bơm xong, xung F_TRIG đảo lượt ưu tiên. Khi P1 báo lỗi, P2 tự tiếp quản dù lượt vẫn đang là của P1. Hai lệnh bơm không bao giờ cùng bật.\n\nTheo bạn, chia đều lượt chạy đã đủ để hai bơm mòn đều chưa? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Bài TikTok": "Tiêu đề: Hai bơm luân phiên | PLC\n\nMàn hình ghi ưu tiên P1, sao P2 lại chạy?\n\nHai bơm cấp nước chạy luân phiên: mỗi lần bơm xong, xung F_TRIG đảo lượt ưu tiên. Khi P1 báo lỗi, P2 tự tiếp quản dù lượt vẫn đang là của P1. Hai lệnh bơm không bao giờ cùng bật.\n\nTheo bạn, chia đều lượt chạy đã đủ để hai bơm mòn đều chưa? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Trạng thái": "Đã hẹn",
+      "Thời gian đăng": "15/12/2026 19:37",
+      "Ghi chú": "YouTube: hẹn 16/12 20:13"
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Cửa trượt tự động",
+      "Link video": "qa/video/003-cua-truot-tu-dong.mp4",
+      "Bài YouTube": "Tiêu đề: When Does the Door Timer Start? #PLC\n\nDoes the 3-second delay start when the door is fully open, or when the person walks away?\n\nThis automatic sliding door uses a PIR sensor and a light curtain. The TOF timer only starts when both signals are off, so the door stays open 3 more seconds after the doorway is clear. A new person entering cancels the countdown.\n\nDid you guess right? Drop your answer before the video ends. Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "3 giây được tính từ lúc cửa mở hết, hay từ lúc người rời đi?\n\nCửa trượt tự động dùng cảm biến PIR và mắt quang. Timer TOF chỉ bắt đầu đếm khi cả hai tín hiệu cùng tắt, nên cửa giữ mở thêm 3 giây sau khi lối đi đã trống. Có người mới đi vào thì bộ đếm bị hủy.\n\nBạn trả lời đúng chưa? Bình luận đáp án trước khi xem hết video nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Cửa trượt tự động | PLC\n\n3 giây được tính từ lúc cửa mở hết, hay từ lúc người rời đi?\n\nCửa trượt tự động dùng cảm biến PIR và mắt quang. Timer TOF chỉ bắt đầu đếm khi cả hai tín hiệu cùng tắt, nên cửa giữ mở thêm 3 giây sau khi lối đi đã trống. Có người mới đi vào thì bộ đếm bị hủy.\n\nBạn trả lời đúng chưa? Bình luận đáp án trước khi xem hết video nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Đã hẹn",
+      "Thời gian đăng": "15/12/2026 21:09",
+      "Ghi chú": "YouTube: hẹn 17/12 20:13"
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Đếm đủ 5 hộp thì dừng",
+      "Link video": "qa/video/004-dem-du-5-hop-thi-dung.mp4",
+      "Bài YouTube": "Tiêu đề: Count 5 Boxes, Then Stop #PLC\n\nThe 5th box is still blocking the sensor at reset. Does it count as a new box?\n\nA conveyor collects batches of 5 boxes. The CTU counts each rising edge of the photo sensor; at 5 a normally closed counter contact breaks the run command and the lamp flashes.\n\nDoes resetting while the sensor is blocked add one to the count? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Hộp thứ năm vẫn che cảm biến khi reset, nó có thành hộp mới không?\n\nBăng tải gom từng lô 5 hộp. Bộ đếm CTU tăng ở mỗi cạnh lên của mắt quang; đủ 5 hộp thì tiếp điểm thường đóng của C1 ngắt lệnh chạy băng và đèn nháy báo đủ lô.\n\nReset lúc hộp còn che cảm biến thì bộ đếm có nhảy lên 1 không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Bài TikTok": "Tiêu đề: Đếm đủ 5 hộp thì dừng | PLC\n\nHộp thứ năm vẫn che cảm biến khi reset, nó có thành hộp mới không?\n\nBăng tải gom từng lô 5 hộp. Bộ đếm CTU tăng ở mỗi cạnh lên của mắt quang; đủ 5 hộp thì tiếp điểm thường đóng của C1 ngắt lệnh chạy băng và đèn nháy báo đủ lô.\n\nReset lúc hộp còn che cảm biến thì bộ đếm có nhảy lên 1 không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Lọc nhiễu khi đếm hộp",
+      "Link video": "qa/video/005-loc-nhieu-khi-dem-hop.mp4",
+      "Bài YouTube": "Tiêu đề: Sensor On, Counter Still Zero? #PLC\n\nThe photo sensor flickered on, so why is the counter still zero?\n\nA short glitch can be miscounted as a product. Here the signal must stay on for 200 ms before a TON confirms it, and only then does the CTU count the rising edge.\n\nSame count of 5 as the last video, so why does the belt keep running this time? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Mắt quang sáng mà bộ đếm vẫn bằng 0?\n\nMột xung ngắn do tín hiệu chập chờn có thể bị đếm nhầm thành sản phẩm. Ở đây tín hiệu phải giữ liên tục 200 ms thì timer TON mới xác nhận, rồi bộ đếm CTU mới nhận cạnh lên.\n\nCùng đếm đến 5 như bài trước, vì sao lần này băng vẫn chạy? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Bài TikTok": "Tiêu đề: Lọc nhiễu khi đếm hộp | PLC\n\nMắt quang sáng mà bộ đếm vẫn bằng 0?\n\nMột xung ngắn do tín hiệu chập chờn có thể bị đếm nhầm thành sản phẩm. Ở đây tín hiệu phải giữ liên tục 200 ms thì timer TON mới xác nhận, rồi bộ đếm CTU mới nhận cạnh lên.\n\nCùng đếm đến 5 như bài trước, vì sao lần này băng vẫn chạy? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Quạt hút nhà xưởng",
+      "Link video": "qa/video/006-quat-hut-nha-xuong.mp4",
+      "Bài YouTube": "Tiêu đề: Why Does the Fan Keep Running? #PLC\n\nYou released START, so why is the exhaust fan still running?\n\nA seal-in (latching) contact in parallel with the start button keeps the command on. STOP or a trip clears it, and after a fault the fan waits for a new start.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Nhả nút, sao quạt vẫn chạy?\n\nThông gió khu đóng gói bằng nút nhấn nhả. Dùng tiếp điểm tự giữ song song nút chạy. Dừng hoặc lỗi sẽ xóa lệnh.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #tugiu #quangautomation",
+      "Bài TikTok": "Tiêu đề: Quạt hút nhà xưởng | PLC\n\nNhả nút, sao quạt vẫn chạy?\n\nThông gió khu đóng gói bằng nút nhấn nhả. Dùng tiếp điểm tự giữ song song nút chạy. Dừng hoặc lỗi sẽ xóa lệnh.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #tugiu #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Hút bụi hai trạm",
+      "Link video": "qa/video/007-hut-bui-hai-tram.mp4",
+      "Bài YouTube": "Tiêu đề: Two Stations, One Dust Fan #PLC\n\nStation A switches off. Does the shared dust fan stop?\n\nTwo suction requests are wired in parallel, with a no-fault condition in series. The fan only stops when both stations are off or a fault occurs.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Tắt trạm A, quạt có dừng?\n\nMột quạt hút chung cho hai bàn chà nhám. Ghép song song hai yêu cầu hút, đặt điều kiện không lỗi nối tiếp.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #quathut #quangautomation",
+      "Bài TikTok": "Tiêu đề: Hút bụi hai trạm | PLC\n\nTắt trạm A, quạt có dừng?\n\nMột quạt hút chung cho hai bàn chà nhám. Ghép song song hai yêu cầu hút, đặt điều kiện không lỗi nối tiếp.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #quathut #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Đèn kho tự động",
+      "Link video": "qa/video/008-den-kho-tu-dong.mp4",
+      "Bài YouTube": "Tiêu đề: Why Is the Warehouse Light Off? #PLC\n\nSomeone walked in, so why is the light still off?\n\nThe auto lighting bit needs darkness AND motion at the same time. A manual switch can turn the lamp on independently.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Có người, sao đèn chưa sáng?\n\nChiếu sáng lối lấy hàng theo độ sáng và chuyển động. Tạo bit nhu cầu tự động khi vừa tối vừa có người. Lệnh tay có thể bật đèn độc lập.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #cambien #quangautomation",
+      "Bài TikTok": "Tiêu đề: Đèn kho tự động | PLC\n\nCó người, sao đèn chưa sáng?\n\nChiếu sáng lối lấy hàng theo độ sáng và chuyển động. Tạo bit nhu cầu tự động khi vừa tối vừa có người. Lệnh tay có thể bật đèn độc lập.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #cambien #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Băng tải nối tiếp",
+      "Link video": "qa/video/009-bang-tai-noi-tiep.mp4",
+      "Bài YouTube": "Tiêu đề: Conveyor Handoff Logic #PLC\n\nThe next conveyor stops. What should the one before it do?\n\nBoxes are only fed when the receiving section is ready and not full. A waiting lamp shows a request that is being held back.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Đoạn sau dừng, đoạn trước thì sao?\n\nCấp thùng từ băng tải đầu vào sang đoạn nhận hàng. Chỉ cấp khi đoạn nhận sẵn sàng và chưa đầy. Đèn chờ bật khi có yêu cầu bị giữ lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bangtai #quangautomation",
+      "Bài TikTok": "Tiêu đề: Băng tải nối tiếp | PLC\n\nĐoạn sau dừng, đoạn trước thì sao?\n\nCấp thùng từ băng tải đầu vào sang đoạn nhận hàng. Chỉ cấp khi đoạn nhận sẵn sàng và chưa đầy. Đèn chờ bật khi có yêu cầu bị giữ lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bangtai #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Van tưới tự động",
+      "Link video": "qa/video/010-van-tuoi-tu-dong.mp4",
+      "Bài YouTube": "Tiêu đề: Why Is the Irrigation Valve Shut? #PLC\n\nIt's watering time, so why is the valve still closed?\n\nThe schedule is combined with a dry-soil request, and the valve is locked out when the supply tank is empty.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Đến giờ mà van vẫn đóng?\n\nTưới nhà màng theo lịch và độ ẩm đất. Ghép lịch tưới với yêu cầu đất khô, khóa van khi bồn nguồn hết nước.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #vantuoi #quangautomation",
+      "Bài TikTok": "Tiêu đề: Van tưới tự động | PLC\n\nĐến giờ mà van vẫn đóng?\n\nTưới nhà màng theo lịch và độ ẩm đất. Ghép lịch tưới với yêu cầu đất khô, khóa van khi bồn nguồn hết nước.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #vantuoi #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Bơm cấp nước",
+      "Link video": "qa/video/011-bom-cap-nuoc.mp4",
+      "Bài YouTube": "Tiêu đề: Why Is the Pump Still Running? #PLC\n\nThe level passed the low float, so why is the pump still running?\n\nA latch between two levels keeps the pump on until the high level. Losing the water supply clears the pump command.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Qua phao thấp sao bơm vẫn chạy?\n\nCấp nước vào bồn đệm của dây chuyền rửa. Dùng tự giữ giữa hai ngưỡng. Mất nước nguồn sẽ xóa lệnh bơm.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Bài TikTok": "Tiêu đề: Bơm cấp nước | PLC\n\nQua phao thấp sao bơm vẫn chạy?\n\nCấp nước vào bồn đệm của dây chuyền rửa. Dùng tự giữ giữa hai ngưỡng. Mất nước nguồn sẽ xóa lệnh bơm.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Bơm thoát hố gom",
+      "Link video": "qa/video/012-bom-thoat-ho-gom.mp4",
+      "Bài YouTube": "Tiêu đề: Sump Pump: When Does It Stop? #PLC\n\nThe high alarm cleared. Has the sump pump stopped yet?\n\nHigh level starts the pump, low level stops it. A separate high-high level raises an independent alarm.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Hết báo cao, bơm dừng chưa?\n\nThoát nước từ hố gom trong tầng kỹ thuật. Mức cao khởi động bơm, mức thấp ngắt bơm. Mức rất cao phát cảnh báo độc lập.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Bài TikTok": "Tiêu đề: Bơm thoát hố gom | PLC\n\nHết báo cao, bơm dừng chưa?\n\nThoát nước từ hố gom trong tầng kỹ thuật. Mức cao khởi động bơm, mức thấp ngắt bơm. Mức rất cao phát cảnh báo độc lập.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Quạt làm mát tủ",
+      "Link video": "qa/video/013-quat-lam-mat-tu.mp4",
+      "Bài YouTube": "Tiêu đề: Why Two Temperature Setpoints? #PLC\n\nWhy does a cabinet cooling fan need two temperature thresholds?\n\nThe fan turns on at 38°C and off at 32°C. The hysteresis band stops the fan from switching on and off constantly.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Vì sao cần hai ngưỡng nhiệt?\n\nLàm mát tủ điều khiển khi nhiệt độ tăng. Bật quạt từ 38°C, tắt khi về 32°C. Dải trễ giảm đóng cắt liên tục.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #nhietdo #quangautomation",
+      "Bài TikTok": "Tiêu đề: Quạt làm mát tủ | PLC\n\nVì sao cần hai ngưỡng nhiệt?\n\nLàm mát tủ điều khiển khi nhiệt độ tăng. Bật quạt từ 38°C, tắt khi về 32°C. Dải trễ giảm đóng cắt liên tục.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #nhietdo #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Cấp khí theo áp suất",
+      "Link video": "qa/video/014-cap-khi-theo-ap-suat.mp4",
+      "Bài YouTube": "Tiêu đề: 7 Bar: Charge or Rest? #PLC\n\nThe receiver reads 7 bar. Should the compressor charge or rest?\n\nThe charge request is held between 6 and 8 bar, so 7 bar depends on which way the pressure is moving. A fault clears the request.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Áp suất 7 bar, nạp hay nghỉ?\n\nTạo yêu cầu nạp khí cho bộ điều khiển máy nén. Giữ yêu cầu nạp từ 6 đến 8 bar. Lỗi xóa yêu cầu.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #apsuat #quangautomation",
+      "Bài TikTok": "Tiêu đề: Cấp khí theo áp suất | PLC\n\nÁp suất 7 bar, nạp hay nghỉ?\n\nTạo yêu cầu nạp khí cho bộ điều khiển máy nén. Giữ yêu cầu nạp từ 6 đến 8 bar. Lỗi xóa yêu cầu.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #apsuat #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Bồn trộn theo mức",
+      "Link video": "qa/video/015-bon-tron-theo-muc.mp4",
+      "Bài YouTube": "Tiêu đề: Mixer Interlock Logic #PLC\n\nThe drain valve opens. What happens to the mixer?\n\nThe agitator only runs when the level is high enough and the drain is closed. A waiting lamp explains why the command was refused.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Mở van xả, cánh khuấy thế nào?\n\nKhuấy dung dịch trong bồn pha có van xả đáy. Cấp lệnh khuấy khi đủ mức và không xả. Đèn chờ giải thích lệnh bị từ chối.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #khuay #quangautomation",
+      "Bài TikTok": "Tiêu đề: Bồn trộn theo mức | PLC\n\nMở van xả, cánh khuấy thế nào?\n\nKhuấy dung dịch trong bồn pha có van xả đáy. Cấp lệnh khuấy khi đủ mức và không xả. Đèn chờ giải thích lệnh bị từ chối.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #khuay #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Phát hiện kẹt hàng",
+      "Link video": "qa/video/016-phat-hien-ket-hang.mp4",
+      "Bài YouTube": "Tiêu đề: Box Passing or Jammed? #PLC\n\nIs that box just passing the sensor, or is it jammed?\n\nA TON timer must see the sensor blocked for 4 seconds before latching a jam alarm, which then stops the conveyor.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Thùng đi qua hay đang bị kẹt?\n\nPhát hiện thùng che mắt quang quá lâu tại đầu ra. TON đủ 4 giây mới chốt báo kẹt. Khi báo kẹt, dừng băng.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Phát hiện kẹt hàng | PLC\n\nThùng đi qua hay đang bị kẹt?\n\nPhát hiện thùng che mắt quang quá lâu tại đầu ra. TON đủ 4 giây mới chốt báo kẹt. Khi báo kẹt, dừng băng.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Lọc báo mức thấp",
+      "Link video": "qa/video/017-loc-bao-muc-thap.mp4",
+      "Bài YouTube": "Tiêu đề: Stop False Low-Level Alarms #PLC\n\nCan a bouncing float trigger a false alarm?\n\nThe low level must stay true for 4 continuous seconds before alarming. Silencing the horn does not clear the alarm lamp.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Phao rung có gây báo giả?\n\nLoại bỏ báo thiếu do mặt nước dao động trong bồn. Xác nhận mức thấp liên tục 4 giây. Tắt còi không làm mất đèn báo.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Lọc báo mức thấp | PLC\n\nPhao rung có gây báo giả?\n\nLoại bỏ báo thiếu do mặt nước dao động trong bồn. Xác nhận mức thấp liên tục 4 giây. Tắt còi không làm mất đèn báo.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Quạt chạy trễ",
+      "Link video": "qa/video/018-quat-chay-tre.mp4",
+      "Bài YouTube": "Tiêu đề: Machine Stopped, Fan Still On? #PLC\n\nThe machine stopped, so why is the exhaust fan still turning?\n\nA TOF off-delay keeps the fan running 4 seconds after the request ends to clear fumes. A fault stops it immediately.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Máy dừng, sao quạt còn quay?\n\nHút mùi còn lại sau khi trạm đóng gói dừng. TOF giữ lệnh hút 4 giây sau khi hết yêu cầu. Lỗi ngắt quạt ngay.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Quạt chạy trễ | PLC\n\nMáy dừng, sao quạt còn quay?\n\nHút mùi còn lại sau khi trạm đóng gói dừng. TOF giữ lệnh hút 4 giây sau khi hết yêu cầu. Lỗi ngắt quạt ngay.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Đèn hành lang",
+      "Link video": "qa/video/019-den-hanh-lang.mp4",
+      "Bài YouTube": "Tiêu đề: Corridor Light Off-Delay #PLC\n\nWalk past again: does the light's off time reset?\n\nNew motion cancels the off-delay. The TOF only starts counting again after the corridor is empty.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Đi ngang lần nữa, giờ tắt đổi không?\n\nGiữ đèn lối đi sáng một lúc sau khi người đi qua. Tín hiệu chuyển động mới hủy đếm tắt. Sau khi hết người, TOF bắt đầu lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Đèn hành lang | PLC\n\nĐi ngang lần nữa, giờ tắt đổi không?\n\nGiữ đèn lối đi sáng một lúc sau khi người đi qua. Tín hiệu chuyển động mới hủy đếm tắt. Sau khi hết người, TOF bắt đầu lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Phun rửa theo xung",
+      "Link video": "qa/video/020-phun-rua-theo-xung.mp4",
+      "Bài YouTube": "Tiêu đề: Pulse Rinse: One Shot Only? #PLC\n\nHold the sensor: does the rinse spray non-stop?\n\nA TP pulse timer gives one 2-second spray on the rising edge, as long as water is available and there is no lockout.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Giữ cảm biến có phun liên tục?\n\nPhun rửa khay khi cảm biến phát hiện khay tới. TP tạo xung 2 giây tại cạnh lên. Van còn cần nước và không có lệnh khóa.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Bài TikTok": "Tiêu đề: Phun rửa theo xung | PLC\n\nGiữ cảm biến có phun liên tục?\n\nPhun rửa khay khi cảm biến phát hiện khay tới. TP tạo xung 2 giây tại cạnh lên. Van còn cần nước và không có lệnh khóa.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Đếm thùng theo lô",
+      "Link video": "qa/video/021-dem-thung-theo-lo.mp4",
+      "Bài YouTube": "Tiêu đề: Batch Box Counter #PLC\n\nBlock the sensor for a long time: does it count twice?\n\nThe CTU counts only rising edges of a valid signal, so one box counts once. After 3 boxes the batch lamp turns on.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Che mắt lâu có đếm hai lần?\n\nĐếm ba thùng tại vị trí giao hàng, báo đủ lô. CTU đếm cạnh lên của tín hiệu hợp lệ. Đủ 3 thùng thì bật đèn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Bài TikTok": "Tiêu đề: Đếm thùng theo lô | PLC\n\nChe mắt lâu có đếm hai lần?\n\nĐếm ba thùng tại vị trí giao hàng, báo đủ lô. CTU đếm cạnh lên của tín hiệu hợp lệ. Đủ 3 thùng thì bật đèn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Đếm chai lỗi",
+      "Link video": "qa/video/022-dem-chai-loi.mp4",
+      "Bài YouTube": "Tiêu đề: Reject Bottle Counter #PLC\n\nFour bottles passed. How many were rejects?\n\nA reject is only counted when a bottle is present AND the cap check failed. An alarm triggers at 3 rejects.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Bốn chai qua, mấy chai lỗi?\n\nTheo dõi chai không đạt tại trạm kiểm tra nắp. Chỉ đếm khi có chai và kết quả kiểm tra lỗi cùng đúng. Báo khi có 3 chai lỗi.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Bài TikTok": "Tiêu đề: Đếm chai lỗi | PLC\n\nBốn chai qua, mấy chai lỗi?\n\nTheo dõi chai không đạt tại trạm kiểm tra nắp. Chỉ đếm khi có chai và kết quả kiểm tra lỗi cùng đúng. Báo khi có 3 chai lỗi.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Kiểm tra nắp chai",
+      "Link video": "qa/video/023-kiem-tra-nap-chai.mp4",
+      "Bài YouTube": "Tiêu đề: Cap Inspection Window #PLC\n\nNo bottle present: should it report a missing cap?\n\nA measuring window only allows a decision when the bottle is in position. The pass and reject outputs exclude each other.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Không có chai có báo thiếu nắp?\n\nKiểm tra có nắp khi chai đã dừng đúng vị trí. Dùng cửa sổ đo để chỉ kết luận khi chai ở đúng vị trí. Hai đầu ra loại trừ nhau.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #kiemtra #quangautomation",
+      "Bài TikTok": "Tiêu đề: Kiểm tra nắp chai | PLC\n\nKhông có chai có báo thiếu nắp?\n\nKiểm tra có nắp khi chai đã dừng đúng vị trí. Dùng cửa sổ đo để chỉ kết luận khi chai ở đúng vị trí. Hai đầu ra loại trừ nhau.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #kiemtra #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Phân loại chiều cao",
+      "Link video": "qa/video/024-phan-loai-chieu-cao.mp4",
+      "Bài YouTube": "Tiêu đề: Height Sorting With 2 Sensors #PLC\n\nWhat if only the top sensor is blocked?\n\nBoth sensors blocked means a tall package. Only the top sensor blocked is an abnormal state that should raise a fault.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Nếu chỉ mắt trên sáng thì sao?\n\nPhân nhóm kiện thấp và cao bằng hai mắt quang xếp tầng. Khi đo, cả hai mắt tác động là kiện cao. Chỉ mắt trên tác động là trạng thái bất thường.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #phanloai #quangautomation",
+      "Bài TikTok": "Tiêu đề: Phân loại chiều cao | PLC\n\nNếu chỉ mắt trên sáng thì sao?\n\nPhân nhóm kiện thấp và cao bằng hai mắt quang xếp tầng. Khi đo, cả hai mắt tác động là kiện cao. Chỉ mắt trên tác động là trạng thái bất thường.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #phanloai #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    },
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Van hai phản hồi",
+      "Link video": "qa/video/025-van-hai-phan-hoi.mp4",
+      "Bài YouTube": "Tiêu đề: Valve Feedback Check #PLC\n\nBoth limit switches on at once: does that make sense?\n\nOpen is confirmed only when the closed switch has released. Both switches active at the same time raises a conflict alarm.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts",
+      "Bài Facebook": "Hai công tắc cùng sáng có hợp lý?\n\nGiám sát vị trí van bằng công tắc mở hết và đóng hết. Chỉ xác nhận mở khi công tắc đóng đã nhả. Hai công tắc cùng tác động thì báo mâu thuẫn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #van #quangautomation",
+      "Bài TikTok": "Tiêu đề: Van hai phản hồi | PLC\n\nHai công tắc cùng sáng có hợp lý?\n\nGiám sát vị trí van bằng công tắc mở hết và đóng hết. Chỉ xác nhận mở khi công tắc đóng đã nhả. Hai công tắc cùng tác động thì báo mâu thuẫn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #van #quangautomation",
+      "Trạng thái": "Chờ đăng",
+      "Thời gian đăng": "",
+      "Ghi chú": ""
+     }
+    }
+   ]
+  }
+ ]
+}

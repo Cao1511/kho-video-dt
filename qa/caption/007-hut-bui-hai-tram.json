@@ -1,0 +1,9 @@
+{
+ "stt": 7,
+ "ten": "Hút bụi hai trạm",
+ "file": "qa/video/007-hut-bui-hai-tram.mp4",
+ "tiktok_title": "Hút bụi hai trạm | PLC",
+ "vi": "Tắt trạm A, quạt có dừng?\n\nMột quạt hút chung cho hai bàn chà nhám. Ghép song song hai yêu cầu hút, đặt điều kiện không lỗi nối tiếp.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #quathut #quangautomation",
+ "yt_title": "Two Stations, One Dust Fan #PLC",
+ "yt_text": "Station A switches off. Does the shared dust fan stop?\n\nTwo suction requests are wired in parallel, with a no-fault condition in series. The fan only stops when both stations are off or a fault occurs.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

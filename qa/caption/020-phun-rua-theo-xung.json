@@ -1,0 +1,9 @@
+{
+ "stt": 20,
+ "ten": "Phun rửa theo xung",
+ "file": "qa/video/020-phun-rua-theo-xung.mp4",
+ "tiktok_title": "Phun rửa theo xung | PLC",
+ "vi": "Giữ cảm biến có phun liên tục?\n\nPhun rửa khay khi cảm biến phát hiện khay tới. TP tạo xung 2 giây tại cạnh lên. Van còn cần nước và không có lệnh khóa.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+ "yt_title": "Pulse Rinse: One Shot Only? #PLC",
+ "yt_text": "Hold the sensor: does the rinse spray non-stop?\n\nA TP pulse timer gives one 2-second spray on the rising edge, as long as water is available and there is no lockout.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

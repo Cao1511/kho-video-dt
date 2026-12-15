@@ -1,0 +1,9 @@
+{
+ "stt": 18,
+ "ten": "Quạt chạy trễ",
+ "file": "qa/video/018-quat-chay-tre.mp4",
+ "tiktok_title": "Quạt chạy trễ | PLC",
+ "vi": "Máy dừng, sao quạt còn quay?\n\nHút mùi còn lại sau khi trạm đóng gói dừng. TOF giữ lệnh hút 4 giây sau khi hết yêu cầu. Lỗi ngắt quạt ngay.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+ "yt_title": "Machine Stopped, Fan Still On? #PLC",
+ "yt_text": "The machine stopped, so why is the exhaust fan still turning?\n\nA TOF off-delay keeps the fan running 4 seconds after the request ends to clear fumes. A fault stops it immediately.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

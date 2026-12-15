@@ -1,0 +1,9 @@
+{
+ "stt": 4,
+ "ten": "Đếm đủ 5 hộp thì dừng",
+ "file": "qa/video/004-dem-du-5-hop-thi-dung.mp4",
+ "tiktok_title": "Đếm đủ 5 hộp thì dừng | PLC",
+ "vi": "Hộp thứ năm vẫn che cảm biến khi reset, nó có thành hộp mới không?\n\nBăng tải gom từng lô 5 hộp. Bộ đếm CTU tăng ở mỗi cạnh lên của mắt quang; đủ 5 hộp thì tiếp điểm thường đóng của C1 ngắt lệnh chạy băng và đèn nháy báo đủ lô.\n\nReset lúc hộp còn che cảm biến thì bộ đếm có nhảy lên 1 không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+ "yt_title": "Count 5 Boxes, Then Stop #PLC",
+ "yt_text": "The 5th box is still blocking the sensor at reset. Does it count as a new box?\n\nA conveyor collects batches of 5 boxes. The CTU counts each rising edge of the photo sensor; at 5 a normally closed counter contact breaks the run command and the lamp flashes.\n\nDoes resetting while the sensor is blocked add one to the count? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

@@ -1,0 +1,9 @@
+{
+ "stt": 5,
+ "ten": "Lọc nhiễu khi đếm hộp",
+ "file": "qa/video/005-loc-nhieu-khi-dem-hop.mp4",
+ "tiktok_title": "Lọc nhiễu khi đếm hộp | PLC",
+ "vi": "Mắt quang sáng mà bộ đếm vẫn bằng 0?\n\nMột xung ngắn do tín hiệu chập chờn có thể bị đếm nhầm thành sản phẩm. Ở đây tín hiệu phải giữ liên tục 200 ms thì timer TON mới xác nhận, rồi bộ đếm CTU mới nhận cạnh lên.\n\nCùng đếm đến 5 như bài trước, vì sao lần này băng vẫn chạy? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
+ "yt_title": "Sensor On, Counter Still Zero? #PLC",
+ "yt_text": "The photo sensor flickered on, so why is the counter still zero?\n\nA short glitch can be miscounted as a product. Here the signal must stay on for 200 ms before a TON confirms it, and only then does the CTU count the rising edge.\n\nSame count of 5 as the last video, so why does the belt keep running this time? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

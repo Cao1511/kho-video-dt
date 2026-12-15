@@ -1,0 +1,9 @@
+{
+ "stt": 13,
+ "ten": "Quạt làm mát tủ",
+ "file": "qa/video/013-quat-lam-mat-tu.mp4",
+ "tiktok_title": "Quạt làm mát tủ | PLC",
+ "vi": "Vì sao cần hai ngưỡng nhiệt?\n\nLàm mát tủ điều khiển khi nhiệt độ tăng. Bật quạt từ 38°C, tắt khi về 32°C. Dải trễ giảm đóng cắt liên tục.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #nhietdo #quangautomation",
+ "yt_title": "Why Two Temperature Setpoints? #PLC",
+ "yt_text": "Why does a cabinet cooling fan need two temperature thresholds?\n\nThe fan turns on at 38°C and off at 32°C. The hysteresis band stops the fan from switching on and off constantly.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

@@ -1,0 +1,9 @@
+{
+ "stt": 2,
+ "ten": "Hai bơm luân phiên",
+ "file": "qa/video/002-hai-bom-luan-phien.mp4",
+ "tiktok_title": "Hai bơm luân phiên | PLC",
+ "vi": "Màn hình ghi ưu tiên P1, sao P2 lại chạy?\n\nHai bơm cấp nước chạy luân phiên: mỗi lần bơm xong, xung F_TRIG đảo lượt ưu tiên. Khi P1 báo lỗi, P2 tự tiếp quản dù lượt vẫn đang là của P1. Hai lệnh bơm không bao giờ cùng bật.\n\nTheo bạn, chia đều lượt chạy đã đủ để hai bơm mòn đều chưa? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bomnuoc #quangautomation",
+ "yt_title": "P1 Has Priority, So Why Is P2 Running? #PLC",
+ "yt_text": "The screen says P1 has priority, so why is P2 running?\n\nTwo water pumps alternate duty: after each fill cycle an F_TRIG pulse flips the priority bit. When P1 faults, P2 takes over even though it is still P1's turn. The two pump outputs are never on at the same time.\n\nIs alternating turns enough to wear both pumps evenly? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

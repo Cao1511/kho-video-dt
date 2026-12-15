@@ -1,0 +1,9 @@
+{
+ "stt": 16,
+ "ten": "Phát hiện kẹt hàng",
+ "file": "qa/video/016-phat-hien-ket-hang.mp4",
+ "tiktok_title": "Phát hiện kẹt hàng | PLC",
+ "vi": "Thùng đi qua hay đang bị kẹt?\n\nPhát hiện thùng che mắt quang quá lâu tại đầu ra. TON đủ 4 giây mới chốt báo kẹt. Khi báo kẹt, dừng băng.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
+ "yt_title": "Box Passing or Jammed? #PLC",
+ "yt_text": "Is that box just passing the sensor, or is it jammed?\n\nA TON timer must see the sensor blocked for 4 seconds before latching a jam alarm, which then stops the conveyor.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

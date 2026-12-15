@@ -1,0 +1,9 @@
+{
+ "stt": 6,
+ "ten": "Quạt hút nhà xưởng",
+ "file": "qa/video/006-quat-hut-nha-xuong.mp4",
+ "tiktok_title": "Quạt hút nhà xưởng | PLC",
+ "vi": "Nhả nút, sao quạt vẫn chạy?\n\nThông gió khu đóng gói bằng nút nhấn nhả. Dùng tiếp điểm tự giữ song song nút chạy. Dừng hoặc lỗi sẽ xóa lệnh.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #tugiu #quangautomation",
+ "yt_title": "Why Does the Fan Keep Running? #PLC",
+ "yt_text": "You released START, so why is the exhaust fan still running?\n\nA seal-in (latching) contact in parallel with the start button keeps the command on. STOP or a trip clears it, and after a fault the fan waits for a new start.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
