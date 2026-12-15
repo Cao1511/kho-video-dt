@@ -1,0 +1,8 @@
+{
+  "ten": "Khởi động sao – tam giác",
+  "file": "qa/video/20261215-sao-tam-giac.mp4",
+  "tiktok_title": "Khởi động sao – tam giác | PLC",
+  "vi": "Vì sao phải ngắt sao trước?\n\nT1 đủ 6 giây thì Y0 ngắt. T2 chờ thêm 1 giây trước khi cho phép Y1 đóng. Hai lệnh được khóa chéo.\n\nNếu T2 chưa đếm xong, Y1 có bật được không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #saotamgiac #quangautomation",
+  "yt_title": "Why pause before delta? #PLC",
+  "yt_text": "Why disconnect star first?\n\nAfter six seconds Y0 drops out. T2 waits another second before Y1 can turn on. The two commands are interlocked.\n\nCan Y1 turn on before T2 finishes? Leave your answer below.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
