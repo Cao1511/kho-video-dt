@@ -2,7 +2,7 @@
   "ten": "Khởi động sao – tam giác",
   "file": "qa/video/20261215-sao-tam-giac.mp4",
   "tiktok_title": "Khởi động sao – tam giác | PLC",
-  "vi": "Vì sao phải ngắt sao trước?\n\nT1 đủ 6 giây thì Y0 ngắt. T2 chờ thêm 1 giây trước khi cho phép Y1 đóng. Hai lệnh được khóa chéo.\n\nNếu T2 chưa đếm xong, Y1 có bật được không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #saotamgiac #quangautomation",
-  "yt_title": "Why pause before delta? #PLC",
-  "yt_text": "Why disconnect star first?\n\nAfter six seconds Y0 drops out. T2 waits another second before Y1 can turn on. The two commands are interlocked.\n\nCan Y1 turn on before T2 finishes? Leave your answer below.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+  "vi": "Vì sao dòng điện có thể nhô lên lúc chuyển sang tam giác?\n\nContactor chính KM giữ đóng. Sau 6 giây nối sao, KY nhả và bộ định thời chờ 1 giây trước khi KΔ đóng. Dòng giảm khi động cơ tăng tốc nhưng có thể xuất hiện xung lúc chuyển mạch. Đồng hồ và thời gian trong bài chỉ để minh họa.\n\nTrong giây chuyển tiếp, contactor nào vẫn đóng? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #saotamgiac #quangautomation",
+  "yt_title": "Star to delta: why the current spike? #PLC",
+  "yt_text": "Why can current spike at the star-to-delta transition?\n\nKM stays on. After six seconds in star, KY opens and KΔ closes after a one-second gap. Current falls during acceleration but may briefly rise at changeover. Values and timings are illustrative.\n\nWhich contactor stays energized during the transition?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
 }

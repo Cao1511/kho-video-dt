@@ -2,7 +2,7 @@
   "ten": "Đảo chiều động cơ",
   "file": "qa/video/20261215-dao-chieu.mp4",
   "tiktok_title": "Đảo chiều động cơ | PLC",
-  "vi": "Nhấn cả hai nút thì sao?\n\nX0 và X1 lần lượt chọn chiều thuận và nghịch. Khi nhấn cả hai, mỗi nút chặn lệnh của chiều đối diện và M0 bật.\n\nĐang nhấn cả hai mà chỉ nhả X0 thì lệnh nào bật? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #daochieu #quangautomation",
-  "yt_title": "Both motor buttons at once? #PLC",
-  "yt_text": "What if both buttons are pressed?\n\nX0 selects forward and X1 selects reverse. Pressing both blocks both outputs and sets M0.\n\nWhich output turns on if you release only X0? Leave your answer below.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+  "vi": "Bấm thuận và nghịch cùng lúc, thùng hàng đi đâu?\n\nGiữ X0 để K1 kéo băng thuận, giữ X1 để K2 kéo băng nghịch. Khi nhấn cả hai, mỗi nút chặn chiều đối diện, hai contactor nhả và M0 bật. Đây là mô phỏng điều khiển nhấn giữ, chưa mô hình hóa quán tính và thời gian dừng máy.\n\nNếu chỉ nhả X0 ở giây 17, thùng đi về phía nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #daochieu #quangautomation",
+  "yt_title": "Two buttons, which way does it go? #PLC",
+  "yt_text": "What happens if you hold both conveyor buttons?\n\nX0 requests forward via K1 and X1 requests reverse via K2. Pressing both blocks both outputs and sets M0. This jog simulation omits mechanical inertia and stopping time.\n\nWhich way does the box move when only X0 is released at 17 seconds?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
 }
