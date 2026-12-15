@@ -13,7 +13,7 @@ git checkout video
 Nếu `git push` đòi đăng nhập: Windows sẽ mở cửa sổ đăng nhập GitHub (tài khoản Cao1511) – ghi vào TRANG_THAI.md để anh đăng nhập 1 lần.
 
 ## Mỗi video
-1. Đặt tên `<yyyymmdd>-<ten-khong-dau>` (vd `20261218-thang-may-3-tang`). Video theo quy chuẩn AGENTS.md mục 4: 720×1280, 20 fps, 24 giây, không nhạc nền, không giọng đọc, chỉ tiếng thiết bị; ≤ 50 MB.
+1. Đặt tên `<yyyymmdd>-<ten-khong-dau>` (vd `20261218-thang-may-3-tang`). Video theo quy chuẩn AGENTS.md mục 4: 1080×1920, 20 fps, 24 giây, không nhạc nền, không giọng đọc, chỉ tiếng thiết bị; ≤ 50 MB.
 2. Chép video vào `kho-github\qa\video\<ten>.mp4` (giữ bản gốc ở 04_SAN_SANG_DANG).
 3. Viết `kho-github\qa\caption\<ten>.json`:
 ```json
