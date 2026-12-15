@@ -1,0 +1,181 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "head": [
+    "STT",
+    "Tên máy",
+    "Link video",
+    "Trạng thái",
+    "Thời gian đăng",
+    "YouTube",
+    "Facebook",
+    "TikTok",
+    "Bài web",
+    "Ghi chú"
+   ],
+   "data": [
+    {
+     "STT": "1",
+     "Tên máy": "Bãi đỗ xe tự động",
+     "Link video": "qa/video/001-bai-do-xe-tu-dong.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 18:57",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 15/12 18:57"
+    },
+    {
+     "STT": "2",
+     "Tên máy": "Hai bơm luân phiên",
+     "Link video": "qa/video/002-hai-bom-luan-phien.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 19:37",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 16/12 20:13"
+    },
+    {
+     "STT": "3",
+     "Tên máy": "Cửa trượt tự động",
+     "Link video": "qa/video/003-cua-truot-tu-dong.mp4",
+     "Trạng thái": "Đã hẹn",
+     "Thời gian đăng": "15/12/2026 21:09",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "YouTube: hẹn 17/12 20:13"
+    },
+    {
+     "STT": "4",
+     "Tên máy": "Đếm đủ 5 hộp thì dừng",
+     "Link video": "qa/video/004-dem-du-5-hop-thi-dung.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Video đã thay bản 1080×1920 (15/12 19:55)"
+    },
+    {
+     "STT": "5",
+     "Tên máy": "Lọc nhiễu khi đếm hộp",
+     "Link video": "qa/video/005-loc-nhieu-khi-dem-hop.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Video đã thay bản 1080×1920 (15/12 19:55)"
+    },
+    {
+     "STT": "6",
+     "Tên máy": "Đảo chiều động cơ",
+     "Link video": "qa/video/20261215-dao-chieu.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "7",
+     "Tên máy": "Đèn giao thông",
+     "Link video": "qa/video/20261215-den-giao-thong.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "8",
+     "Tên máy": "Khởi động sao – tam giác",
+     "Link video": "qa/video/20261215-sao-tam-giac.mp4",
+     "Trạng thái": "Chờ đăng",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Đã làm lại 3D"
+    },
+    {
+     "STT": "9",
+     "Tên máy": "Máy ép an toàn hai tay",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Công nhân dán băng dính giữ 1 nút để rảnh tay – máy ép có chạy không? | Thiết bị: máy ép thủy lực, 2 nút nhấn X0/X1, van xuống Y0, đèn lỗi Y1 | Logic: phải nhấn cả 2 nút lệch nhau ≤0,5 s mới ép; nhả 1 tay là piston dừng ngay; 1 nút bị giữ sẵn → khóa + báo lỗi, nhả cả 2 mới reset | Cảnh: thử 3 lần: nhấn đúng / nhấn lệch 1 s / dán băng dính"
+    },
+    {
+     "STT": "10",
+     "Tên máy": "Bồn nước 3 phao chống bơm chạy khô",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Phao báo đầy nhưng bồn trống trơn – PLC xử lý sao? | Thiết bị: bồn + bơm Y0, phao thấp X0, phao cao X1, phao bể ngầm X2, còi Y1 | Logic: dưới phao thấp → bơm chạy, chạm phao cao → dừng (trễ mức); bể ngầm cạn → cấm bơm chống chạy khô; phao cao ON mà phao thấp OFF = phao kẹt → dừng bơm + còi | Cảnh: chu kỳ bình thường rồi phao cao bị kẹt"
+    },
+    {
+     "STT": "11",
+     "Tên máy": "Băng tải loại hộp hàng lỗi",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Hộp lỗi phát hiện ở đầu băng, xi lanh ở cuối băng – làm sao đẩy đúng hộp? | Thiết bị: băng tải, cảm biến kiểm tra X0, cảm biến đếm bước/encoder X1, xi lanh đẩy Y0 cách 4 vị trí | Logic: thanh ghi dịch (SFT/BSHF) nhớ hộp lỗi, mỗi bước dịch 1 ô, ô cuối = 1 thì đẩy | Cảnh: 6 hộp chạy qua, hộp 2 và 5 lỗi bị đẩy ra đúng chỗ, hiện các ô nhớ chạy theo"
+    },
+    {
+     "STT": "12",
+     "Tên máy": "Máy nén khí giữ áp 6–8 bar",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Tại sao máy nén không chạy lại ngay khi áp vừa xuống dưới 8 bar? | Thiết bị: máy nén Y0, cảm biến áp (analog D0), đồng hồ áp, đèn chờ Y1 | Logic: dưới 6 bar thì chạy, đạt 8 bar thì dừng (vùng trễ chống bật tắt liên tục); vừa dừng phải chờ ≥60 s mới được chạy lại bảo vệ động cơ | Cảnh: xả khí dùng, áp tụt, máy chờ hết thời gian rồi mới chạy"
+    },
+    {
+     "STT": "13",
+     "Tên máy": "Cửa cuốn gặp vật cản tự dừng",
+     "Link video": "",
+     "Trạng thái": "Chờ làm",
+     "Thời gian đăng": "",
+     "YouTube": "",
+     "Facebook": "",
+     "TikTok": "",
+     "Bài web": "",
+     "Ghi chú": "Hook: Cửa cuốn đang đóng thì ô tô lùi vào – PLC phải làm gì trong 0,1 giây? | Thiết bị: cửa cuốn, motor lên Y0/xuống Y1 (khóa chéo), công tắc hành trình trên X2/dưới X3, mắt quang vật cản X4, nút mở X0/đóng X1 | Logic: đang xuống mà X4 bị che → dừng ngay rồi đảo lên đến hết; hai chiều không bao giờ cùng ON | Cảnh: đóng bình thường, sau đó xe lùi vào giữa chừng"
+    }
+   ],
+   "step": 0
+  }
+ ],
+ "time": "2026-12-15 13:27:48"
+}
