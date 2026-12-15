@@ -1,0 +1,59 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "26",
+      "ok": true,
+      "row": 8,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "27",
+      "ok": true,
+      "row": 9,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "28",
+      "ok": true,
+      "row": 10,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "4",
+      "ok": true,
+      "row": 6,
+      "ghi": [
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "5",
+      "ok": true,
+      "row": 7,
+      "ghi": [
+       "Ghi chú"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  }
+ ],
+ "time": "2026-12-15 12:51:20"
+}
