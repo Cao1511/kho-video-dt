@@ -26,9 +26,7 @@ Nếu `git push` đòi đăng nhập: Windows sẽ mở cửa sổ đăng nhập
 4. Viết lệnh thêm dòng Sheet `kho-github\web-jobs\qa-<ten>.json`:
 ```json
 {"steps":[{"tab":"Quang Automation","sheet_update":[{"stt":"moi","fields":{
- "Tên máy":"<ten>","Link video":"qa/video/<ten>.mp4",
- "Bài YouTube":"Tiêu đề: <yt_title>\n\n<yt_text>","Bài Facebook":"<vi>",
- "Bài TikTok":"Tiêu đề: <tiktok_title>\n\n<vi>","Trạng thái":"Chờ đăng"}}]}]}
+ "Tên máy":"<Tên bài tiếng Việt>","Link video":"qa/video/<ten>.mp4","Trạng thái":"Chờ đăng"}}]}]}
 ```
 5. Đẩy lên (1 lệnh):
 ```powershell
