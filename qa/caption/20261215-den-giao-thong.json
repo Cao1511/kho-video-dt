@@ -1,0 +1,8 @@
+{
+  "ten": "Đèn giao thông",
+  "file": "qa/video/20261215-den-giao-thong.mp4",
+  "tiktok_title": "Đèn giao thông | PLC",
+  "vi": "Điều gì làm đèn đổi màu?\n\nBa bộ định thời lần lượt giữ đèn xanh 5 giây, vàng 2 giây và đỏ 5 giây. Hết pha đỏ, chu kỳ lặp lại.\n\nNếu pha vàng tăng lên 3 giây, một vòng mất bao lâu? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #dengiaothong #quangautomation",
+  "yt_title": "What changes the traffic light? #PLC",
+  "yt_text": "What makes the lights change?\n\nThree timers hold green for five seconds, yellow for two and red for five. The cycle repeats after red.\n\nHow long is the cycle with three seconds of yellow? Leave your answer below.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
