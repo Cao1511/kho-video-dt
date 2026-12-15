@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "22",
+      "ok": true,
+      "row": 24,
+      "ghi": [
+       "Trạng thái",
+       "Link video"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  }
+ ],
+ "time": "2026-12-15 13:59:04"
+}
