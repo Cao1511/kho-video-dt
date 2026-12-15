@@ -1,9 +1,0 @@
-{
- "stt": 24,
- "ten": "Phân loại chiều cao",
- "file": "qa/video/024-phan-loai-chieu-cao.mp4",
- "tiktok_title": "Phân loại chiều cao | PLC",
- "vi": "Nếu chỉ mắt trên sáng thì sao?\n\nPhân nhóm kiện thấp và cao bằng hai mắt quang xếp tầng. Khi đo, cả hai mắt tác động là kiện cao. Chỉ mắt trên tác động là trạng thái bất thường.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #phanloai #quangautomation",
- "yt_title": "Height Sorting With 2 Sensors #PLC",
- "yt_text": "What if only the top sensor is blocked?\n\nBoth sensors blocked means a tall package. Only the top sensor blocked is an abnormal state that should raise a fault.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

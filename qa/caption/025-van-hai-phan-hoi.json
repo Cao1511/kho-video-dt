@@ -1,9 +1,0 @@
-{
- "stt": 25,
- "ten": "Van hai phản hồi",
- "file": "qa/video/025-van-hai-phan-hoi.mp4",
- "tiktok_title": "Van hai phản hồi | PLC",
- "vi": "Hai công tắc cùng sáng có hợp lý?\n\nGiám sát vị trí van bằng công tắc mở hết và đóng hết. Chỉ xác nhận mở khi công tắc đóng đã nhả. Hai công tắc cùng tác động thì báo mâu thuẫn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #van #quangautomation",
- "yt_title": "Valve Feedback Check #PLC",
- "yt_text": "Both limit switches on at once: does that make sense?\n\nOpen is confirmed only when the closed switch has released. Both switches active at the same time raises a conflict alarm.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

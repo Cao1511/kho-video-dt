@@ -1,9 +1,0 @@
-{
- "stt": 15,
- "ten": "Bồn trộn theo mức",
- "file": "qa/video/015-bon-tron-theo-muc.mp4",
- "tiktok_title": "Bồn trộn theo mức | PLC",
- "vi": "Mở van xả, cánh khuấy thế nào?\n\nKhuấy dung dịch trong bồn pha có van xả đáy. Cấp lệnh khuấy khi đủ mức và không xả. Đèn chờ giải thích lệnh bị từ chối.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #khuay #quangautomation",
- "yt_title": "Mixer Interlock Logic #PLC",
- "yt_text": "The drain valve opens. What happens to the mixer?\n\nThe agitator only runs when the level is high enough and the drain is closed. A waiting lamp explains why the command was refused.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

@@ -1,9 +1,0 @@
-{
- "stt": 22,
- "ten": "Đếm chai lỗi",
- "file": "qa/video/022-dem-chai-loi.mp4",
- "tiktok_title": "Đếm chai lỗi | PLC",
- "vi": "Bốn chai qua, mấy chai lỗi?\n\nTheo dõi chai không đạt tại trạm kiểm tra nắp. Chỉ đếm khi có chai và kết quả kiểm tra lỗi cùng đúng. Báo khi có 3 chai lỗi.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
- "yt_title": "Reject Bottle Counter #PLC",
- "yt_text": "Four bottles passed. How many were rejects?\n\nA reject is only counted when a bottle is present AND the cap check failed. An alarm triggers at 3 rejects.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

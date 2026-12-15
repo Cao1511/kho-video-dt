@@ -1,9 +1,0 @@
-{
- "stt": 17,
- "ten": "Lọc báo mức thấp",
- "file": "qa/video/017-loc-bao-muc-thap.mp4",
- "tiktok_title": "Lọc báo mức thấp | PLC",
- "vi": "Phao rung có gây báo giả?\n\nLoại bỏ báo thiếu do mặt nước dao động trong bồn. Xác nhận mức thấp liên tục 4 giây. Tắt còi không làm mất đèn báo.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
- "yt_title": "Stop False Low-Level Alarms #PLC",
- "yt_text": "Can a bouncing float trigger a false alarm?\n\nThe low level must stay true for 4 continuous seconds before alarming. Silencing the horn does not clear the alarm lamp.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

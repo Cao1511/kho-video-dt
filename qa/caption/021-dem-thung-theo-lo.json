@@ -1,9 +1,0 @@
-{
- "stt": 21,
- "ten": "Đếm thùng theo lô",
- "file": "qa/video/021-dem-thung-theo-lo.mp4",
- "tiktok_title": "Đếm thùng theo lô | PLC",
- "vi": "Che mắt lâu có đếm hai lần?\n\nĐếm ba thùng tại vị trí giao hàng, báo đủ lô. CTU đếm cạnh lên của tín hiệu hợp lệ. Đủ 3 thùng thì bật đèn.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #ctu #quangautomation",
- "yt_title": "Batch Box Counter #PLC",
- "yt_text": "Block the sensor for a long time: does it count twice?\n\nThe CTU counts only rising edges of a valid signal, so one box counts once. After 3 boxes the batch lamp turns on.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

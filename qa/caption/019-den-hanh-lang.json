@@ -1,9 +1,0 @@
-{
- "stt": 19,
- "ten": "Đèn hành lang",
- "file": "qa/video/019-den-hanh-lang.mp4",
- "tiktok_title": "Đèn hành lang | PLC",
- "vi": "Đi ngang lần nữa, giờ tắt đổi không?\n\nGiữ đèn lối đi sáng một lúc sau khi người đi qua. Tín hiệu chuyển động mới hủy đếm tắt. Sau khi hết người, TOF bắt đầu lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #timer #quangautomation",
- "yt_title": "Corridor Light Off-Delay #PLC",
- "yt_text": "Walk past again: does the light's off time reset?\n\nNew motion cancels the off-delay. The TOF only starts counting again after the corridor is empty.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

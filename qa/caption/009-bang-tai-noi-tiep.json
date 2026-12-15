@@ -1,9 +1,0 @@
-{
- "stt": 9,
- "ten": "Băng tải nối tiếp",
- "file": "qa/video/009-bang-tai-noi-tiep.mp4",
- "tiktok_title": "Băng tải nối tiếp | PLC",
- "vi": "Đoạn sau dừng, đoạn trước thì sao?\n\nCấp thùng từ băng tải đầu vào sang đoạn nhận hàng. Chỉ cấp khi đoạn nhận sẵn sàng và chưa đầy. Đèn chờ bật khi có yêu cầu bị giữ lại.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #bangtai #quangautomation",
- "yt_title": "Conveyor Handoff Logic #PLC",
- "yt_text": "The next conveyor stops. What should the one before it do?\n\nBoxes are only fed when the receiving section is ready and not full. A waiting lamp shows a request that is being held back.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

@@ -1,9 +1,0 @@
-{
- "stt": 10,
- "ten": "Van tưới tự động",
- "file": "qa/video/010-van-tuoi-tu-dong.mp4",
- "tiktok_title": "Van tưới tự động | PLC",
- "vi": "Đến giờ mà van vẫn đóng?\n\nTưới nhà màng theo lịch và độ ẩm đất. Ghép lịch tưới với yêu cầu đất khô, khóa van khi bồn nguồn hết nước.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #vantuoi #quangautomation",
- "yt_title": "Why Is the Irrigation Valve Shut? #PLC",
- "yt_text": "It's watering time, so why is the valve still closed?\n\nThe schedule is combined with a dry-soil request, and the valve is locked out when the supply tank is empty.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}

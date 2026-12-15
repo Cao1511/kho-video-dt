@@ -1,9 +1,0 @@
-{
- "stt": 14,
- "ten": "Cấp khí theo áp suất",
- "file": "qa/video/014-cap-khi-theo-ap-suat.mp4",
- "tiktok_title": "Cấp khí theo áp suất | PLC",
- "vi": "Áp suất 7 bar, nạp hay nghỉ?\n\nTạo yêu cầu nạp khí cho bộ điều khiển máy nén. Giữ yêu cầu nạp từ 6 đến 8 bar. Lỗi xóa yêu cầu.\n\nBạn sẽ viết đoạn ladder này thế nào? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #apsuat #quangautomation",
- "yt_title": "7 Bar: Charge or Rest? #PLC",
- "yt_text": "The receiver reads 7 bar. Should the compressor charge or rest?\n\nThe charge request is held between 6 and 8 bar, so 7 bar depends on which way the pressure is moving. A fault clears the request.\n\nHow would you write this rung? Tell me in the comments.\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
-}
