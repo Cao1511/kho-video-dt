@@ -1,0 +1,17 @@
+{
+  "steps": [
+    {
+      "tab": "Quang Automation",
+      "sheet_update": [
+        {
+          "stt": "moi",
+          "fields": {
+            "Tên máy": "Đảo chiều động cơ",
+            "Link video": "qa/video/20261215-dao-chieu.mp4",
+            "Trạng thái": "Chờ đăng"
+          }
+        }
+      ]
+    }
+  ]
+}
