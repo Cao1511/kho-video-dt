@@ -21,18 +21,18 @@ cho(){ sleep 12; for i in $(seq 1 30); do git pull -q --rebase origin video 2>/d
   - TikTok: text = `vi`, `metadata.tiktok.title` = `tiktok_title`.
   - Facebook: text = `vi`, `metadata.facebook.type = "reel"`.
   - YouTube: text = `yt_text`, title = `yt_title`, `metadata.youtube = {type:"short", title:<≤ 48 ký tự>, categoryId:"27", privacy:"public", madeForKids:false}`.
-- Giới hạn: YouTube qua Buffer chỉ **1 Short/ngày**; Buffer Free tối đa 10 bài chờ → chỉ hẹn cho HÔM NAY.
+- Giới hạn: YouTube qua Buffer chỉ **1 Short/ngày**; Buffer Free tối đa 10 bài chờ → TikTok/FB chỉ hẹn cho HÔM NAY, YouTube hẹn trước 1 ngày (09:17).
 
 ## Các bước mỗi lần chạy
 0. Chuẩn bị + đọc sổ: `cd /home/claude/kho-video-dt && git pull -q --rebase origin video && cat qa/trang-thai.json`. Hôm nay = ngày giờ Việt Nam (get_account → currentTime).
 1. **Ghi link bài đã đăng**: với mỗi STT trong sổ chưa "xong" mà giờ hẹn đã qua → `get_post` các id. Có `externalLink` thì gom vào lệnh ghi Sheet (Bước 4): "Trạng thái":"Đã đăng" (khi TikTok + Facebook đã sent), "TikTok"/"Facebook"/"YouTube": [{"text":"Xem …","url":"<link>"}], "Ghi chú" cập nhật. Đủ 3 link → "xong": true. Bài `error` → ghi lỗi nguyên văn vào Ghi chú, KHÔNG tự đăng lại. TikTok còn "sending" → để lần sau.
 2. **Hẹn TikTok + Facebook hôm nay**: khung 11:47 · 19:37 · 21:09. Bỏ khung đã qua hoặc còn < 20 phút; bỏ khung đã có bài hẹn trong sổ cho hôm nay. Đọc tab Sheet (1 lệnh), lấy các dòng Trạng thái "Chờ đăng" theo **STT nhỏ nhất**, mỗi khung 1 video → upload_asset → create_post TikTok + Facebook. Ghi sổ (`ttfb`, `ids`) và Sheet: "Trạng thái":"Đã hẹn", "Thời gian đăng":"dd/mm/yyyy HH:MM".
-3. **Hẹn YouTube hôm nay** (1 bài, 20:13): nếu sổ đã có `yt` rơi vào hôm nay → bỏ qua. Nếu chưa: lấy STT nhỏ nhất đã có `ttfb` (đã lên TikTok/FB) mà chưa có `yt` → create_post YouTube 20:13 → ghi sổ (`yt`, `yt_id`) + Ghi chú "YouTube: hẹn dd/mm 20:13".
+3. **Hẹn YouTube NGÀY MAI** (1 bài, 09:17 sáng – anh đổi 16/12): nếu sổ đã có `yt` rơi vào ngày mai → bỏ qua. Nếu chưa: lấy STT nhỏ nhất đã có `ttfb` (đã lên TikTok/FB) mà chưa có `yt` → create_post YouTube ngày mai 09:17 (+07:00) → ghi sổ (`yt`, `yt_id`) + Ghi chú "YouTube: hẹn dd/mm 09:17". (Lịch chạy 9:41, sau khung 09:17 nên luôn hẹn cho ngày mai.)
 4. Một lệnh ghi Sheet gộp mọi thay đổi (web-jobs/qa-ngay-<yyyymmdd>.json) + commit sổ `qa/trang-thai.json` cùng lần push → `cho qa-ngay-<yyyymmdd>` → kiểm tra ok.
 5. Không còn dòng "Chờ đăng" → vẫn làm Bước 1 và 3, báo "Hết video chờ đăng – cần Codex làm thêm".
 
 ## Báo cáo (SendUserMessage, 2–4 dòng)
-"Quang Automation hôm nay: hẹn TikTok+FB STT a (11:47), b (19:37), c (21:09); YouTube STT d (20:13). Hôm qua đã lên: <link ngắn gọn hoặc số bài>. Còn <n> video chờ đăng."
+"Quang Automation hôm nay: hẹn TikTok+FB STT a (11:47), b (19:37), c (21:09); YouTube STT d (mai 09:17). Hôm qua đã lên: <link ngắn gọn hoặc số bài>. Còn <n> video chờ đăng."
 
 ## Quy tắc
 - Chỉ lấy dòng Trạng thái đúng "Chờ đăng". "Chờ duyệt", "Tạm dừng", "Huỷ" thì bỏ qua. File video không còn trong qa/video → bỏ qua và ghi chú.
