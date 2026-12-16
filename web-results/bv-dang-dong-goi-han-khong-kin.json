@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 476,
+    "link": "https://mayducthanh.vn/?p=476",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 476,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/dong-goi-han-khong-kin/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 476,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/dong-goi-han-khong-kin/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói hàn không kín, mép hàn nhăn: kiểm tra đúng chỗ trước khi tăng nhiệt.\nMối hàn tốt cần đủ nhiệt, lực ép và thời gian ép, bề mặt hàn phải sạch. Thử rà theo thứ tự sau:\n🔹 Nhiệt độ có hợp với loại màng, độ dày đang dùng không\n🔹 Tốc độ quá nhanh khiến thời gian ép quá ngắn\n🔹 Túi kín một đầu, hở đầu kia: xem thanh hàn và đệm silicon\n🔹 Lau sạch thanh hàn, thay vải chống dính bị rách\n🔹 Bột, hạt, dầu dính miệng túi: chỉnh thời điểm xả, đừng đổ quá đầy\n🔹 Màng chùng, đi lệch làm mép hàn gập nếp\n🔹 Thử kín: ép nhẹ túi hoặc nhúng nước xem bọt khí\nXưởng bạn hay bị hở mép hàn khi đóng loại sản phẩm nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n#maydonggoi #maydonggoitudong #maydonggoihankhongkin #dongoithucpham #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-16 09:12:40 (ID 1369168222940597_122144691129472642)",
+     "dtfb_fb_id": "1369168222940597_122144691129472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 77,
+    "vua_nap": 28,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "23",
+      "ok": true,
+      "row": 25,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-16 02:13:59"
+}
