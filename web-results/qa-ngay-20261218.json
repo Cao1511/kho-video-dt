@@ -1,0 +1,90 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "3",
+      "ok": true,
+      "row": 5,
+      "ghi": [
+       "YouTube",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "4",
+      "ok": true,
+      "row": 6,
+      "ghi": [
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "6",
+      "ok": true,
+      "row": 8,
+      "ghi": [
+       "Trạng thái",
+       "TikTok",
+       "Facebook"
+      ]
+     },
+     {
+      "stt": "7",
+      "ok": true,
+      "row": 9,
+      "ghi": [
+       "Trạng thái",
+       "TikTok",
+       "Facebook"
+      ]
+     },
+     {
+      "stt": "8",
+      "ok": true,
+      "row": 10,
+      "ghi": [
+       "Trạng thái",
+       "TikTok",
+       "Facebook"
+      ]
+     },
+     {
+      "stt": "9",
+      "ok": true,
+      "row": 11,
+      "ghi": [
+       "Trạng thái",
+       "Thời gian đăng"
+      ]
+     },
+     {
+      "stt": "10",
+      "ok": true,
+      "row": 12,
+      "ghi": [
+       "Trạng thái",
+       "Thời gian đăng"
+      ]
+     },
+     {
+      "stt": "11",
+      "ok": true,
+      "row": 13,
+      "ghi": [
+       "Trạng thái",
+       "Thời gian đăng"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  }
+ ],
+ "time": "2026-12-17 23:51:34"
+}
