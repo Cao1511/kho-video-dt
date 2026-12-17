@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "wait": 60,
+   "step": 0
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": [],
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": [
+    {
+     "id": 476,
+     "title": {
+      "rendered": "Máy đóng gói hàn không kín: 6 nguyên nhân và cách xử lý"
+     },
+     "status": "publish",
+     "slug": "dong-goi-han-khong-kin"
+    },
+    {
+     "id": 474,
+     "title": {
+      "rendered": "Lỗi máy đóng gói: 8 sự cố thường gặp và cách khắc phục"
+     },
+     "status": "publish",
+     "slug": "loi-may-dong-goi"
+    },
+    {
+     "id": 472,
+     "title": {
+      "rendered": "Máy đóng gói dược phẩm: 5 tiêu chí chọn máy cho cơ sở mới"
+     },
+     "status": "publish",
+     "slug": "may-dong-goi-duoc-pham"
+    }
+   ],
+   "step": "moi"
+  }
+ ],
+ "time": "2026-12-17 02:11:48"
+}

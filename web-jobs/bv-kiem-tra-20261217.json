@@ -1,2 +1,0 @@
-{"steps":[{"wait":60},{"id":"bv","method":"GET","path":"/wp/v2/posts?slug=may-chiet-rot-sai-dinh-luong&status=publish,draft,pending,future&_fields=id,link,status,meta","pick":["id","link","status","meta"]},
-{"id":"moi","method":"GET","path":"/wp/v2/posts?per_page=3&status=publish,draft&_fields=id,title,status,slug","pick":["id","title","status","slug"]}]}
