@@ -54,6 +54,14 @@ Segoe UI Bold cho nhãn và tiêu đề, Segoe UI thường cho dòng Anh, Conso
 4. Với timer và counter, Q là đầu ra của khối, độc lập với trạng thái tức thời ở chân vào. Hiện ET/PT hoặc CV/PV theo bài. CTU đếm cạnh lên, CTUD cộng và trừ theo xung hợp lệ. TON cần tín hiệu liên tục, TOF giữ sau khi tín hiệu mất. F_TRIG chỉ phát xung ở cạnh xuống. Không biến một bit đúng thành toàn nhánh sáng.
 5. Chọn đúng 4 tín hiệu giúp giải thích biến cố. Giữ tên và địa chỉ nhất quán giữa vật thể, bảng và Ladder. Dùng chữ, giá trị và hình dạng cùng màu để xem được cả khi khó phân biệt màu.
 
+### 3b. Ladder ĐẦY ĐỦ và CUỘN theo đoạn (anh chốt 17/12/2026 – THẮNG quy định "ba thẻ Ladder" ở mục 2)
+1. Viết Ladder ĐÚNG và ĐỦ như chương trình chạy được trên máy thật, không cắt cho vừa 3 network. Có đủ: Start/Stop, tự giữ, dừng khẩn/rơ le nhiệt (nếu bài có động cơ), khoá chéo, timer/counter, reset. Ví dụ khởi động sao–tam giác phải có: nút Start/Stop + rơ le nhiệt + tự giữ KM, T1 sao→tam giác, T2 khoảng nghỉ, khoá chéo KY/KΔ.
+2. Số network tuỳ bài (thường 4–10). Vùng Ladder vẫn là khung 606 px hiện 3 network cùng lúc, nhưng là CỬA SỔ CUỘN trên một cột network dài.
+3. Cửa sổ tự CUỘN (trượt dọc mượt 0,4 s, ease-in-out) đến network đang thay đổi trạng thái tại thời điểm đó; network vừa đổi được viền vàng #FFBF43 trong 1 s. Nhiều network đổi cùng lúc → cuộn đến network có đầu ra quan trọng nhất của cảnh.
+4. Mỗi network có số thứ tự + chú thích ngắn VI/EN; thanh PLC/LADDER hiện vị trí "03/07" và thanh cuộn mỏng bên phải.
+5. Bảng 4 tín hiệu phía dưới và hình máy vẫn khớp từng khung với Ladder. Cuộn không được nhảy giật: tối thiểu 1,2 s giữa hai lần cuộn.
+6. Kiểm tra: đọc lại toàn bộ Ladder như một chương trình (không chỉ các network đang hiện) và chạy thử logic bằng bảng thời gian trước khi xuất.
+
 ## 4. Mô phỏng kỹ thuật và thư viện thiết bị
 
 Phong cách isometric 3D, góc nhìn nghiêng từ trên xuống khoảng 30–45° khi phù hợp. Đây là đồ họa chiếu song song từ các tọa độ 3 chiều bằng Python. Góc chiếu được chỉnh theo từng cảnh. Không cần Blender để tái dựng năm bài. Bồn dùng mặt cắt nhìn thẳng để thấy mực nước. Máy chiếm phần lớn vùng mô phỏng. Chừa chỗ cho các trạng thái biên, xe ngoài cổng, cửa mở hết và thùng qua mắt.
