@@ -1,4 +1,0 @@
-{"steps":[
- {"id":"sp","method":"GET","path":"/wc/v3/products?search=chi%E1%BA%BFt+r%C3%B3t&status=publish&per_page=12&_fields=id,name,permalink,images","pick":["id","name","permalink","images"]},
- {"id":"dm","method":"GET","path":"/wc/v3/products/categories?per_page=50&_fields=id,name,slug,count","pick":["id","name","slug","count"]},
- {"id":"bv","method":"GET","path":"/wp/v2/posts?per_page=8&_fields=id,title,link,date","pick":["id","title","link","date"]}]}
