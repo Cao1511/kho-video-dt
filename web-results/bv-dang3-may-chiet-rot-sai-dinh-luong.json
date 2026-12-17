@@ -1,0 +1,59 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": [],
+   "step": "trung"
+  },
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 478,
+    "link": "https://mayducthanh.vn/?p=478",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 478,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-sai-dinh-luong/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 4
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 478,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-sai-dinh-luong/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy chiết rót bị sai định lượng, chai đầy chai vơi: kiểm tra 6 chỗ này trước khi gọi thợ.\nCân thử khoảng 10 chai liên tiếp (trừ vỏ) để biết máy lệch đều hay lúc đủ lúc thiếu, rồi khoanh vùng lỗi.\n\n🔹 Không khí trong ống và xi lanh: chiết xả, siết khớp đường hút, không để phễu cạn\n🔹 Gioăng mòn, van dính cặn: rửa van, thay gioăng xước hoặc phồng\n🔹 Sản phẩm đổi độ đặc, nhiều bọt: ổn định nhiệt độ, giảm tốc độ chiết\n🔹 Cài đặt bị xê dịch: đưa về thông số chuẩn, mỗi lần chỉ chỉnh một thứ\n🔹 Áp khí nén tụt: xem đồng hồ ngay lúc máy đang chiết\n🔹 Đầu vòi nhỏ giọt, chai đặt lệch: vệ sinh vòi, chỉnh cữ chai\n\nXưởng bạn đang chiết sản phẩm gì và máy hay lệch kiểu nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maychietrot #chietrotdinhluong #maymocsanxuat #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-17 09:22:17 (ID 1369168222940597_122144972211472642)",
+     "dtfb_fb_id": "1369168222940597_122144972211472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  }
+ ],
+ "time": "2026-12-17 02:22:32"
+}
