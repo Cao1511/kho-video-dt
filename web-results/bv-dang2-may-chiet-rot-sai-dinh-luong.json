@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"jcDxXzZ1CA0m/OAZpimGDw==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "trung"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"1CbZcjcbNrKcKoGrUy9dPg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"N+dlncFKEZWE884ZaYLfiw==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"jf8IocmY1/4ABDy3jJ4IRA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 4
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"t939F4TfdExuRNtMZYbbYw==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "kt"
+  }
+ ],
+ "time": "2026-12-17 02:12:37"
+}
