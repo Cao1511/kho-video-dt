@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 480,
+    "link": "https://mayducthanh.vn/?p=480",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 480,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dan-nhan-bi-lech/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 480,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dan-nhan-bi-lech/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy dán nhãn bị lệch, nhăn nhãn: kiểm tra theo thứ tự này sẽ tiết kiệm rất nhiều thời gian.\n\nPhần lớn lỗi dán nhãn không do máy hỏng mà do căn chỉnh chưa đúng. Xác định đúng kiểu lỗi trước rồi mới chỉnh sẽ nhanh hơn nhiều.\n\n🔹 Nhãn lệch lên/xuống: kiểm tra cảm biến nhãn và vị trí cấp sản phẩm\n🔹 Nhãn nghiêng: xem thanh dẫn, con lăn ép và băng tải\n🔹 Nhăn, bọt khí: chỉnh lực căng cuộn nhãn, lực ép và tốc độ\n🔹 Bong mép: bề mặt chai còn ẩm, dính dầu hoặc keo chưa hợp chất liệu\n🔹 Dán sót nhãn: lau sạch cảm biến, chỉnh lại độ nhạy theo loại nhãn\n🔹 Đổi loại nhãn thì nên chỉnh lại cảm biến và lực căng\n\nXưởng bạn hay gặp lỗi dán nhãn nào nhất: lệch, nhăn hay bong mép?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydannhan #dannhanchai #maydannhanbilech #maydonggoi #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-18 09:10:27 (ID 1369168222940597_122145221793472642)",
+     "dtfb_fb_id": "1369168222940597_122145221793472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 79,
+    "vua_nap": 29,
+    "san_co": 50
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "25",
+      "ok": true,
+      "row": 27,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-18 02:11:37"
+}
