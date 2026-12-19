@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 482,
+    "link": "https://mayducthanh.vn/?p=482",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 482,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/bao-duong-may-chiet-rot/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 482,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/bao-duong-may-chiet-rot/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Bảo dưỡng máy chiết rót đúng lịch giúp máy chiết đều, ít rò rỉ và không dừng giữa ca.\n\nNhiều xưởng chỉ nhớ đến máy khi định lượng lệch hoặc vòi nhỏ giọt. Chia việc theo ngày, tuần, tháng sẽ nhẹ hơn nhiều:\n\n🔹 Hằng ngày: kiểm tra mối nối, chạy thử và cân thử lượng chiết đầu ca; cuối ca xả hết sản phẩm, rửa phễu, ống, vòi\n🔹 Sản phẩm dễ đông (kem, gel, dầu, mật): vệ sinh ngay sau khi chạy, không để qua đêm\n🔹 Hằng tuần: tháo vòi xem có tắc cặn, kiểm tra gioăng phớt, siết lại mối nối\n🔹 Hằng tháng: bôi trơn điểm chuyển động, kiểm tra khí nén, đối chiếu định lượng với cân\n🔹 Máy chiết sệt: kiểm tra bơm và phớt thường xuyên hơn máy chiết loãng\n🔹 Dán bảng kiểm tra cạnh máy, giao một người phụ trách mỗi máy\n\nXưởng bạn hiện vệ sinh máy chiết rót vào lúc nào, và hay gặp sự cố gì nhất?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#baoduongmaychietrot #maychietrot #maydonggoi #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-19 09:10:46 (ID 1369168222940597_122145501453472642)",
+     "dtfb_fb_id": "1369168222940597_122145501453472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 80,
+    "vua_nap": 62,
+    "san_co": 18
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "26",
+      "ok": true,
+      "row": 28,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-19 02:12:30"
+}
