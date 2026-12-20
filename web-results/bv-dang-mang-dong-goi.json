@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 484,
+    "link": "https://mayducthanh.vn/?p=484",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 484,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/mang-dong-goi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 484,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/mang-dong-goi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Màng đóng gói chọn đúng thì túi hàn đẹp, hàng giữ được lâu, máy chạy êm.\n\nNhiều xưởng mua máy xong mới thấy túi nhăn mép, bung hàn, nguyên nhân lại nằm ở cuộn màng. Đây là vài ý để chọn màng cho đúng:\n\n🔹 PE: mềm, dễ hàn, thường làm lớp trong cùng của túi\n🔹 OPP: trong, bóng, in đẹp, hay làm lớp ngoài\n🔹 Màng ghép nhiều lớp: vừa in đẹp vừa hàn chắc, hợp cà phê, gia vị, bột, hạt\n🔹 Màng có lớp nhôm: chắn ẩm, chắn sáng, hợp hàng cần bảo quản lâu\n🔹 Màng phải hợp máy: đúng khổ, đúng lõi cuộn, hàn được ở nhiệt độ ổn định\n🔹 Luôn xin cuộn mẫu chạy thử vài trăm túi trước khi mua số lượng lớn\n\nXưởng bạn đang đóng gói sản phẩm gì và đang dùng loại màng nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#mangdonggoi #maydonggoi #maydonggoitudong #kienthucmaymoc #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-20 09:16:17 (ID 1369168222940597_122145740835472642)",
+     "dtfb_fb_id": "1369168222940597_122145740835472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 81,
+    "vua_nap": 32,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "27",
+      "ok": true,
+      "row": 29,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-20 02:17:36"
+}
