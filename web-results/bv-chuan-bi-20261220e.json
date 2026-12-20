@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"8cOMgRKus6kPeqO7lCOhBg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "sp"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"oc4rtDGHkD+zXa18VrPw6g==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "dm"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"NpCMwoqzwhaZ08YyqG89mQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }(",
+   "step": "bv"
+  }
+ ],
+ "time": "2026-12-20 02:14:13"
+}
