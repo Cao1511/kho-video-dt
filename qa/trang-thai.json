@@ -59,7 +59,8 @@
   },
   "link_tt_fb": true,
   "yt": "2026-12-20T07:37+07:00",
-  "yt_id": "6b2718e1c7a6e541bdf9a73b"
+  "yt_id": "6b2718e1c7a6e541bdf9a73b",
+  "xong": true
  },
  "7": {
   "ttfb": "2026-12-17T11:35+07:00",
@@ -67,7 +68,9 @@
    "tiktok": "6b2324a39d055cc19dacf0c5",
    "facebook": "6b2324a39cdc00899a635ee0"
   },
-  "link_tt_fb": true
+  "link_tt_fb": true,
+  "yt": "2026-12-21T07:39+07:00",
+  "yt_id": "6b2869e2544619e160484d07"
  },
  "8": {
   "ttfb": "2026-12-17T19:45+07:00",
@@ -131,20 +134,44 @@
   "ids": {
    "tiktok": "6b2718dc544619e160cd5a42",
    "facebook": "6b2718dd425e7504c46a5c6c"
-  }
+  },
+  "link_tt_fb": true
  },
  "16": {
   "ttfb": "2026-12-20T11:47+07:00",
   "ids": {
    "tiktok": "6b2718dd544619e160cd5c1b",
    "facebook": "6b2718deba690c34a109339e"
-  }
+  },
+  "link_tt_fb": true
  },
  "17": {
   "ttfb": "2026-12-20T19:57+07:00",
   "ids": {
    "tiktok": "6b2718e0cdca2b4c2a4882dd",
    "facebook": "6b2718e0425e7504c46a5c8c"
+  },
+  "link_tt_fb": true
+ },
+ "18": {
+  "ttfb": "2026-12-21T07:51+07:00",
+  "ids": {
+   "tiktok": "6b2869de69ca630ae25c8fb0",
+   "facebook": "6b2869df1ade8fa540d0f336"
+  }
+ },
+ "19": {
+  "ttfb": "2026-12-21T11:31+07:00",
+  "ids": {
+   "tiktok": "6b2869e00a2e7b2b42a70a88",
+   "facebook": "6b2869e01ade8fa540d0f8e8"
+  }
+ },
+ "20": {
+  "ttfb": "2026-12-21T19:41+07:00",
+  "ids": {
+   "tiktok": "6b2869e1f2c012c1b78da730",
+   "facebook": "6b2869e11ade8fa540d0fc72"
   }
  }
 }
