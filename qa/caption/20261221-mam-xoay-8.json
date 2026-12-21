@@ -1,0 +1,8 @@
+{
+  "ten": "Chiết rót trên mâm xoay",
+  "file": "qa/video/20261221-mam-xoay-8.mp4",
+  "tiktok_title": "Chiết rót trên mâm xoay | PLC",
+  "vi": "Mâm xoay dừng đúng từng vị trí – nhờ đâu?\n\nCam chạm X0, mâm dừng sau 45°. Cấp, rót, vặn nắp và xả cùng lúc. Ô trống đến trạm rót. X1 = 0 nên Y2 khóa. Có chai, van Y2 mở trong 2,6 giây. Hết 3 giây chờ, mâm mới quay tiếp.\n\nNếu X0 luôn tắt, mâm có dừng đúng chỗ? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Eight-stop rotary filler #PLC",
+  "yt_text": "How does the table stop at each station?\n\nEach cam trips X0 after a 45° turn. Feeding, filling, capping and ejection overlap. Empty pocket. X1 is off, so Y2 stays closed. With a bottle present, Y2 opens for 2.6 s. The table indexes after a 3 s dwell.\n\nWhat if X0 never detects the next cam?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
