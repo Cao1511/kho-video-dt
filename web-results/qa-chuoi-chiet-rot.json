@@ -1,0 +1,136 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "63",
+      "ok": true,
+      "row": 65,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "64",
+      "ok": true,
+      "row": 66,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "65",
+      "ok": true,
+      "row": 67,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "66",
+      "ok": true,
+      "row": 68,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "67",
+      "ok": true,
+      "row": 69,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "68",
+      "ok": true,
+      "row": 70,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "69",
+      "ok": true,
+      "row": 71,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "70",
+      "ok": true,
+      "row": 72,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "71",
+      "ok": true,
+      "row": 73,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "72",
+      "ok": true,
+      "row": 74,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "73",
+      "ok": true,
+      "row": 75,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "74",
+      "ok": true,
+      "row": 76,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  }
+ ],
+ "time": "2026-12-21 06:46:23"
+}
