@@ -70,7 +70,8 @@
   },
   "link_tt_fb": true,
   "yt": "2026-12-21T07:39+07:00",
-  "yt_id": "6b2869e2544619e160484d07"
+  "yt_id": "6b2869e2544619e160484d07",
+  "xong": true
  },
  "8": {
   "ttfb": "2026-12-17T19:45+07:00",
@@ -78,7 +79,9 @@
    "tiktok": "6b2324a4ee13432a3398f4b6",
    "facebook": "6b2324a49cdc00899a635f05"
   },
-  "link_tt_fb": true
+  "link_tt_fb": true,
+  "yt": "2026-12-22T07:41+07:00",
+  "yt_id": "6b29bc09b73269c5660819d8"
  },
  "9": {
   "ttfb": "2026-12-18T07:39+07:00",
@@ -158,14 +161,16 @@
   "ids": {
    "tiktok": "6b2869de69ca630ae25c8fb0",
    "facebook": "6b2869df1ade8fa540d0f336"
-  }
+  },
+  "link_tt_fb": true
  },
  "19": {
   "ttfb": "2026-12-21T11:31+07:00",
   "ids": {
    "tiktok": "6b2869e00a2e7b2b42a70a88",
    "facebook": "6b2869e01ade8fa540d0f8e8"
-  }
+  },
+  "link_tt_fb": true
  },
  "20": {
   "ttfb": "2026-12-21T19:41+07:00",
@@ -173,6 +178,28 @@
    "tiktok": "6b2869e1f2c012c1b78da730",
    "facebook": "6b2869e11ade8fa540d0fc72"
   },
-  "ten": "Chiết rót trên mâm xoay"
+  "ten": "Chiết rót trên mâm xoay",
+  "link_tt_fb": true
+ },
+ "21": {
+  "ttfb": "2026-12-22T07:35+07:00",
+  "ids": {
+   "tiktok": "6b29bc0657f52dcb11e37596",
+   "facebook": "6b29bc06b3fbd43a639b0569"
+  }
+ },
+ "22": {
+  "ttfb": "2026-12-22T11:45+07:00",
+  "ids": {
+   "tiktok": "6b29bc07b73269c566081953",
+   "facebook": "6b29bc0757f52dcb11e375ce"
+  }
+ },
+ "23": {
+  "ttfb": "2026-12-22T19:55+07:00",
+  "ids": {
+   "tiktok": "6b29bc0857f52dcb11e375dc",
+   "facebook": "6b29bc08b73269c5660819d8"
+  }
  }
 }
