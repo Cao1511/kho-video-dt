@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "tab": "Quang Automation",
+      "sheet_update": [
+        {
+          "stt": "22",
+          "fields": {
+            "Link video": "qa/video/20261221-rot-bu.mp4",
+            "Trạng thái": "Chờ đăng"
+          }
+        }
+      ]
+    }
+  ]
+}

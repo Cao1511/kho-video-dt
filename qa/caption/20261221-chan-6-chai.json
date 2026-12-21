@@ -1,0 +1,8 @@
+{
+  "ten": "Giữ 6 chai trên băng chạy",
+  "file": "qa/video/20261221-chan-6-chai.mp4",
+  "tiktok_title": "Giữ 6 chai trên băng chạy | PLC",
+  "vi": "Băng tải vẫn chạy mà 6 chai đứng im để rót – làm sao?\n\nChặn trước Y1 giữ chai đầu tại X1. Mỗi cạnh lên X0 đếm một chai. Đủ sáu chai, Y2 chặn phía sau. Hạ vòi, rót rồi nâng trước khi mở Y1.\n\nX0 giữ ON có đếm thêm chai không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Six bottles on a moving belt #PLC",
+  "yt_text": "How do six bottles stay still on a moving belt?\n\nY1 holds the first bottle at X1. Each rising edge at X0 counts one bottle. At six bottles Y2 closes the rear gate. Lower, fill and lift before releasing Y1.\n\nDoes holding X0 high add another count?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
