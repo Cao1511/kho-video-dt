@@ -1,0 +1,187 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "37",
+      "ok": true,
+      "row": 39,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "38",
+      "ok": true,
+      "row": 40,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "39",
+      "ok": true,
+      "row": 41,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "42",
+      "ok": true,
+      "row": 44,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "43",
+      "ok": true,
+      "row": 45,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "44",
+      "ok": true,
+      "row": 46,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "46",
+      "ok": true,
+      "row": 48,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "49",
+      "ok": true,
+      "row": 51,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "53",
+      "ok": true,
+      "row": 55,
+      "ghi": [
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "54",
+      "ok": true,
+      "row": 56,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "55",
+      "ok": true,
+      "row": 57,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "56",
+      "ok": true,
+      "row": 58,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "57",
+      "ok": true,
+      "row": 59,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "58",
+      "ok": true,
+      "row": 60,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "59",
+      "ok": true,
+      "row": 61,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "60",
+      "ok": true,
+      "row": 62,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "61",
+      "ok": true,
+      "row": 63,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     },
+     {
+      "stt": "62",
+      "ok": true,
+      "row": 64,
+      "ghi": [
+       "Tên máy",
+       "Trạng thái",
+       "Ghi chú"
+      ]
+     }
+    ]
+   },
+   "step": 0
+  }
+ ],
+ "time": "2026-12-21 06:25:21"
+}
