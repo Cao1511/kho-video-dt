@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 486,
+    "link": "https://mayducthanh.vn/?p=486",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 486,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/nhiet-do-han-tui/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 486,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/nhiet-do-han-tui/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Nhiệt độ hàn túi là thông số khiến nhiều xưởng đóng gói đau đầu: chỉnh thấp thì mép hở, chỉnh cao thì túi nhăn, cháy.\n\nKhông có một con số chung cho mọi loại màng. Mỗi loại màng, độ dày và tốc độ máy cho một dải nhiệt khác nhau, nên cách làm đúng là thử và tinh chỉnh.\n\n🔹 Lấy dải nhiệt hàn của nhà cung cấp màng làm mốc, bắt đầu từ mức thấp\n🔹 Chỉnh từng nấc nhỏ, chạy thử vài túi rồi kéo thử mép hàn\n🔹 Mép nhăn, bóng loang là dấu hiệu nhiệt quá cao, lùi lại một nấc\n🔹 Mép hở, dễ bóc thường do nhiệt thấp hoặc ép chưa đủ lâu\n🔹 Dao hàn bẩn, lệch cũng làm hàn chỗ kín chỗ hở, đừng chỉnh nhiệt bù\n🔹 Ghi lại thông số từng loại màng để lần sau không phải mò lại\n\nXưởng bạn đang đóng gói bằng loại màng nào, và hay gặp lỗi mép hàn ở dạng nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#nhietdohantui #maydonggoi #kienthucmaymoc #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-21 09:12:41 (ID 1369168222940597_122145967737472642)",
+     "dtfb_fb_id": "1369168222940597_122145967737472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 82,
+    "vua_nap": 33,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "28",
+      "ok": true,
+      "row": 30,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-21 02:14:27"
+}
