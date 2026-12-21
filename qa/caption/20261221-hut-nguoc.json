@@ -1,0 +1,8 @@
+{
+  "ten": "Hút ngược chống nhỏ giọt",
+  "file": "qa/video/20261221-hut-nguoc.mp4",
+  "tiktok_title": "Hút ngược chống nhỏ giọt | PLC",
+  "vi": "Rót xong rút vòi ra – sao không rớt giọt nào xuống băng tải?\n\nY0 đóng trước khi Y1 hút ngược. Trong 0,3 giây, Y1 kéo giọt vào vòi. Vòi nâng xong, Y2 đưa khay vào. Chai mới tới X0, khay rút ra trước.\n\nNếu khay chưa rút, có nên hạ vòi? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "No-drip filling #PLC",
+  "yt_text": "How do you stop the last drop?\n\nY0 closes before suction starts. Y1 draws the drop back in 0.3 s. Y2 slides the tray in after the lift. X0 detects the next bottle and the tray retracts.\n\nShould the nozzle lower while the tray is out?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

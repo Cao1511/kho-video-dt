@@ -1,0 +1,8 @@
+{
+  "ten": "Đổi dung tích bằng servo",
+  "file": "qa/video/20261221-servo-dinh-luong.mp4",
+  "tiktok_title": "Đổi dung tích bằng servo | PLC",
+  "vi": "Đổi từ chai 330 ml sang 500 ml chỉ bằng một nút bấm?\n\nTại gốc X0, HMI chọn 500 ml. Ví dụ 10 xung/ml, hút đủ 5.000 xung. Y2 xoay van, Y1 đảo chiều để đẩy. Về gốc, van nối lại với bồn.\n\nVới tỷ lệ này, 400 ml cần mấy xung? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Servo piston dosing #PLC",
+  "yt_text": "How can one button change the fill volume?\n\nAt home X0 the HMI selects 500 ml. At 10 pulses per ml the draw takes 5,000 pulses. Y2 switches the valve and Y1 reverses the drive. At home the valve reconnects to the tank.\n\nAt this ratio how many pulses give 400 ml?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

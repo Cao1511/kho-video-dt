@@ -1,0 +1,8 @@
+{
+  "ten": "Gạt chai đổ, dừng khi kẹt",
+  "file": "qa/video/20261221-gat-chai-do.mp4",
+  "tiktok_title": "Gạt chai đổ, dừng khi kẹt | PLC",
+  "vi": "Một chai đổ giữa băng – có phải dừng cả dây chuyền?\n\nChai đổ chỉ che tia thấp X1. Y1 gạt chai vào máng, băng vẫn chạy. Chai sau đổ ngay trước trạm rót. X2 bị che 3 giây, băng dừng và còi kêu.\n\nNếu X2 chỉ bị che 2 giây thì sao? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Fallen bottle or jam? #PLC",
+  "yt_text": "Does one fallen bottle stop the line?\n\nA fallen bottle blocks only X1. Y1 ejects it while the conveyor keeps moving. The next bottle tips and jams before the filler. After 3 s at X2 the belt stops and the horn sounds.\n\nWhat if X2 is blocked for just 2 s?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

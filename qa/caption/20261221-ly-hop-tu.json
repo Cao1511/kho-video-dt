@@ -1,0 +1,8 @@
+{
+  "ten": "Ly hợp từ bảo vệ nắp chai",
+  "file": "qa/video/20261221-ly-hop-tu.mp4",
+  "tiktok_title": "Ly hợp từ bảo vệ nắp chai | PLC",
+  "vi": "Vì sao máy đóng nắp không vặn vỡ nắp?\n\nThiếu nắp, X1 tắt nên đầu không hạ. Có nắp, cam mới cho phép hạ đầu. Sau 2 giây chưa trượt, Y3 báo lỗi. Đủ 1,20 N·m, ly hợp trượt và đầu nhả.\n\nNếu X0 hỏng, timer nào ngắt đầu vặn? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Torque-limited rotary capper #PLC",
+  "yt_text": "Why does the capper stop tightening?\n\nWithout a cap, X1 stays off and the head stays up. The cam engages only when a cap is present. No slip after 2 s triggers Y3. At 1.20 N·m the clutch slips and the head lifts.\n\nWhich timer stops a head if X0 fails?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

@@ -1,0 +1,8 @@
+{
+  "ten": "Rót nhanh rồi giảm tốc",
+  "file": "qa/video/20261221-hai-toc-do.mp4",
+  "tiktok_title": "Rót nhanh rồi giảm tốc | PLC",
+  "vi": "Chiết nhanh thì trào, chiết chậm thì lâu – giải pháp là gì?\n\nX0 báo 80%, van lớn Y0 đóng. Van nhỏ rót nốt 20% trong 2 giây. X1 báo đầy, Y1 đóng rồi Y2 nhả chai. Ví dụ này rót 4,4 giây, rót chậm mất 10 giây.\n\nNếu mất X0, tín hiệu nào vẫn ngắt khi đầy? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Two-speed bottle filling #PLC",
+  "yt_text": "How can a fast line limit overflow?\n\nAt 80% X0 closes the large valve. The small valve delivers the last 20% in 2 s. At full level X1 closes Y1 before Y2 releases. This example takes 4.4 s versus 10 s on slow alone.\n\nIf X0 fails, which signal still stops filling?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
