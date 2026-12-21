@@ -1,0 +1,8 @@
+{
+  "ten": "Phễu rung tự loại nắp ngược",
+  "file": "qa/video/20261221-pheu-cap-nap.mp4",
+  "tiktok_title": "Phễu rung tự loại nắp ngược | PLC",
+  "vi": "Hàng nghìn nắp đổ vào phễu – sao nắp ra máng luôn đúng chiều?\n\nX1 báo đầy đủ 2 giây, phễu ngừng rung. Máng cạn, X2 gọi phễu chạy lại. Phễu rung nhưng chưa có nắp xuống máng. Cạn liên tục 10 giây, Y2 báo hết nắp.\n\nKẹt nắp có làm Y2 sáng không? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Sorting upside-down caps #PLC",
+  "yt_text": "Why do caps leave the bowl the right way up?\n\nTwo seconds of X1 full stops the bowl. An empty chute triggers X2 and restarts feeding. The bowl runs but no caps reach the chute. After 10 s empty, Y2 signals a supply fault.\n\nCould a jam also turn on Y2?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

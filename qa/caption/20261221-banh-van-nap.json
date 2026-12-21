@@ -1,0 +1,8 @@
+{
+  "ten": "Vặn nắp khi chai đang chạy",
+  "file": "qa/video/20261221-banh-van-nap.mp4",
+  "tiktok_title": "Vặn nắp khi chai đang chạy | PLC",
+  "vi": "Nắp chai nước suối được vặn chặt khi chai vẫn đang chạy?\n\nĐai Y1 giữ thân để chai không xoay. X2 thấy chai mà X0 mất nắp, M3 nhớ lỗi. Đến X4, Y3 đẩy chai lỗi ra. Nắp vênh quá cao cũng không đạt X1.\n\nX1 đo chiều cao hay mô-men siết? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Inline wheel capper #PLC",
+  "yt_text": "How do you tighten caps without stopping?\n\nY1 grips the body to keep it from spinning. X2 sees a bottle but X0 sees no cap. M3 latches. At X4, Y3 pushes the faulty bottle aside. A tilted cap also fails the X1 height check.\n\nDoes X1 measure height or torque?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}

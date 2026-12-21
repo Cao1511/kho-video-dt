@@ -1,0 +1,8 @@
+{
+  "ten": "Rót chìm để giảm bọt",
+  "file": "qa/video/20261221-rot-chim.mp4",
+  "tiktok_title": "Rót chìm để giảm bọt | PLC",
+  "vi": "Vì sao rót bia, nước ngọt có ga mà không trào bọt?\n\nVòi nâng theo mức, đầu vòi vẫn ngập. Đủ mức X2, khóa Y1 rồi rút vòi. Chai mới vào, vòi hạ đến X0 mới rót. Rót sát đáy giảm va đập và bọt.\n\nNâng nhanh hơn mực nước thì sao? Bình luận bên dưới nhé.\n\nMô phỏng minh họa – kiểm tra kỹ trước khi dùng trên máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietrot #quangautomation",
+  "yt_title": "Bottom-up filling #PLC",
+  "yt_text": "How can a submerged nozzle reduce foam?\n\nThe nozzle rises while its tip stays submerged. At X2 the valve closes before withdrawal. Filling starts only at the lower limit X0. Bottom-up filling reduces splashing and foam.\n\nWhat if the nozzle rises too fast?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
