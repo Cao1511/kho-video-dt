@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 488,
+    "link": "https://mayducthanh.vn/?p=488",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 488,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/inox-304-va-316/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 488,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/inox-304-va-316/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Inox 304 và 316 khác nhau thế nào khi chọn máy thực phẩm, dược phẩm, mỹ phẩm?\nNhiều xưởng trả thêm tiền cho inox 316 mà chưa chắc cần, cũng có xưởng dùng 304 cho sản phẩm mặn, chua nên nhanh ố, rỗ. Biết chọn đúng sẽ vừa bền vừa tiết kiệm.\n🔹 Inox 316 có thêm molypden nên chịu muối, clorua, hoá chất tốt hơn 304\n🔹 Sản phẩm khô như bột, hạt, gia vị khô: inox 304 thường là đủ\n🔹 Sản phẩm mặn, chua, dược, mỹ phẩm: nên dùng 316 cho phần tiếp xúc sản phẩm\n🔹 Có thể phối hợp: 316 cho bồn, ống, đầu chiết; 304 cho khung, vỏ máy\n🔹 Nam châm không phân biệt chắc chắn 304 và 316, nên xin chứng chỉ vật liệu\n🔹 Ghi rõ mác inox từng bộ phận trong báo giá để tránh nhầm lẫn\nSản phẩm xưởng bạn đang làm là gì, có muối hay axit không?\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n#inox304 #inox316 #maymocthucpham #maymocduocpham #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-22 09:10:50 (ID 1369168222940597_122146227687472642)",
+     "dtfb_fb_id": "1369168222940597_122146227687472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 83,
+    "vua_nap": 31,
+    "san_co": 52
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "29",
+      "ok": true,
+      "row": 31,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-22 02:12:13"
+}
