@@ -1,0 +1,8 @@
+{
+  "ten": "Chiết rót 8 vòi và đóng nắp liên tục (phần 2)",
+  "file": "qa/video/20261223-tam-voi.mp4",
+  "tiktok_title": "Chiết 8 vòi và ép nắp | PLC",
+  "vi": "Phần 1 rót 4 chai, giờ 8 vòi + đóng nắp luôn – dây chuyền chạy nhanh gấp đôi bằng cách nào?\nWhen can the front gate open?\n\nX0 đếm đủ 8 chai mới chặn sau X2 xác nhận vòi đã xuống T0 đủ 3 giây thì Y4 đóng X3 báo lên hết mới nhả chai\n\nÉp nắp và rót có chạy cùng lúc?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Eight-head filling and capping #PLC",
+  "yt_text": "When can the front gate open?\n\nX0 counts eight bottles before the rear gate closes X2 confirms the heads are down T0 closes Y4 after three seconds X3 confirms clearance before release\n\nCan both stations run at once?\nEducational simulation. #PLC #Automation #Shorts"
+}
