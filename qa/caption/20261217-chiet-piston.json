@@ -1,1 +1,8 @@
-{"ten": "Máy chiết dạng piston", "file": "qa/video/20261217-chiet-piston.mp4", "tiktok_title": "Máy chiết dạng piston | PLC", "vi": "Chiết mật ong đặc sệt, sao mỗi chai vẫn đúng 500 ml?\n\nHút đầy rồi chuyển van sang vòi. Hành trình piston xác định thể tích. X2 chưa thấy chai → chờ, chưa đẩy.\n\nTheo bạn, tín hiệu nào quyết định bước tiếp theo? Bình luận bên dưới nhé.\n\nMô phỏng giảng dạy. Ladder rút gọn không dùng để điều khiển hoặc bảo vệ máy thật.\n\n#plc #ladder #tudonghoa #automation #dienconghiep #chietpiston #quangautomation", "yt_title": "Piston filler #PLC", "yt_text": "How do we meter 500 ml of honey?\n\nFill the cylinder, then switch to the nozzle. Piston travel determines the dose. X2 sees no bottle. Hold the piston.\n\nWhich signal would you check first?\n\nIllustrative simulation - verify carefully before using on a real machine.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"}
+{
+  "ten": "Máy chiết dạng piston",
+  "file": "qa/video/20261217-chiet-piston.mp4",
+  "tiktok_title": "Chiết rót bằng piston | PLC",
+  "vi": "Chiết mật ong đặc sệt, sao mỗi chai vẫn đúng 500 ml?\nWhat keeps the piston from dispensing into thin air?\n\nBàn đạp mở chu kỳ hút X0 báo đầy thì van xoay về vòi Không có chai thì piston chờ X2 có chai mới cho phép đẩy\n\nHút và đẩy có thể cùng bật không?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Piston filling #PLC",
+  "yt_text": "What keeps the piston from dispensing into thin air?\n\nThe pedal starts the suction stroke X0 switches the valve to the nozzle The piston waits when no bottle is present X2 enables discharge with a bottle present\n\nCan both strokes be active together?\nEducational simulation. #PLC #Automation #Shorts"
+}

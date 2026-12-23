@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "tab": "Quang Automation",
+      "sheet_update": [
+        {
+          "stt": "54",
+          "fields": {
+            "Link video": "qa/video/20261217-chiet-piston.mp4",
+            "Trạng thái": "Chờ đăng"
+          }
+        }
+      ]
+    }
+  ]
+}
