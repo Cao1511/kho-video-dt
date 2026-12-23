@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "tab": "Quang Automation",
+      "sheet_update": [
+        {
+          "stt": "51",
+          "fields": {
+            "Link video": "qa/video/20261223-nhan-tron.mp4",
+            "Trạng thái": "Chờ đăng"
+          }
+        }
+      ]
+    }
+  ]
+}

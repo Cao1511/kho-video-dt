@@ -1,0 +1,8 @@
+{
+  "ten": "Máy dán nhãn chai tròn",
+  "file": "qa/video/20261223-nhan-tron.mp4",
+  "tiktok_title": "Dán nhãn chai tròn | PLC",
+  "vi": "Chai đang chạy, nhãn dán sao không bị lệch hay nhăn?\nHow does each bottle get one label?\n\nBánh tách giữ khoảng cách Chờ 0,2 giây mới cấp nhãn X1 gặp khe thì dừng Y2 Đai ép lăn chai một vòng\n\nHết nhãn thì máy có chạy tiếp?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Wraparound labelling #PLC",
+  "yt_text": "How does each bottle get one label?\n\nThe spacing wheel separates bottles Wait 0.2 seconds before feeding X1 stops Y2 at the gap The belt rolls the bottle one turn\n\nCan the machine run without labels?\nEducational simulation. #PLC #Automation #Shorts"
+}
