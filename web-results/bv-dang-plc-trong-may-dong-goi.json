@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 490,
+    "link": "https://mayducthanh.vn/?p=490",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 490,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/plc-trong-may-dong-goi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 490,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/plc-trong-may-dong-goi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "PLC trong máy đóng gói quyết định máy chạy đều hay bị hỏng vặt, nhưng nhiều xưởng khi mua máy lại ít hỏi tới.\n\nPLC là \"bộ não\" điều phối kéo màng, định lượng, hàn và cắt túi. Kết hợp màn hình cảm ứng, người vận hành chỉnh thông số nhanh và biết máy đang báo lỗi gì.\n\n🔹 PLC lưu logic trong chương trình, đổi chu kỳ hay thêm bước chạy không phải đấu lại dây như mạch rời\n🔹 Màn hình cho cài nhiệt độ hàn, tốc độ, chiều dài túi và lưu nhiều bộ thông số theo từng sản phẩm\n🔹 Báo lỗi bằng chữ (hết màng, kẹt túi, quá nhiệt) giúp thợ biết chỗ cần kiểm tra\n🔹 Bám mắt đọc màu để cắt đúng vị trí trên màng in sẵn\n🔹 Máy đơn giản, ít thông số vẫn có thể dùng mạch rời cho gọn và tiết kiệm\n🔹 Trước khi mua nên hỏi: hãng PLC, màn hình tiếng Việt hay không, phụ tùng và hỗ trợ sửa chữa\n\n❓ Xưởng bạn đang đóng gói sản phẩm gì, và máy hiện tại hay báo lỗi ở bước nào?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoi #plc #tudonghoa #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-23 09:13:17 (ID 1369168222940597_122146458039472642)",
+     "dtfb_fb_id": "1369168222940597_122146458039472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 84,
+    "vua_nap": 35,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "30",
+      "ok": true,
+      "row": 32,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-23 02:14:31"
+}
