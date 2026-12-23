@@ -1,0 +1,8 @@
+{
+  "ten": "Tay gắp 6 chai xếp vào thùng",
+  "file": "qa/video/20261223-gap-sau.mp4",
+  "tiktok_title": "Gắp sáu chai vào thùng | PLC",
+  "vi": "Chỉ có 5 chai mà tay gắp vẫn đứng chờ – vì sao?\nWhy does the gripper wait for bottle six?\n\nĐủ sáu chai và có thùng mới hạ Kẹp 0,3 giây rồi nâng X2 báo lên hết mới đi ngang Đặt thêm sáu chai vào thùng\n\nĐủ hai lượt thì được bao nhiêu chai?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Six-bottle case packer #PLC",
+  "yt_text": "Why does the gripper wait for bottle six?\n\nSix bottles and a case enable descent Hold for 0.3 seconds before lifting X2 must confirm clearance before travel Place six more bottles in the case\n\nHow many bottles after two picks?\nEducational simulation. #PLC #Automation #Shorts"
+}
