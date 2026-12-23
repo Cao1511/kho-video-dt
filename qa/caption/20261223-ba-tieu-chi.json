@@ -1,0 +1,8 @@
+{
+  "ten": "Phân loại 3 tiêu chí: cao, màu, kim loại (phần 2)",
+  "file": "qa/video/20261223-ba-tieu-chi.mp4",
+  "tiktok_title": "Một hộp, ba tiêu chí | PLC",
+  "vi": "Một băng tải, 3 cảm biến, 4 máng – hộp nào đi đâu?\nWhich rule wins for a tall red box?\n\nKim loại luôn vào máng 3 Cao và đỏ vẫn vào máng 1 Chỉ đỏ thì vào máng 2 Mã 0 đi thẳng\n\nNếu hộp đỏ bằng kim loại thì sao?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Three sensors, four routes #PLC",
+  "yt_text": "Which rule wins for a tall red box?\n\nMetal always goes to chute three Tall red boxes take chute one Red alone takes chute two Code zero goes straight\n\nWhat if the red box is metal?\nEducational simulation. #PLC #Automation #Shorts"
+}
