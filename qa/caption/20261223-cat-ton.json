@@ -1,0 +1,8 @@
+{
+  "ten": "Cắt tôn theo chiều dài",
+  "file": "qa/video/20261223-cat-ton.mp4",
+  "tiktok_title": "Cắt tôn đúng chiều dài | PLC",
+  "vi": "Cài 1.250 mm trên màn hình, máy cắt sao cho chuẩn từng milimét?\nHow do you cut a 1250 mm sheet?\n\nEncoder đo chiều dài đã kéo Còn 50 mm thì chuyển chậm Đủ 1250 mm mới dừng và cắt Dao lên hết mới kéo tiếp\n\nĐủ ba tấm thì máy làm gì?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Cut to length #PLC",
+  "yt_text": "How do you cut a 1250 mm sheet?\n\nThe encoder measures feed length Slow down for the last 50 mm Stop and cut at 1250 mm Feed resumes only with the blade up\n\nWhat happens after three sheets?\nEducational simulation. #PLC #Automation #Shorts"
+}
