@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "tab": "Quang Automation",
+      "sheet_update": [
+        {
+          "stt": "44",
+          "fields": {
+            "Link video": "qa/video/20261223-hai-lan.mp4",
+            "Trạng thái": "Chờ đăng"
+          }
+        }
+      ]
+    }
+  ]
+}

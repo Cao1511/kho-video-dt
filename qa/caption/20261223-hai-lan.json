@@ -1,0 +1,8 @@
+{
+  "ten": "Gom chai 2 làn về 1 làn",
+  "file": "qa/video/20261223-hai-lan.mp4",
+  "tiktok_title": "Gom hai làn chai | PLC",
+  "vi": "Hai băng tải đổ chai vào một làn mà không kẹt – bí quyết là gì?\nHow do two lanes merge without collisions?\n\nA và B lần lượt nhả một chai X0 báo đầy thì cả hai cùng dừng Băng chung đưa chai ra A hết chai thì B chạy liên tục\n\nX0 kẹt ở 1 thì sao?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Two lanes into one #PLC",
+  "yt_text": "How do two lanes merge without collisions?\n\nA and B release one bottle each in turn X0 blocks both feeds when full The outfeed clears the line B runs continuously when A is empty\n\nWhat if X0 stays high?\nEducational simulation. #PLC #Automation #Shorts"
+}
