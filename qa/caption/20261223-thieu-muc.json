@@ -1,0 +1,8 @@
+{
+  "ten": "Loại chai thiếu mực chất lỏng",
+  "file": "qa/video/20261223-thieu-muc.mp4",
+  "tiktok_title": "Loại chai thiếu mức | PLC",
+  "vi": "Chai rót thiếu 2 cm – cảm biến nào phát hiện được?\nHow does the PLC spot a low fill?\n\nX0 có chai, X1 không thấy nước Ghi lỗi vào D0 rồi dịch từng bước Đến D3 mới thổi đúng chai Ba lỗi liền nhau khóa trạm rót\n\nMột chai đạt có xóa chuỗi lỗi?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Underfill detection #PLC",
+  "yt_text": "How does the PLC spot a low fill?\n\nX0 sees a bottle but X1 sees no liquid Store the fault in D0 and shift each pitch D3 triggers the reject jet Three consecutive faults stop filling\n\nDoes a good bottle break the streak?\nEducational simulation. #PLC #Automation #Shorts"
+}
