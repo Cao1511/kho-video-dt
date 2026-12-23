@@ -1,0 +1,8 @@
+{
+  "ten": "Dây chuyền rửa – rót – đóng nắp 3 trạm",
+  "file": "qa/video/20261223-ba-tram.mp4",
+  "tiktok_title": "Ba trạm cùng chờ nhau | PLC",
+  "vi": "Một chai đi qua 3 máy, mỗi máy chờ máy kia thế nào?\nWhen can the conveyor advance?\n\nT1 đủ 3 giây thì khóa van Y2 Trạm trống được bỏ qua Đủ ba cờ XONG mới bước Trạm rót mất tín hiệu an toàn\n\nTrạm nào làm cả dây chuyền dừng?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Wash, fill and cap #PLC",
+  "yt_text": "When can the conveyor advance?\n\nT1 closes Y2 after three seconds Empty stations are skipped All three done flags allow indexing The filling station reports a fault\n\nWhich station stopped the line?\nEducational simulation. #PLC #Automation #Shorts"
+}
