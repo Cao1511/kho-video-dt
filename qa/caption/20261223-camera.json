@@ -1,0 +1,8 @@
+{
+  "ten": "Loại sản phẩm lỗi bằng camera",
+  "file": "qa/video/20261223-camera.mp4",
+  "tiktok_title": "Camera loại nhãn lỗi | PLC",
+  "vi": "Camera thấy nhãn dán lệch – mất bao lâu để chai đó bị loại?\nWhat happens if the camera stays silent?\n\nX2 thấy chai, Y2 chụp ảnh Nhãn lệch được ghi mã 1 Im lặng 0,4 giây cũng bị loại Dịch năm bước rồi thổi\n\nVì sao không thổi ngay khi chụp?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\n#plc #ladder #tudonghoa #quangautomation",
+  "yt_title": "Camera inspection #PLC",
+  "yt_text": "What happens if the camera stays silent?\n\nX2 triggers a shot via Y2 A misplaced label stores a one No reply in 0.4 seconds also means reject Shift five pitches before rejection\n\nWhy wait before firing the jet?\nEducational simulation. #PLC #Automation #Shorts"
+}
