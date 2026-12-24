@@ -1,0 +1,103 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": [
+    {
+     "id": 24,
+     "name": "Máy chiết rót",
+     "slug": "may-chiet-rot",
+     "count": 9
+    },
+    {
+     "id": 25,
+     "name": "Máy chiết rót chất lỏng",
+     "slug": "may-chiet-rot-chat-long",
+     "count": 7
+    },
+    {
+     "id": 26,
+     "name": "Máy chiết rót dịch sệt, kem",
+     "slug": "may-chiet-rot-dich-set-kem",
+     "count": 2
+    },
+    {
+     "id": 30,
+     "name": "Máy dán nhãn",
+     "slug": "may-dan-nhan",
+     "count": 7
+    },
+    {
+     "id": 20,
+     "name": "Máy đóng gói",
+     "slug": "may-dong-goi",
+     "count": 8
+    },
+    {
+     "id": 21,
+     "name": "Máy đóng gói dạng bột",
+     "slug": "may-dong-goi-dang-bot",
+     "count": 2
+    },
+    {
+     "id": 22,
+     "name": "Máy đóng gói dạng hạt",
+     "slug": "may-dong-goi-dang-hat",
+     "count": 3
+    },
+    {
+     "id": 23,
+     "name": "Máy đóng gói dạng lỏng, dịch sệt",
+     "slug": "may-dong-goi-dang-long-dich-set",
+     "count": 1
+    },
+    {
+     "id": 27,
+     "name": "Máy dược &amp; mỹ phẩm",
+     "slug": "may-duoc-my-pham",
+     "count": 16
+    },
+    {
+     "id": 31,
+     "name": "Máy in date",
+     "slug": "may-in-date",
+     "count": 0
+    },
+    {
+     "id": 32,
+     "name": "Máy seal màng",
+     "slug": "may-seal-mang",
+     "count": 1
+    },
+    {
+     "id": 28,
+     "name": "Máy trộn nguyên liệu",
+     "slug": "may-tron-nguyen-lieu",
+     "count": 6
+    },
+    {
+     "id": 33,
+     "name": "Máy viền mí lon",
+     "slug": "may-vien-mi-lon",
+     "count": 0
+    },
+    {
+     "id": 29,
+     "name": "Thiết bị phụ trợ",
+     "slug": "thiet-bi-phu-tro",
+     "count": 13
+    },
+    {
+     "id": 16,
+     "name": "Uncategorized",
+     "slug": "uncategorized",
+     "count": 0
+    }
+   ],
+   "step": "dm"
+  }
+ ],
+ "time": "2026-12-24 02:11:25"
+}
