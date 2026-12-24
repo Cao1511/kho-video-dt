@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 492,
+    "link": "https://mayducthanh.vn/?p=492",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 492,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/nang-suat-may-dong-goi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 492,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/nang-suat-may-dong-goi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Năng suất máy đóng gói bao nhiêu là đủ cho xưởng của bạn?\n\nNhiều xưởng chọn máy theo con số \"tối đa\" trên catalogue, rồi thấy chạy thực tế chậm hơn. Cách tính đúng là đi từ sản lượng cần đạt, không đi từ giá máy.\n\n🔹 Tính theo sản lượng/ngày và số giờ máy chạy thực tế, không phải cả ca 8 giờ\n🔹 Công thức: túi/giờ = túi/phút × 60; kg/giờ = túi/giờ × khối lượng túi\n🔹 Bột nhẹ, hạt không đều, dịch sệt đều làm máy phải chạy chậm để định lượng chuẩn\n🔹 Túi càng nặng, thời gian định lượng và hàn càng dài\n🔹 Nên chọn máy cao hơn nhu cầu một khoảng vừa phải, tránh máy quá lớn chạy dưới công suất\n🔹 Dây chuyền chạy theo nhịp máy chậm nhất, nên cân đối các máy trước và sau\n🔹 Chạy thử với sản phẩm thật trước khi chốt mua\n\nXưởng bạn đang đóng gói sản phẩm gì, bao nhiêu gram mỗi túi và cần bao nhiêu túi mỗi ngày?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#nangsuatmaydonggoi #maydonggoi #maydonggoitudong #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-24 09:13:04 (ID 1369168222940597_122146691319472642)",
+     "dtfb_fb_id": "1369168222940597_122146691319472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 85,
+    "vua_nap": 36,
+    "san_co": 49
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "31",
+      "ok": true,
+      "row": 33,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-24 02:14:31"
+}
