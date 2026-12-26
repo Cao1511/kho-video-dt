@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 494,
+    "link": "https://mayducthanh.vn/?p=494",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 494,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/chi-phi-day-chuyen-dong-goi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 494,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/chi-phi-day-chuyen-dong-goi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Chi phí dây chuyền đóng gói cho xưởng nhỏ: nên dự trù những khoản nào?\n\nNhiều xưởng chỉ hỏi giá một chiếc máy rồi cộng lại, đến lúc lắp đặt mới phát sinh thêm. Dưới đây là các hạng mục nên đưa vào bảng dự trù:\n\n🔹 Chốt sản phẩm, quy cách bao bì và sản lượng trước khi hỏi giá\n🔹 Máy chính: đóng gói hoặc chiết rót, thường chiếm phần lớn ngân sách\n🔹 Các khâu nối: đóng nắp, dán nhãn, in date, hoàn thiện\n🔹 Khoản dễ bỏ sót: lắp đặt, nguồn điện, khí nén, vật tư chạy thử, phụ tùng hao mòn\n🔹 Đầu tư theo giai đoạn: máy cho khâu tốn công nhất trước, nối thêm khâu sau\n🔹 Tính hoàn vốn bằng tiền công, hao hụt và đơn hàng bị trễ của chính xưởng bạn\n\nXưởng bạn đang tốn công nhất ở khâu nào: đóng gói, chiết rót hay dán nhãn?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#chiphidaychuyendonggoi #maydonggoi #maychietrot #xuongnho #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-26 09:11:11 (ID 1369168222940597_122147159079472642)",
+     "dtfb_fb_id": "1369168222940597_122147159079472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 86,
+    "vua_nap": 33,
+    "san_co": 53
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "32",
+      "ok": true,
+      "row": 34,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-26 02:12:31"
+}
