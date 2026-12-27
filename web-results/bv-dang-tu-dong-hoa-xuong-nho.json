@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 496,
+    "link": "https://mayducthanh.vn/?p=496",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 496,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/tu-dong-hoa-xuong-nho/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 496,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/tu-dong-hoa-xuong-nho/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Tự động hóa xưởng nhỏ: khi nào nên chuyển từ đóng gói thủ công sang máy?\n\nNhiều xưởng vẫn làm tay vì thấy còn kịp, đến lúc đơn tăng thì nhân công, sai số và thời gian giao hàng cùng đội lên. Đây là những dấu hiệu để bạn tự soi lại xưởng mình.\n\n🔹 Đơn hàng phải hẹn giao muộn vì khâu đóng gói, chiết rót không theo kịp\n🔹 Khối lượng mỗi túi, mỗi chai chênh nhau, khách hàng phàn nàn\n🔹 Cao điểm phải thêm người, vắng đơn lại dư người\n🔹 Muốn bán vào siêu thị, cửa hàng chuỗi nhưng mối hàn, bao bì chưa đồng đều\n🔹 Nên bắt đầu từ khâu đang gây nghẽn nhất, chạy ổn rồi mới mở rộng sang khâu kế tiếp\n🔹 Trước khi mua, chuẩn bị sẵn thông tin sản phẩm, quy cách, sản lượng và nên chạy thử đúng sản phẩm của mình\n\n💬 Xưởng bạn hiện đang làm thủ công ở khâu nào nhiều nhất: đóng gói, chiết rót hay dán nhãn?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#tudonghoa #maydonggoi #xuongnho #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-27 09:11:03 (ID 1369168222940597_122148319233472642)",
+     "dtfb_fb_id": "1369168222940597_122148319233472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 87,
+    "vua_nap": 34,
+    "san_co": 53
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "33",
+      "ok": true,
+      "row": 35,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-27 02:12:23"
+}
