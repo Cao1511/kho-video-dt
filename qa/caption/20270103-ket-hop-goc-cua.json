@@ -1,0 +1,8 @@
+{
+ "ten": "Kẹt hộp trên băng tải",
+ "file": "qa/video/20270103-ket-hop-goc-cua.mp4",
+ "tiktok_title": "Kẹt hộp trên băng tải | PLC",
+ "vi": "Hộp kẹt ở góc cua, hàng phía sau dồn lên, PLC biết bằng cách nào?\nA box jams in the curve and the rest pile up. How does the PLC know?\n\nHộp chạy bình thường chỉ che mắt cảm biến khoảng nửa giây.\nChe liên tục đủ 3 giây thì máy tính là kẹt, dừng băng trước và bật còi.\nBăng sau vẫn chạy để đưa hết hàng phía trước ra.\nGỡ hộp xong phải bấm xóa lỗi, băng mới chạy lại.\n\nXưởng anh chị hay kẹt hàng ở góc cua hay ở cuối băng?\nWhere does your line jam most: in the curve or at the end?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #bangtai #quangautomation",
+ "yt_title": "How a PLC detects a conveyor jam #PLC",
+ "yt_text": "A box jams in the curve and the rest pile up. How does the PLC know?\n\nA normal box blocks the sensor for about half a second.\nBlocked for 3 seconds in a row means a jam: the infeed stops and the alarm sounds.\nThe outfeed keeps running to clear the boxes ahead.\nAfter removing the box, someone must press reset.\n\nWhere does your line jam most: in the curve or at the end?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
