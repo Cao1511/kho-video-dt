@@ -1,0 +1,8 @@
+{
+ "ten": "Xi lanh kẹt giữa chừng",
+ "file": "qa/video/20270103-xi-lanh-ket-giua.mp4",
+ "tiktok_title": "Xi lanh kẹt giữa chừng | PLC",
+ "vi": "Xi lanh đẩy nửa chừng rồi đứng im, máy có biết không?\nThe cylinder stops halfway. Does the machine know?\n\nBình thường xi lanh đẩy hết hành trình trong khoảng nửa giây.\nMở van quá 2 giây mà chưa tới nơi thì máy báo kẹt, ngắt van và khóa chu trình.\nMắt đã thu và mắt đã đẩy cùng sáng là có cảm biến hỏng, máy cũng dừng.\nSửa xong phải xóa lỗi rồi bấm chạy lại.\n\nXi lanh ở xưởng anh chị hay kẹt vì hàng hay vì thiếu hơi?\nWhat jams your cylinders more often: the product or low air pressure?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #xilanh #quangautomation",
+ "yt_title": "Cylinder stuck halfway? How PLCs know #PLC",
+ "yt_text": "The cylinder stops halfway. Does the machine know?\n\nA normal stroke takes about half a second.\nValve open for 2 seconds without arriving: the machine reports a jam and locks the cycle.\nBoth end sensors on at once means one has failed, so it stops too.\nAfter the repair: reset first, then start.\n\nWhat jams your cylinders more often: the product or low air pressure?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
