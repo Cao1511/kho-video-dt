@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 498,
+    "link": "https://mayducthanh.vn/?p=498",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 498,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-tao-hat-tang-soi/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 498,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-tao-hat-tang-soi/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy tạo hạt tầng sôi giúp gom bột mịn thành hạt đều, xốp, dễ hòa tan ngay trong một buồng kín.\n\nNhiều xưởng dược và thực phẩm gặp cảnh bột vón, bay bụi, khó dập viên hay đóng gói. Tạo hạt tầng sôi gộp trộn – tạo hạt – sấy vào một máy nên đỡ phải chuyển liệu qua nhiều công đoạn.\n\n🔹 Khí nóng sạch thổi từ dưới lên làm bột \"sôi\" lơ lửng trong buồng\n🔹 Dung dịch tá dược dính được phun sương, bột kết dính thành hạt\n🔹 Hơi ẩm bay đi liên tục, cuối mẻ thu hạt khô, đều\n🔹 Dùng cho dược phẩm, thực phẩm chức năng, cà phê hòa tan, bột đồ uống\n🔹 Cần chuẩn bị trước nguồn hơi, khí nén và hút khí thải\n🔹 Mỗi loại bột nên chạy thử nhiệt độ, tốc độ phun, lượng tá dược dính\n\n❓ Xưởng bạn đang tạo hạt loại bột nào và mỗi mẻ khoảng bao nhiêu kg?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maytaohattangsoi #maysaytangsoi #maymocduoc #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-28 09:11:58 (ID 1369168222940597_122148581733472642)",
+     "dtfb_fb_id": "1369168222940597_122148581733472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 88,
+    "vua_nap": 38,
+    "san_co": 50
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "34",
+      "ok": true,
+      "row": 36,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-28 02:13:22"
+}
