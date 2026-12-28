@@ -1,0 +1,8 @@
+{
+ "ten": "Bãi xe đếm chỗ trống",
+ "file": "qa/video/20270103-bai-xe-dem-cho.mp4",
+ "tiktok_title": "Bãi xe đếm chỗ trống | PLC",
+ "vi": "Xe lùi ra giữa chừng, bảng báo chỗ trống có đếm sai không?\nA car backs out halfway. Does the parking counter get it wrong?\n\nCổng có hai mắt đặt trước và sau thanh chắn, mỗi lần một xe qua.\nChe mắt ngoài rồi mắt trong, qua hẳn thì bớt 1 chỗ.\nĐi ngược lại là xe ra, thêm 1 chỗ. Lùi giữa chừng thì không đếm.\nHết chỗ thì thanh chắn không mở cho xe vào, xe trong bãi vẫn ra được.\n\nBãi xe chỗ anh chị đếm bằng máy hay bằng người?\nIs your parking lot counted by a machine or by a person?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #baidoxe #quangautomation",
+ "yt_title": "Why parking gates use two sensors #PLC",
+ "yt_text": "A car backs out halfway. Does the parking counter get it wrong?\n\nTwo sensors sit before and after the barrier, one car at a time.\nOuter then inner, fully through: one space less.\nThe other way round means a car leaves: one space more. Backing out is not counted.\nWhen the lot is full, the gate stays down for arriving cars.\n\nIs your parking lot counted by a machine or by a person?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
