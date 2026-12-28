@@ -1,0 +1,8 @@
+{
+ "ten": "Một vòi rót bị tắc",
+ "file": "qa/video/20270104-voi-rot-bi-tac.mp4",
+ "tiktok_title": "Một vòi rót bị tắc | PLC",
+ "vi": "4 chai cùng rót, 1 chai vơi. Tìm ra vòi hỏng thế nào?\nFour bottles fill, one stays low. How does the PLC find the bad nozzle?\n\nMỗi vòi có một cảm biến dòng chảy riêng.\nVan mở nửa giây mà không có nước chảy qua thì PLC ghi lỗi đúng vòi đó.\nPLC đếm thứ tự chai, chai của vòi tắc tới trạm loại mới bị đẩy ra.\nDừng máy, thông vòi, xóa báo lỗi rồi chạy lại thì cả 4 chai đều đầy.\n\nỞ xưởng anh chị, vòi rót hay tắc vì cặn hay vì bọt khí?\nWhat clogs your nozzles more often: residue or air bubbles?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #chietrot #quangautomation",
+ "yt_title": "Which filling nozzle is clogged? #PLC",
+ "yt_text": "Four bottles fill, one stays low. How does the PLC find the bad nozzle?\n\nEach nozzle has its own flow sensor.\nValve open for half a second with no flow: the PLC marks that nozzle.\nIt counts the bottles and rejects only the one from the clogged nozzle.\nStop, clean, reset and restart: all four bottles fill again.\n\nWhat clogs your nozzles more often: residue or air bubbles?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
