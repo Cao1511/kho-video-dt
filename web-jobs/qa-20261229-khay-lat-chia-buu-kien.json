@@ -1,0 +1,17 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Khay lật chia bưu kiện",
+      "Link video": "qa/video/20261229-khay-lat-chia-buu-kien.mp4",
+      "Trạng thái": "Chờ đăng"
+     }
+    }
+   ]
+  }
+ ]
+}

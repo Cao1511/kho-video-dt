@@ -1,0 +1,8 @@
+{
+ "ten": "Khay lật chia bưu kiện",
+ "file": "qa/video/20261229-khay-lat-chia-buu-kien.mp4",
+ "tiktok_title": "Khay lật chia bưu kiện | PLC",
+ "vi": "Khay đang chạy tự nghiêng đổ hàng, sao biết đúng chỗ?\nThe trays tip themselves while moving. How do they know where?\n\nGói lên khay nào thì PLC ghi nơi đến cho đúng khay đó.\nKhay đi tới đâu, con số đi theo tới đó.\nTới đúng cửa và máng còn chỗ thì khay mới nghiêng.\nMáng đầy thì khay chở gói thêm một vòng, không đổ bừa.\n\nỞ xưởng anh chị, chỗ chứa đầy thì máy dừng hay chạy vòng chờ?\nWhen a bin is full at your plant, does the line stop or loop?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #phanloai #quangautomation",
+ "yt_title": "Trays that tip parcels by themselves #PLC",
+ "yt_text": "The trays tip themselves while moving. How do they know where?\n\nWhen a parcel lands on a tray, the PLC tags that tray.\nThe number travels along with the tray.\nIt tips only at the right chute, and only if there is room.\nChute full? The parcel simply rides one more lap.\n\nWhen a bin is full at your plant, does the line stop or loop?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
