@@ -1,0 +1,8 @@
+{
+ "ten": "Máy dựng thùng carton",
+ "file": "qa/video/20261229-may-dung-thung-carton.mp4",
+ "tiktok_title": "Máy dựng thùng carton | PLC",
+ "vi": "Tấm bìa phẳng thành cái thùng trong mấy giây?\nHow many seconds from a flat sheet to a box?\n\nGiác hút lấy một tấm bìa phẳng rồi đặt lên bàn.\nBàn giữ thành dưới, tay kéo thành trên, thế là thùng bật vuông.\nNắp nhỏ gập trước, nắp lớn gập sau, rồi băng keo dán kín đáy.\nHút hụt thì máy thử lại 1 lần, vẫn hụt mới dừng và báo hết bìa.\n\nXưởng anh chị dựng thùng bằng tay hay bằng máy?\nDo you fold your boxes by hand or by machine?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #carton #quangautomation",
+ "yt_title": "Flat sheet to box in seconds #PLC",
+ "yt_text": "How many seconds from a flat sheet to a box?\n\nSuction cups pick one flat sheet and lay it on the table.\nThe table holds the bottom panel, the arm pulls the top one, and the box pops square.\nSmall flaps fold first, big flaps next, then tape seals the bottom.\nIf the cups miss, it tries once more. Only then does it stop and call for blanks.\n\nDo you fold your boxes by hand or by machine?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
