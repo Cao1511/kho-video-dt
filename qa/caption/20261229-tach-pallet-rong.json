@@ -1,0 +1,8 @@
+{
+ "ten": "Tách pallet rỗng",
+ "file": "qa/video/20261229-tach-pallet-rong.mp4",
+ "tiktok_title": "Tách pallet rỗng | PLC",
+ "vi": "Chồng 10 pallet, máy lấy đúng cái dưới cùng thế nào?\nA stack of 10 pallets. How does the machine take only the bottom one?\n\nBàn nâng nhấc cả chồng lên khỏi bốn chốt, rồi chốt rút ra.\nBàn hạ xuống đúng một pallet, bốn chốt đút vào giữ từ cái thứ hai trở lên.\nĐủ cả 4 chốt thì bàn mới hạ tiếp, cái dưới cùng nằm lên xích và chạy ra.\nKẹt một chốt thì bàn đứng yên và còi kêu, vì hạ lúc đó là đổ cả chồng.\n\nXưởng anh chị gỡ pallet rỗng bằng tay hay bằng xe nâng?\nDo you unstack empty pallets by hand or by forklift?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #pallet #quangautomation",
+ "yt_title": "Only the bottom pallet leaves #PLC",
+ "yt_text": "A stack of 10 pallets. How does the machine take only the bottom one?\n\nThe lift raises the whole stack off four latches, then the latches pull out.\nIt drops by exactly one pallet and the latches slide in under the second one.\nOnly with all 4 latches in does it lower again. The bottom pallet lands on the chain and leaves.\nIf one latch jams, the lift stays put and the alarm sounds. Lowering then would tip the stack.\n\nDo you unstack empty pallets by hand or by forklift?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
