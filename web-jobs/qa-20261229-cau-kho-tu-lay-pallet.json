@@ -1,0 +1,17 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Cẩu kho tự lấy pallet",
+      "Link video": "qa/video/20261229-cau-kho-tu-lay-pallet.mp4",
+      "Trạng thái": "Chờ đăng"
+     }
+    }
+   ]
+  }
+ ]
+}
