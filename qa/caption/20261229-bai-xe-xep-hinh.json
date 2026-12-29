@@ -1,0 +1,8 @@
+{
+ "ten": "Bãi xe xếp hình",
+ "file": "qa/video/20261229-bai-xe-xep-hinh.mp4",
+ "tiktok_title": "Bãi xe xếp hình | PLC",
+ "vi": "Muốn lấy xe trong cùng, mấy xe ngoài phải tự dạt đi đâu?\nYou want a car from the top deck. Where do the cars below go?\n\nTầng dưới luôn chừa một ô trống để các xe có chỗ dạt sang.\nGọi ô nào thì xe bên dưới lần lượt trượt ngang, nhường đúng ô đó.\nÔ dưới trống hẳn thì bàn xe phía trên mới được hạ xuống.\nCó người trong khu xe là mọi bàn khóa lại, trống hẳn và có người bấm nút mới chạy.\n\nAnh chị có dám gửi xe ở bãi tự xếp thế này không?\nWould you park your car in a system like this?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #baidoxe #quangautomation",
+ "yt_title": "How puzzle parking moves your car #PLC",
+ "yt_text": "You want a car from the top deck. Where do the cars below go?\n\nThe lower deck always keeps one bay empty.\nCall a bay and the cars below slide aside, one after another.\nThe upper platform comes down only when that bay is fully clear.\nWith a person inside, everything stays locked until the area is empty and someone presses a button.\n\nWould you park your car in a system like this?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
