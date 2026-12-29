@@ -1,0 +1,8 @@
+{
+ "ten": "Quấn màng pallet",
+ "file": "qa/video/20261229-quan-mang-pallet.mp4",
+ "tiktok_title": "Quấn màng pallet | PLC",
+ "vi": "Pallet cao thấp khác nhau, máy quấn màng biết dừng ở đâu?\nPallets come in different heights. How does the wrapper know where to stop?\n\nMáy quấn 3 vòng ở chân để giữ hàng dính chặt vào pallet.\nKhung màng đi lên cùng một mắt dò, còn thấy hàng thì còn đi lên.\nHết thấy hàng, khung dừng lại quấn thêm 2 vòng trùm qua mép trên.\nKhung hạ xuống và bàn đứng đúng góc ban đầu thì pallet mới được đi ra.\n\nXưởng anh chị đang quấn màng bằng tay hay bằng máy?\nDo you wrap pallets by hand or by machine?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #donggoi #quangautomation",
+ "yt_title": "How a pallet wrapper finds the top #PLC",
+ "yt_text": "Pallets come in different heights. How does the wrapper know where to stop?\n\nThree turns at the base lock the load to the pallet.\nAn eye rides up with the film and keeps climbing while it still sees the load.\nNo more load in sight: the film stops there and adds two turns over the top edge.\nThe pallet leaves only when the film is down and the table is back at its home angle.\n\nDo you wrap pallets by hand or by machine?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
