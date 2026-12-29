@@ -1,0 +1,8 @@
+{
+ "ten": "Nhập hai băng vào một",
+ "file": "qa/video/20261229-nhap-hai-bang-vao-mot.mp4",
+ "tiktok_title": "Nhập hai băng vào một | PLC",
+ "vi": "Hai dòng hàng nhập một, sao không đâm nhau?\nTwo lines of boxes merge into one. Why do they never crash?\n\nCuối mỗi nhánh có một mắt, hộp nào tới trước thì được đi trước.\nVùng nhập còn hộp thì cả hai nhánh chưa được thả thêm.\nHộp trước ra hẳn khỏi vùng nhập, hộp sau mới lăn vào.\nHai bên tới cùng lúc thì luân phiên: lần trước A đi, lần này tới B.\n\nChỗ nhập băng ở xưởng anh chị có hay bị kẹt hàng không?\nDo boxes ever jam at the merge point in your plant?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #bangtai #quangautomation",
+ "yt_title": "Two conveyors merge, no crash #PLC",
+ "yt_text": "Two lines of boxes merge into one. Why do they never crash?\n\nEach branch ends with a sensor, and the first box to arrive goes first.\nWhile a box is in the merge zone, neither branch may release another.\nThe next box rolls in only after the zone is clear.\nIf both arrive at the same moment, they take turns.\n\nDo boxes ever jam at the merge point in your plant?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
