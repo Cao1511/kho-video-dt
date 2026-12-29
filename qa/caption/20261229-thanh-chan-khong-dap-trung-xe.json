@@ -1,0 +1,8 @@
+{
+ "ten": "Thanh chắn không đập trúng xe",
+ "file": "qa/video/20261229-thanh-chan-khong-dap-trung-xe.mp4",
+ "tiktok_title": "Thanh chắn không đập trúng xe | PLC",
+ "vi": "Xe chết máy ngay dưới thanh chắn, chuyện gì xảy ra?\nA car stalls right under the barrier. What happens next?\n\nDưới mặt đường có một vòng dây từ, xe đè lên là máy biết.\nThanh đang hạ mà có xe lao vào thì dừng lại và nâng lên ngay.\nXe còn nằm đó thì thanh cứ mở, xe đi hẳn đủ 1 giây mới hạ.\nĐây chỉ là minh họa, máy thật cần thiết bị an toàn riêng.\n\nAnh chị đã bao giờ bị thanh chắn hạ trúng xe chưa?\nHas a barrier ever come down on your car?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #baidoxe #quangautomation",
+ "yt_title": "Why the barrier misses your car #PLC",
+ "yt_text": "A car stalls right under the barrier. What happens next?\n\nA wire loop under the road senses any car above it.\nIf a car rushes in while the arm is coming down, the arm goes back up.\nIt stays open while the car is there and lowers 1 second after the car leaves.\nIllustration only. A real gate needs its own safety devices.\n\nHas a barrier ever come down on your car?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
