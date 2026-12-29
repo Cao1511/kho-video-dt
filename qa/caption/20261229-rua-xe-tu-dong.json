@@ -1,0 +1,8 @@
+{
+ "ten": "Rửa xe tự động",
+ "file": "qa/video/20261229-rua-xe-tu-dong.mp4",
+ "tiktok_title": "Rửa xe tự động | PLC",
+ "vi": "Xe dài ngắn khác nhau, cổng rửa biết đuôi xe ở đâu?\nEvery car has a different length. How does the wash find the tail?\n\nTrên cổng có một mắt nhìn ngang thân xe, cổng chạy tới khi hết thấy xe thì biết đã qua đuôi.\nLượt đi phun nước xà phòng, lượt về chạy chổi.\nXe nhích khỏi ô là cổng, nước và chổi dừng ngay.\nPhim chỉ là minh họa, máy thật cần thiết bị an toàn riêng cho người và xe.\n\nAnh chị thích rửa xe bằng máy hay rửa tay?\nMachine wash or hand wash, which do you trust?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #ruaxe #quangautomation",
+ "yt_title": "How a car wash finds your bumper #PLC",
+ "yt_text": "Every car has a different length. How does the wash find the tail?\n\nAn eye on the gantry looks across the car. When it sees no more car, it has passed the tail.\nSoapy water on the way out, brushes on the way back.\nIf the car moves off its spot, the gantry, water and brushes stop at once.\nIllustration only: a real car wash needs its own safety devices for people and cars.\n\nMachine wash or hand wash, which do you trust?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
