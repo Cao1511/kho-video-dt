@@ -1,0 +1,8 @@
+{
+ "ten": "Hộp dồn mà không húc nhau",
+ "file": "qa/video/20261229-hop-don-khong-huc-nhau.mp4",
+ "tiktok_title": "Hộp dồn mà không húc nhau | PLC",
+ "vi": "Hộp đầu đứng lại, sao cả hàng sau không đâm vào?\nThe first box stops. Why does nothing behind crash into it?\n\nBăng con lăn chia thành 6 khu, mỗi khu có một mắt và một mô tơ riêng.\nKhu trước còn hộp thì khu sau tự dừng, nên các hộp luôn hở một khoảng.\nAi lấy bớt một hộp giữa hàng thì các hộp sau tự dồn lên lấp chỗ.\nCửa mở, khu trước trống tới đâu thì hộp sau mới lăn tới đó.\n\nHàng ở xưởng anh chị khi dồn lại có hay bị móp thùng không?\nDo boxes get crushed when your line backs up?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #bangtai #quangautomation",
+ "yt_title": "Boxes queue but never crash #PLC",
+ "yt_text": "The first box stops. Why does nothing behind crash into it?\n\nThe roller line has 6 zones, each with its own sensor and motor.\nIf the next zone is full, this zone stops, so there is always a gap.\nTake one box out and the boxes behind move up to fill the space.\nWhen the gate opens, each box moves only once the zone ahead is clear.\n\nDo boxes get crushed when your line backs up?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
