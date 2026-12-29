@@ -1,0 +1,8 @@
+{
+ "ten": "Vít xoắn tách từng chai",
+ "file": "qa/video/20261229-vit-xoan-tach-tung-chai.mp4",
+ "tiktok_title": "Vít xoắn tách từng chai | PLC",
+ "vi": "Chai dồn sát nhau, cái gì tách chúng cách đều nhau?\nBottles arrive touching each other. What spaces them out evenly?\n\nRãnh vít đầu thì khít, càng về sau càng thưa, nên chai bị kéo giãn ra dần.\nVít và mâm sao ăn chung một trục: vít quay một vòng, mâm sao đi đúng một hốc.\nĐầu vít hết chai thì vít dừng đúng góc chờ, chai dồn đủ mới quay tiếp.\nChai méo kẹt lại thì ly hợp nhả ngay, gỡ chai rồi mới xóa lỗi được.\n\nMáy ở xưởng anh chị hay kẹt chai nhất ở chỗ nào?\nWhere does your line jam most often?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #maydonggoi #quangautomation",
+ "yt_title": "How a screw spaces bottles #PLC",
+ "yt_text": "Bottles arrive touching each other. What spaces them out evenly?\n\nThe screw grooves start tight and get wider, so the bottles are pulled apart.\nScrew and star wheel share one shaft: one turn, one pocket.\nNo bottle at the infeed: it stops at the waiting angle until the queue is back.\nA bent bottle jams: the clutch lets go. Clear it first, then reset.\n\nWhere does your line jam most often?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
