@@ -1,0 +1,17 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Xếp bao so le trên pallet",
+      "Link video": "qa/video/20261229-xep-bao-so-le.mp4",
+      "Trạng thái": "Chờ đăng"
+     }
+    }
+   ]
+  }
+ ]
+}

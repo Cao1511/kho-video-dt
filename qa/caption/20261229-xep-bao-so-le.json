@@ -1,0 +1,8 @@
+{
+ "ten": "Xếp bao so le trên pallet",
+ "file": "qa/video/20261229-xep-bao-so-le.mp4",
+ "tiktok_title": "Xếp bao so le trên pallet | PLC",
+ "vi": "Vì sao bao hàng phải nằm so le, xếp thẳng thì sao?\nWhy are bags stacked in an interlocked pattern? What if you stack them straight?\n\nXếp thẳng thì mỗi cột đứng một mình, chỉ cần nghiêng một chút là đổ.\nMỗi lớp có 5 bao, 3 bao để dọc và 2 bao xoay ngang.\nLớp sau đảo ngược lớp trước, nên bao trên luôn đè lên khe của lớp dưới.\nĐủ một lớp thì bàn nâng hạ một nấc để tay gắp luôn đặt ở cùng độ cao.\n\nXưởng anh chị xếp bao bằng tay hay bằng máy?\nDo you stack bags by hand or by machine?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #donggoi #quangautomation",
+ "yt_title": "Why bags are stacked interlocked #PLC",
+ "yt_text": "Why are bags stacked in an interlocked pattern? What if you stack them straight?\n\nIn a straight stack every column stands alone, so a small lean is enough to topple it.\nEach layer has 5 bags: 3 lengthwise and 2 turned sideways.\nThe next layer is reversed, so every bag covers a joint below.\nAfter each layer the lift drops one notch, so the arm always places at the same height.\n\nDo you stack bags by hand or by machine?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
