@@ -1,0 +1,8 @@
+{
+ "ten": "Chia hàng theo mã vạch",
+ "file": "qa/video/20270104-chia-hang-ma-vach.mp4",
+ "tiktok_title": "Chia hàng theo mã vạch | PLC",
+ "vi": "Hàng nghìn gói mỗi giờ, sao gói nào cũng về đúng tỉnh?\nThousands of parcels an hour. How does each one find its gate?\n\nĐầu đọc quét mã, PLC ghi số tỉnh vào một hàng đợi.\nBăng đi được một đoạn thì cả hàng đợi dịch theo một ô.\nSố tỉnh tới đúng ô của cửa nào thì tay gạt cửa đó mới mở.\nGói không đọc được mã thì đi thẳng về thùng kiểm tra tay.\n\nGói của anh chị đã bao giờ đi lạc sang tỉnh khác chưa?\nHas your parcel ever ended up in the wrong city?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #phanloai #quangautomation",
+ "yt_title": "How parcels find the right gate #PLC",
+ "yt_text": "Thousands of parcels an hour. How does each one find its gate?\n\nThe scanner reads the code and the PLC puts it in a queue.\nEach belt pulse shifts the whole queue one step.\nWhen a code reaches its gate, that arm swings out.\nUnreadable parcels go straight to manual check.\n\nHas your parcel ever ended up in the wrong city?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
