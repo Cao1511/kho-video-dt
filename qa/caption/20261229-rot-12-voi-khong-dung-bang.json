@@ -1,0 +1,8 @@
+{
+ "ten": "Rót 12 vòi không dừng băng",
+ "file": "qa/video/20261229-rot-12-voi-khong-dung-bang.mp4",
+ "tiktok_title": "Rót 12 vòi không dừng băng | PLC",
+ "vi": "Chai chạy vòng tròn không dừng lại từng chai, sao vẫn rót đầy?\nThe bottles do not stop one by one. How do they still get filled?\n\n12 vòi quay cùng 12 chai, nên vòi luôn nằm đúng trên miệng chai.\nQua góc mở thì vòi rót, tới góc khóa thì vòi ngừng.\nÔ nào không có chai thì vòi của ô đó không mở, không đổ ra ngoài.\nDừng giữa chừng rồi chạy lại, máy vẫn nhớ góc và rót tiếp phần còn thiếu.\n\nXưởng anh chị đang rót kiểu dừng từng nhóm hay quay liên tục?\nDoes your line stop to fill, or fill on the move?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #chietrot #quangautomation",
+ "yt_title": "Filling bottles without stopping #PLC",
+ "yt_text": "The bottles do not stop one by one. How do they still get filled?\n\n12 nozzles turn together with 12 bottles.\nEach valve opens at one angle and closes at another.\nNo bottle in the slot: that valve stays shut.\nStop and restart: the PLC still knows the angle and finishes the fill.\n\nDoes your line stop to fill, or fill on the move?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
