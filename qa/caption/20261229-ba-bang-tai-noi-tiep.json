@@ -1,0 +1,8 @@
+{
+ "ten": "Ba băng tải nối tiếp",
+ "file": "qa/video/20261229-ba-bang-tai-noi-tiep.mp4",
+ "tiktok_title": "Ba băng tải nối tiếp | PLC",
+ "vi": "Vì sao phải khởi động băng cuối trước?\nWhy must the last conveyor start first?\n\nChạy tay mà bấm băng đầu trước: băng giữa còn đứng, hàng dồn đống ở chỗ nối.\nChạy tự động thì băng cuối chạy trước, 3 giây sau tới băng giữa, thêm 3 giây mới tới băng đầu.\nBăng giữa quá tải thì băng đầu dừng ngay, không đổ thêm hàng vào chỗ kẹt.\nDọn hàng thì phải khóa dừng khẩn trước, cả ba băng đứng hẳn mới đưa tay vào.\n\nDây chuyền chỗ anh chị khi mở máy thì bật băng nào trước?\nWhich conveyor do you start first on your line?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #bangtai #quangautomation",
+ "yt_title": "Why the last conveyor starts first #PLC",
+ "yt_text": "Why must the last conveyor start first?\n\nStart the first belt by hand while the middle one is still and boxes pile up at the joint.\nIn auto the last belt starts first, the middle one 3 seconds later, the first one 3 seconds after that.\nIf the middle belt overloads, the first belt stops at once, so nothing more is fed into it.\nLock the emergency stop before clearing boxes by hand.\n\nWhich conveyor do you start first on your line?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
