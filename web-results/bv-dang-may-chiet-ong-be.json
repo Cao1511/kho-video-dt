@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 500,
+    "link": "https://mayducthanh.vn/?p=500",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 500,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-ong-be/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 500,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-ong-be/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy chiết ống bẻ là gì và hợp với sản phẩm nào? Đây là câu nhiều xưởng mỹ phẩm, thực phẩm hỏi khi muốn làm hàng dùng thử hoặc gói liều đơn.\nMáy tự cấp màng, tạo hình bao bì, chiết và hàn kín trong một chu trình, thay cho đóng liều thủ công chậm và dễ lệch lượng.\n\n🔹 Hợp với sản phẩm lỏng và sệt đóng liều nhỏ: nước hoa, tinh dầu, nhũ tương, mật ong, sốt\n🔹 Ví dụ model 5 đầu chiết chạy đồng thời, chiết 0,1–50 ml\n🔹 Bơm nhu động: nguyên liệu chỉ đi trong ống dẫn nên dễ vệ sinh\n🔹 Phần tiếp xúc nguyên liệu bằng inox 316L\n🔹 Nên gửi mẫu thật để thử, vì độ nhớt mỗi loại mỗi khác\n🔹 Đo trước mặt bằng và điện xưởng trước khi đặt máy\n\nXưởng bạn định đóng liều loại sản phẩm nào, bao nhiêu ml mỗi gói?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maychietongbe #maychietrot #dongoilieunho #mypham #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-29 09:14:02 (ID 1369168222940597_122148834633472642)",
+     "dtfb_fb_id": "1369168222940597_122148834633472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 89,
+    "vua_nap": 39,
+    "san_co": 50
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "35",
+      "ok": true,
+      "row": 37,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-29 02:15:21"
+}
