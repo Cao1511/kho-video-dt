@@ -1,0 +1,17 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Lon tự lật ngược giữa đường",
+      "Link video": "qa/video/20261229-lon-tu-lat-nguoc-giua-duong.mp4",
+      "Trạng thái": "Chờ đăng"
+     }
+    }
+   ]
+  }
+ ]
+}

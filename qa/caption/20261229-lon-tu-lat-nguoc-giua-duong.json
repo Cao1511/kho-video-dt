@@ -1,0 +1,8 @@
+{
+ "ten": "Lon tự lật ngược giữa đường",
+ "file": "qa/video/20261229-lon-tu-lat-nguoc-giua-duong.mp4",
+ "tiktok_title": "Lon tự lật ngược giữa đường | PLC",
+ "vi": "Lon đang chạy tự lật úp xuống, để làm gì?\nWhy do empty cans flip upside down on the line?\n\nLon rỗng úp xuống cho bụi rơi ra, khí thổi từ dưới lên cho sạch nốt.\nCó lon tới mới mở khí, hết lon thì đóng.\nLon dồn ở cửa ra thì đóng cửa vào trước, đầy hẳn mới dừng ray.\nKhí yếu thì không cho lon mới vào, đợi đủ khí mới mở cửa lại.\n\nXưởng anh chị làm sạch lon, chai rỗng bằng khí hay bằng nước?\nDo you clean empty cans with air or with water?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #donglon #quangautomation",
+ "yt_title": "Why cans flip upside down #PLC",
+ "yt_text": "Why do empty cans flip upside down on the line?\n\nUpside down, the dust drops out and air jets clear the rest.\nAir opens only when cans arrive.\nOutfeed backing up: shut the infeed first, then stop the rail.\nLow air: no new cans until the pressure is back.\n\nDo you clean empty cans with air or with water?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
