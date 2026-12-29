@@ -1,0 +1,8 @@
+{
+ "ten": "Sắt tự bay khỏi băng rác",
+ "file": "qa/video/20261229-sat-tu-bay-khoi-bang-rac.mp4",
+ "tiktok_title": "Sắt tự bay khỏi băng rác | PLC",
+ "vi": "Rác đổ chung một băng, sao riêng sắt tự bay lên?\nAll the waste shares one belt. Why does only the steel fly up?\n\nNam châm điện treo vắt ngang phía trên, hút lon sắt bật lên khỏi băng rác.\nBăng nam châm đưa sắt ra khỏi vùng từ, sắt tự rơi xuống thùng riêng.\nMất lực hút thì băng rác và máng cấp dừng ngay, không cho lon sắt nào lọt qua.\nThùng sắt đầy thì máy dừng, chờ thay thùng và bấm chạy lại.\n\nNhà anh chị có để riêng vỏ lon để bán không?\nDo you keep your cans apart to sell for scrap?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #taiche #quangautomation",
+ "yt_title": "Steel cans fly off the waste belt #PLC",
+ "yt_text": "All the waste shares one belt. Why does only the steel fly up?\n\nAn electromagnet hangs across the belt and pulls steel cans off the waste.\nThe magnet belt carries them out of the field, so they drop into their own bin.\nIf the magnet weakens, feeder and belt stop at once. No steel slips through.\nWhen the steel bin is full, the line waits for an empty one and a restart.\n\nDo you keep your cans apart to sell for scrap?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
