@@ -1,0 +1,17 @@
+{
+ "steps": [
+  {
+   "tab": "Quang Automation",
+   "sheet_update": [
+    {
+     "stt": "moi",
+     "fields": {
+      "Tên máy": "Hai xe gặp nhau ở dốc hầm",
+      "Link video": "qa/video/20261229-hai-xe-gap-nhau-o-doc-ham.mp4",
+      "Trạng thái": "Chờ đăng"
+     }
+    }
+   ]
+  }
+ ]
+}

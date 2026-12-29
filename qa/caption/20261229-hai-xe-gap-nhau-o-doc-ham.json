@@ -1,0 +1,8 @@
+{
+ "ten": "Hai xe gặp nhau ở dốc hầm",
+ "file": "qa/video/20261229-hai-xe-gap-nhau-o-doc-ham.mp4",
+ "tiktok_title": "Hai xe gặp nhau ở dốc hầm | PLC",
+ "vi": "Dốc hầm chỉ vừa một xe, hai xe cùng tới thì ai đi trước?\nThe ramp fits one car. Two arrive at once. Who goes first?\n\nVòng từ chôn dưới mặt đường đếm từng xe vào dốc và ra khỏi dốc.\nTrong dốc còn xe thì đèn đầu kia vẫn đỏ, không xe nào vào ngược chiều.\nHai bên cùng chờ thì xe đi lên được xanh trước, để dưới hầm không bị ùn.\nHai xe nối nhau cùng chiều được đi chung một lượt.\n\nDốc hầm chỗ anh chị có đèn hay phải bấm còi dò đường?\nDoes your ramp have lights, or do you honk and hope?\n\nMô phỏng minh họa, cần kiểm định trước khi áp dụng cho máy thật.\nMáy thật phải có thêm rơ le hoặc PLC an toàn.\n\n#plc #ladder #tudonghoa #automation #diencongnghiep #hamxe #quangautomation",
+ "yt_title": "Who goes first on a one-lane ramp? #PLC",
+ "yt_text": "The ramp fits one car. Two arrive at once. Who goes first?\n\nLoops under the road count every car in and out of the ramp.\nWhile a car is still inside, the other end stays red.\nIf both ends are waiting, the car going up gets green first.\nTwo cars in a row, same direction, share one green.\n\nDoes your ramp have lights, or do you honk and hope?\n\nIllustrative simulation - verify carefully before using on a real machine.\nReal machines also need a safety relay or safety PLC.\n\n#PLC #LadderLogic #IndustrialAutomation #Automation #Shorts"
+}
