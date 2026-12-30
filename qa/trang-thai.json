@@ -397,20 +397,45 @@
   "ids": {
    "tiktok": "6b344789131484acae3b7579",
    "facebook": "6b344789131484acae3b757b"
-  }
+  },
+  "link_tt_fb": true
  },
  "46": {
   "ttfb": "2026-12-30T11:37+07:00",
   "ids": {
    "tiktok": "6b34478a929979eff7815e87",
    "facebook": "6b34478a816c717eb75ebf2e"
-  }
+  },
+  "link_tt_fb": true
  },
  "47": {
   "ttfb": "2026-12-30T19:47+07:00",
   "ids": {
    "tiktok": "6b34478b816c717eb75ec0a8",
    "facebook": "6b34478c929979eff781622d"
+  },
+  "link_tt_fb": true
+ },
+ "48": {
+  "ttfb": "2026-12-31T07:41+07:00",
+  "ids": {
+   "tiktok": "6b3599012d966fc1e3e4cb7d",
+   "facebook": "6b359902066df54c82c70bf1"
   }
- }
+ },
+ "49": {
+  "ttfb": "2026-12-31T11:51+07:00",
+  "ids": {
+   "tiktok": "6b359902bb0f54f22d92f958",
+   "facebook": "6b3599030ddb17bb3e233004"
+  }
+ },
+ "50": {
+  "ttfb": "2026-12-31T19:31+07:00",
+  "ids": {
+   "tiktok": "6b3599041ce30ac4b72e9d2f",
+   "facebook": "6b3599040ddb17bb3e233007"
+  }
+ },
+ "yt_ghi_chu": "31/12: Buffer Free khong cho hen YouTube tu dong (chi Notify Me) - bo qua YT"
 }
