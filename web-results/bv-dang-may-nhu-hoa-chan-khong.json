@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 502,
+    "link": "https://mayducthanh.vn/?p=502",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 502,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-nhu-hoa-chan-khong/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 502,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-nhu-hoa-chan-khong/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy nhũ hóa chân không: chọn thế nào cho xưởng làm kem, gel, lotion?\n\nMuốn kem mịn, đều và ít bọt khí thì khâu nhũ hóa quyết định phần lớn chất lượng. Đây là vài điểm cần xem trước khi chọn máy.\n\n🔹 Một máy gộp 4 việc: gia nhiệt, khuấy, đồng hóa và hút chân không\n🔹 Bộ đồng hóa tạo độ mịn: hỏi rõ công suất và tốc độ tối đa\n🔹 Chân không hút bớt khí cuốn, giúp kem đẹp và chiết rót ổn định hơn\n🔹 Có bồn pha dầu, pha nước riêng thì mỗi mẻ nhanh hơn\n🔹 Chọn dung tích theo số mẻ mỗi ngày và kế hoạch mở rộng\n🔹 Hỏi mác inox, cơ cấu nâng nắp, mặt bằng đặt máy và bảo hành\n\nXưởng bạn đang làm sản phẩm nào, mỗi mẻ khoảng bao nhiêu lít?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maynhuhoachankhong #maymyphamduoc #maydonggoi #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-30 09:12:12 (ID 1369168222940597_122149087497472642)",
+     "dtfb_fb_id": "1369168222940597_122149087497472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 90,
+    "vua_nap": 40,
+    "san_co": 50
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "36",
+      "ok": true,
+      "row": 38,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-30 02:13:19"
+}
