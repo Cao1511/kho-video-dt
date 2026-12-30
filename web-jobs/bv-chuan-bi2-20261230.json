@@ -1,0 +1,4 @@
+{"steps":[
+ {"id":"a","method":"GET","path":"/wc/v3/products/429?_fields=id,name,permalink,images,short_description,description","pick":["id","name","permalink","images","short_description","description"]},
+ {"id":"b","method":"GET","path":"/wc/v3/products/441?_fields=id,name,permalink,images,short_description,description","pick":["id","name","permalink","images","short_description","description"]},
+ {"id":"c","method":"GET","path":"/wc/v3/products/444?_fields=id,name,permalink,images,short_description","pick":["id","name","permalink","images","short_description"]}]}
