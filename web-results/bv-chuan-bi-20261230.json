@@ -1,0 +1,547 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 200,
+   "ok": true,
+   "data": [
+    {
+     "id": 447,
+     "name": "Bồn chứa IBC inox 1500L",
+     "permalink": "https://mayducthanh.vn/bon-chua-ibc-inox/"
+    },
+    {
+     "id": 444,
+     "name": "Bơm nhũ hóa đường ống 3 cấp 11 kW",
+     "permalink": "https://mayducthanh.vn/bom-nhu-hoa-duong-ong/"
+    },
+    {
+     "id": 441,
+     "name": "Máy nhũ hóa chân không gia nhiệt điện 1000L",
+     "permalink": "https://mayducthanh.vn/may-nhu-hoa-chan-khong-gia-nhiet-1000l/"
+    },
+    {
+     "id": 438,
+     "name": "Máy dán nhãn túi phẳng tự động SH-TB832",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-tui-phang/"
+    },
+    {
+     "id": 432,
+     "name": "Máy co màng nhiệt tuần hoàn SH-BSP4522",
+     "permalink": "https://mayducthanh.vn/may-co-mang-nhiet-tuan-hoan/"
+    },
+    {
+     "id": 429,
+     "name": "Máy nhũ hóa chân không 300L SH-EM300",
+     "permalink": "https://mayducthanh.vn/may-nhu-hoa-chan-khong-300l/"
+    },
+    {
+     "id": 426,
+     "name": "Máy đóng gói trà túi lọc trong ngoài tự động",
+     "permalink": "https://mayducthanh.vn/may-dong-goi-tra-tui-loc/"
+    },
+    {
+     "id": 423,
+     "name": "Máy chiết ống bẻ 5 kim 1 cuộn màng GGS-260B",
+     "permalink": "https://mayducthanh.vn/may-chiet-ong-be-ggs-260b/"
+    },
+    {
+     "id": 420,
+     "name": "Máy đóng gói túi đứng tự động Arc056",
+     "permalink": "https://mayducthanh.vn/may-dong-goi-tui-dung-tu-dong/"
+    },
+    {
+     "id": 415,
+     "name": "Máy chiết rót hàn kín ống nhựa tự động GGS-260A",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-han-kin-ong-nhua-ggs-260a/"
+    },
+    {
+     "id": 412,
+     "name": "Máy đóng nang cứng tự động",
+     "permalink": "https://mayducthanh.vn/may-dong-nang-cung-tu-dong-2/"
+    },
+    {
+     "id": 409,
+     "name": "Máy đóng nang cứng tự động NJP-2200D",
+     "permalink": "https://mayducthanh.vn/may-dong-nang-cung-tu-dong/"
+    },
+    {
+     "id": 406,
+     "name": "Máy hàn miệng túi liên tục FR-770",
+     "permalink": "https://mayducthanh.vn/may-han-mieng-tui-lien-tuc/"
+    },
+    {
+     "id": 402,
+     "name": "Máy chiết rót dạng sệt bơm rotor KPX-950",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-dang-set/"
+    },
+    {
+     "id": 397,
+     "name": "Máy chiết rót dạng sệt hai vòi G2WG",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-dang-set-hai-voi/"
+    },
+    {
+     "id": 394,
+     "name": "Máy chiết rót chất lỏng một vòi G1WY",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-chat-long-mot-voi/"
+    },
+    {
+     "id": 391,
+     "name": "Máy cấp nắp rung tự động",
+     "permalink": "https://mayducthanh.vn/may-cap-nap-rung-tu-dong/"
+    },
+    {
+     "id": 381,
+     "name": "Dây chuyền chiết rót đóng nắp dán nhãn chai xịt ZS-MPCL1",
+     "permalink": "https://mayducthanh.vn/day-chuyen-chiet-rot-dong-nap-dan-nhan/"
+    },
+    {
+     "id": 377,
+     "name": "Máy dán nhãn chai tròn tự động ZS-TB260R",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-chai-tron-zs-tb260r/"
+    },
+    {
+     "id": 374,
+     "name": "Máy dán nhãn chai dẹt hai mặt tự động ZS-TB600",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-chai-det-hai-mat/"
+    },
+    {
+     "id": 371,
+     "name": "Máy chiết ống bẻ 5 kim 2 cuộn màng ZS-FS120",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-han-kin-ong-nhua/"
+    },
+    {
+     "id": 368,
+     "name": "Máy súc rửa lọ bằng khí tự động ZS-WB48",
+     "permalink": "https://mayducthanh.vn/may-suc-rua-lo-bang-khi/"
+    },
+    {
+     "id": 366,
+     "name": "Máy sấy tầng sôi tạo hạt FL-120",
+     "permalink": "https://mayducthanh.vn/may-tao-hat-tang-soi/"
+    },
+    {
+     "id": 364,
+     "name": "Máy cấp liệu chân không ZKS-3",
+     "permalink": "https://mayducthanh.vn/may-cap-lieu-chan-khong/"
+    },
+    {
+     "id": 362,
+     "name": "Máy đóng gói vỉ nhôm tự động ZS-DPP180H",
+     "permalink": "https://mayducthanh.vn/may-dong-goi-vi-nhom-tu-dong/"
+    },
+    {
+     "id": 360,
+     "name": "Máy dán nhãn chai tròn tự động ZS-TB822",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-chai-tron-tu-dong/"
+    },
+    {
+     "id": 358,
+     "name": "Máy dán nhãn nắp và chai tròn tự động ZS-TB822D",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-nap-va-chai-tron/"
+    },
+    {
+     "id": 356,
+     "name": "Máy viền nắp lọ tự động ZS-YG100",
+     "permalink": "https://mayducthanh.vn/may-vien-nap-lo-tu-dong/"
+    },
+    {
+     "id": 352,
+     "name": "Máy chiết rót liên tục ZS-SV6X",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-lien-tuc-zs-sv6x/"
+    },
+    {
+     "id": 335,
+     "name": "Máy dán nhãn tự động chai tròn và chai dẹt ZS-TB300L",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-chai-tron-det-tu-dong/"
+    },
+    {
+     "id": 333,
+     "name": "Máy dán nhãn chai lọ tự động ZS-TB500",
+     "permalink": "https://mayducthanh.vn/may-dan-nhan-chai-lo-tu-dong/"
+    },
+    {
+     "id": 324,
+     "name": "Máy đóng gói túi zip có sẵn nằm ngang",
+     "permalink": "https://mayducthanh.vn/may-dong-goi-tui-zip-nam-ngang/"
+    },
+    {
+     "id": 321,
+     "name": "Máy trộn thùng IBC 1500 lít",
+     "permalink": "https://mayducthanh.vn/may-tron-thung-ibc-1500l/"
+    },
+    {
+     "id": 319,
+     "name": "Máy gấp hộp giấy bán tự động",
+     "permalink": "https://mayducthanh.vn/may-gap-hop-giay/"
+    },
+    {
+     "id": 272,
+     "name": "Máy chiết rót 4 vòi tự động",
+     "permalink": "https://mayducthanh.vn/may-chiet-rot-4-voi/"
+    },
+    {
+     "id": 268,
+     "name": "Máy trộn lập phương inox 304",
+     "permalink": "https://mayducthanh.vn/may-tron-lap-phuong/"
+    },
+    {
+     "id": 235,
+     "name": "Máy đóng gói chất lỏng định lượng piston",
+     "permalink": "https://mayducthanh.vn/may-dong-goi-chat-long-dinh-luong-piston/"
+    }
+   ],
+   "step": "sp"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": [
+    {
+     "id": 24,
+     "name": "Máy chiết rót",
+     "slug": "may-chiet-rot",
+     "count": 9
+    },
+    {
+     "id": 25,
+     "name": "Máy chiết rót chất lỏng",
+     "slug": "may-chiet-rot-chat-long",
+     "count": 7
+    },
+    {
+     "id": 26,
+     "name": "Máy chiết rót dịch sệt, kem",
+     "slug": "may-chiet-rot-dich-set-kem",
+     "count": 2
+    },
+    {
+     "id": 30,
+     "name": "Máy dán nhãn",
+     "slug": "may-dan-nhan",
+     "count": 7
+    },
+    {
+     "id": 20,
+     "name": "Máy đóng gói",
+     "slug": "may-dong-goi",
+     "count": 8
+    },
+    {
+     "id": 21,
+     "name": "Máy đóng gói dạng bột",
+     "slug": "may-dong-goi-dang-bot",
+     "count": 2
+    },
+    {
+     "id": 22,
+     "name": "Máy đóng gói dạng hạt",
+     "slug": "may-dong-goi-dang-hat",
+     "count": 3
+    },
+    {
+     "id": 23,
+     "name": "Máy đóng gói dạng lỏng, dịch sệt",
+     "slug": "may-dong-goi-dang-long-dich-set",
+     "count": 1
+    },
+    {
+     "id": 27,
+     "name": "Máy dược &amp; mỹ phẩm",
+     "slug": "may-duoc-my-pham",
+     "count": 16
+    },
+    {
+     "id": 31,
+     "name": "Máy in date",
+     "slug": "may-in-date",
+     "count": 0
+    },
+    {
+     "id": 32,
+     "name": "Máy seal màng",
+     "slug": "may-seal-mang",
+     "count": 1
+    },
+    {
+     "id": 28,
+     "name": "Máy trộn nguyên liệu",
+     "slug": "may-tron-nguyen-lieu",
+     "count": 6
+    },
+    {
+     "id": 33,
+     "name": "Máy viền mí lon",
+     "slug": "may-vien-mi-lon",
+     "count": 0
+    },
+    {
+     "id": 29,
+     "name": "Thiết bị phụ trợ",
+     "slug": "thiet-bi-phu-tro",
+     "count": 13
+    },
+    {
+     "id": 16,
+     "name": "Uncategorized",
+     "slug": "uncategorized",
+     "count": 0
+    }
+   ],
+   "step": "dm"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": [
+    {
+     "id": 500,
+     "title": {
+      "rendered": "Máy chiết ống bẻ: hợp sản phẩm nào, cần cân nhắc gì?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-ong-be/"
+    },
+    {
+     "id": 498,
+     "title": {
+      "rendered": "Máy tạo hạt tầng sôi: nguyên lý, ứng dụng và cách chọn"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-tao-hat-tang-soi/"
+    },
+    {
+     "id": 496,
+     "title": {
+      "rendered": "Tự động hóa xưởng nhỏ: khi nào nên bỏ đóng gói thủ công?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/tu-dong-hoa-xuong-nho/"
+    },
+    {
+     "id": 494,
+     "title": {
+      "rendered": "Chi phí dây chuyền đóng gói: 6 khoản xưởng nhỏ cần dự trù"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/chi-phi-day-chuyen-dong-goi/"
+    },
+    {
+     "id": 492,
+     "title": {
+      "rendered": "Năng suất máy đóng gói: cách tính theo sản lượng xưởng"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/nang-suat-may-dong-goi/"
+    },
+    {
+     "id": 490,
+     "title": {
+      "rendered": "PLC trong máy đóng gói: giúp gì và cần hỏi gì khi mua máy?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/plc-trong-may-dong-goi/"
+    },
+    {
+     "id": 488,
+     "title": {
+      "rendered": "Inox 304 và 316 trong máy thực phẩm, dược: chọn loại nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/inox-304-va-316/"
+    },
+    {
+     "id": 486,
+     "title": {
+      "rendered": "Nhiệt độ hàn túi: cách cài đặt theo từng loại màng đóng gói"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/nhiet-do-han-tui/"
+    },
+    {
+     "id": 484,
+     "title": {
+      "rendered": "Màng đóng gói: cách chọn PE, OPP, màng ghép cho đúng máy"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/mang-dong-goi/"
+    },
+    {
+     "id": 482,
+     "title": {
+      "rendered": "Bảo dưỡng máy chiết rót: lịch theo ngày, tuần, tháng"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/bao-duong-may-chiet-rot/"
+    },
+    {
+     "id": 480,
+     "title": {
+      "rendered": "Máy dán nhãn bị lệch: 5 nguyên nhân và cách căn chỉnh"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dan-nhan-bi-lech/"
+    },
+    {
+     "id": 478,
+     "title": {
+      "rendered": "Máy chiết rót bị sai định lượng: 6 nguyên nhân thường gặp"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-sai-dinh-luong/"
+    },
+    {
+     "id": 476,
+     "title": {
+      "rendered": "Máy đóng gói hàn không kín: 6 nguyên nhân và cách xử lý"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/dong-goi-han-khong-kin/"
+    },
+    {
+     "id": 474,
+     "title": {
+      "rendered": "Lỗi máy đóng gói: 8 sự cố thường gặp và cách khắc phục"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/loi-may-dong-goi/"
+    },
+    {
+     "id": 472,
+     "title": {
+      "rendered": "Máy đóng gói dược phẩm: 5 tiêu chí chọn máy cho cơ sở mới"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-duoc-pham/"
+    },
+    {
+     "id": 470,
+     "title": {
+      "rendered": "Máy chiết rót thuốc thú y: độ chính xác và vệ sinh cần lưu ý"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-thuoc-thu-y/"
+    },
+    {
+     "id": 468,
+     "title": {
+      "rendered": "Máy đóng gói thuốc bảo vệ thực vật: chọn theo dạng thuốc"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-thuoc-bao-ve-thuc-vat/"
+    },
+    {
+     "id": 466,
+     "title": {
+      "rendered": "Máy đóng gói gia vị: chống bụi, chống ẩm, chọn định lượng"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-gia-vi/"
+    },
+    {
+     "id": 464,
+     "title": {
+      "rendered": "Máy đóng gói cà phê: lưu ý định lượng và van một chiều"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-ca-phe/"
+    },
+    {
+     "id": 462,
+     "title": {
+      "rendered": "Máy đóng gói túi zip: 5 dấu hiệu xưởng nên đầu tư máy"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-tui-zip/"
+    },
+    {
+     "id": 460,
+     "title": {
+      "rendered": "Dây chuyền chiết rót: cách chọn máy và bố trí cho xưởng mới"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/day-chuyen-chiet-rot/"
+    },
+    {
+     "id": 458,
+     "title": {
+      "rendered": "Máy trộn bột khô: chọn dung tích theo sản lượng xưởng"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-tron-bot-kho/"
+    },
+    {
+     "id": 456,
+     "title": {
+      "rendered": "Máy đóng nắp chai: vặn nắp, ép nắp hay viền nắp, chọn loại nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-nap-chai/"
+    },
+    {
+     "id": 454,
+     "title": {
+      "rendered": "Máy seal màng nhôm: cảm ứng hay seal nhiệt, khác nhau thế nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-seal-mang/"
+    },
+    {
+     "id": 452,
+     "title": {
+      "rendered": "Máy in date: in nhiệt, in phun hay in laser, chọn loại nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-in-date/"
+    },
+    {
+     "id": 450,
+     "title": {
+      "rendered": "Máy chiết rót mỹ phẩm: chọn loại nào cho kem, gel, serum?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-my-pham/"
+    },
+    {
+     "id": 448,
+     "title": {
+      "rendered": "Máy dán nhãn chai tròn: bán tự động hay tự động, chọn sao?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dan-nhan-chai-tron/"
+    },
+    {
+     "id": 434,
+     "title": {
+      "rendered": "Máy đóng gói chất lỏng: chọn loại nào cho xưởng nhỏ?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-chat-long/"
+    },
+    {
+     "id": 416,
+     "title": {
+      "rendered": "Máy đóng gói dạng hạt: cốc đong hay cân điện tử, chọn loại nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-dang-hat/"
+    },
+    {
+     "id": 398,
+     "title": {
+      "rendered": "Máy đóng gói dạng bột: chọn trục vít, chống bụi, định lượng"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-dang-bot/"
+    },
+    {
+     "id": 339,
+     "title": {
+      "rendered": "Giá máy đóng gói: 7 yếu tố quyết định chi phí đầu tư"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/gia-may-dong-goi/"
+    },
+    {
+     "id": 291,
+     "title": {
+      "rendered": "So sánh máy trộn bột: máy trộn lập phương, chữ V và nằm ngang"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/so-sanh-may-tron-bot/"
+    },
+    {
+     "id": 290,
+     "title": {
+      "rendered": "Hướng dẫn vệ sinh và bảo dưỡng máy đóng gói đúng cách"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/ve-sinh-bao-duong-may-dong-goi/"
+    },
+    {
+     "id": 289,
+     "title": {
+      "rendered": "Máy chiết rót piston và máy chiết rót trọng lực: nên chọn loại nào?"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-chiet-rot-piston-va-trong-luc/"
+    },
+    {
+     "id": 242,
+     "title": {
+      "rendered": "Cách chọn máy đóng gói phù hợp: 6 tiêu chí cần biết"
+     },
+     "link": "https://mayducthanh.vn/kien-thuc-may-moc/cach-chon-may-dong-goi/"
+    }
+   ],
+   "step": "bv"
+  }
+ ],
+ "time": "2026-12-30 02:09:33"
+}
