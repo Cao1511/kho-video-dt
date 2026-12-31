@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 506,
+    "link": "https://mayducthanh.vn/?p=506",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 506,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-tra-tui-loc-2/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 506,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-goi-tra-tui-loc-2/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng gói trà túi lọc: chọn thế nào cho đúng loại trà và sản lượng của xưởng?\n\nĐóng túi lọc thủ công thường chậm và trọng lượng mỗi túi dễ lệch. Dưới đây là những điều nên chốt trước khi chọn máy.\n\n🔹 Chốt kiểu túi trước: túi lọc đơn giản hay có túi ngoài giữ hương\n🔹 Mang mẫu trà thật đi thử – trà lá, hoa khô, bột mịn chạy khác nhau\n🔹 Ghi rõ gram mỗi túi và số túi mỗi ngày để tư vấn đúng cấu hình\n🔹 Màng lọc và nhiệt độ hàn cần cài đúng, tránh bung mép\n🔹 Phần tiếp xúc trà nên là inox, dễ tháo lắp vệ sinh\n🔹 Có lịch vệ sinh cố định để máy chạy ổn định\n\nXưởng bạn đang đóng loại trà nào, mỗi túi bao nhiêu gram?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydonggoitra #maydonggoi #tuiloc #ducthanh",
+     "dtfb_status": "Đã đăng 2026-12-31 09:16:07 (ID 1369168222940597_122149337919472642)",
+     "dtfb_fb_id": "1369168222940597_122149337919472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 92,
+    "vua_nap": 34,
+    "san_co": 58
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "38",
+      "ok": true,
+      "row": 40,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2026-12-31 02:17:33"
+}
