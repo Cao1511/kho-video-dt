@@ -421,21 +421,45 @@
   "ids": {
    "tiktok": "6b3599012d966fc1e3e4cb7d",
    "facebook": "6b359902066df54c82c70bf1"
-  }
+  },
+  "link_tt_fb": true
  },
  "49": {
   "ttfb": "2026-12-31T11:51+07:00",
   "ids": {
    "tiktok": "6b359902bb0f54f22d92f958",
    "facebook": "6b3599030ddb17bb3e233004"
-  }
+  },
+  "link_tt_fb": true
  },
  "50": {
   "ttfb": "2026-12-31T19:31+07:00",
   "ids": {
    "tiktok": "6b3599041ce30ac4b72e9d2f",
    "facebook": "6b3599040ddb17bb3e233007"
+  },
+  "link_tt_fb": true
+ },
+ "yt_ghi_chu": "31/12: Buffer Free khong cho hen YouTube tu dong (chi Notify Me) - bo qua YT",
+ "51": {
+  "ttfb": "2027-01-01T07:45+07:00",
+  "ids": {
+   "tiktok": "6b36eafa57624d7ef775cbe4",
+   "facebook": "6b36eafa1ce30ac4b7be6c7b"
   }
  },
- "yt_ghi_chu": "31/12: Buffer Free khong cho hen YouTube tu dong (chi Notify Me) - bo qua YT"
+ "52": {
+  "ttfb": "2027-01-01T11:55+07:00",
+  "ids": {
+   "tiktok": "6b36eafbbb0f54f22d253d93",
+   "facebook": "6b36eafbe2ea5b4836909796"
+  }
+ },
+ "53": {
+  "ttfb": "2027-01-01T19:35+07:00",
+  "ids": {
+   "tiktok": "6b36eafc2d966fc1e3756560",
+   "facebook": "6b36eafd392b2fb2d3699f2d"
+  }
+ }
 }
