@@ -1,0 +1,1 @@
+{"steps":[{"id":"p","method":"GET","path":"/wc/v3/products/432?_fields=id,name,short_description,description,categories","pick":["name","short_description","description","categories"]}]}
