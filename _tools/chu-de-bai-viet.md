@@ -44,6 +44,6 @@ Mỗi dòng: `từ khoá chính | ý tưởng tiêu đề | dạng bài`
 - máy nhũ hóa chân không | Máy nhũ hóa chân không: cách chọn cho xưởng kem, gel, lotion | hướng dẫn (ĐÃ ĐĂNG 30/12)
 - máy đóng gói trà túi lọc | Máy đóng gói trà túi lọc: chọn theo loại túi và sản lượng | hướng dẫn (ĐÃ ĐĂNG 31/12)
 - máy co màng nhiệt | Máy co màng nhiệt: khi nào cần và chọn thế nào | hướng dẫn (ĐÃ ĐĂNG 01/01)
-- máy đóng nang cứng | Máy đóng nang cứng tự động: lưu ý cho cơ sở thực phẩm chức năng | ứng dụng ngành
+- máy đóng nang cứng | Máy đóng nang cứng tự động: lưu ý cho cơ sở thực phẩm chức năng | ứng dụng ngành (ĐÃ ĐĂNG 02/01)
 - máy sấy tầng sôi / máy cấp liệu chân không | Máy cấp liệu chân không: khi nào xưởng bột nên dùng | kiến thức
 - máy dán nhãn túi phẳng | Máy dán nhãn túi phẳng: lưu ý khi dán nhãn túi, gói | hướng dẫn
