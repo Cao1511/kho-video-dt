@@ -1,0 +1,85 @@
+{
+ "ok": true,
+ "steps": [
+  {
+   "status": 201,
+   "ok": true,
+   "data": {
+    "id": 510,
+    "link": "https://mayducthanh.vn/?p=510",
+    "status": "draft"
+   },
+   "step": "bv"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {},
+   "step": "seo"
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 510,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-nang-cung/",
+    "status": "publish"
+   },
+   "step": "pub"
+  },
+  {
+   "wait": 12,
+   "step": 3
+  },
+  {
+   "status": 200,
+   "ok": true,
+   "data": {
+    "id": 510,
+    "link": "https://mayducthanh.vn/kien-thuc-may-moc/may-dong-nang-cung/",
+    "status": "publish",
+    "meta": {
+     "dtfb_message": "Máy đóng nang cứng tự động: cơ sở thực phẩm chức năng nên cân nhắc gì trước khi đầu tư?\n\nLàm tay thì chậm và liều mỗi viên khó đều. Máy giúp ổn định hơn, nhưng chọn sai thì vẫn vướng từ khâu bột đến khâu vệ sinh.\n\n🔹 Bột phải chảy tốt: bột mịn, hút ẩm, dễ vón nên trộn, sấy hoặc tạo hạt trước\n🔹 Nói rõ cỡ nang và khối lượng mỗi viên cần đạt khi hỏi mua\n🔹 Hỏi việc thay khuôn khi đổi cỡ nang mất bao lâu\n🔹 Công suất thực tế phụ thuộc bột, người vận hành và thời gian vệ sinh\n🔹 Bộ phận tiếp xúc bột nên dễ tháo rửa, dễ lau chùi\n🔹 Tính sẵn khâu làm sạch viên, đếm, đóng chai và dán nhãn\n\nXưởng bạn đang đóng nang loại bột nào, sản lượng khoảng bao nhiêu mỗi ngày?\n\n🏭 Đức Thành – tư vấn, lắp đặt & bảo hành tận nơi\n📞 Hotline/Zalo: 0974 708 603 – 0989 139 855\n\n#maydongnangcung #thucphamchucnang #maymocducthanh #ducthanh",
+     "dtfb_status": "Đã đăng 2027-01-02 09:13:25 (ID 1369168222940597_122149802157472642)",
+     "dtfb_fb_id": "1369168222940597_122149802157472642",
+     "dtfb_skip": "",
+     "footnotes": ""
+    }
+   },
+   "step": "kt"
+  },
+  {
+   "ok": true,
+   "warm_all": {
+    "tong": 94,
+    "vua_nap": 81,
+    "san_co": 13
+   },
+   "step": 5
+  },
+  {
+   "ok": true,
+   "status": 200,
+   "data": {
+    "ok": true,
+    "results": [
+     {
+      "stt": "40",
+      "ok": true,
+      "row": 42,
+      "ghi": [
+       "Tiêu đề bài viết",
+       "Từ khoá chính",
+       "Trạng thái",
+       "Thời gian đăng",
+       "Link web",
+       "Link Facebook"
+      ]
+     }
+    ]
+   },
+   "step": 6
+  }
+ ],
+ "time": "2027-01-02 02:14:47"
+}
